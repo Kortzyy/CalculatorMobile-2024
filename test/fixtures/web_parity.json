@@ -1,0 +1,10691 @@
+{
+ "standard": [
+  {
+   "keys": [
+    "1",
+    "+",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "result": "3",
+   "history": [
+    "3"
+   ]
+  },
+  {
+   "keys": [
+    "7",
+    "/",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "result": "3.5",
+   "history": [
+    "3.5"
+   ]
+  },
+  {
+   "keys": [
+    "0",
+    ".",
+    "1",
+    "+",
+    "0",
+    ".",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "result": "0.3",
+   "history": [
+    "0.3"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "0",
+    "%",
+    "="
+   ],
+   "tokens": "",
+   "result": "0.5",
+   "history": [
+    "0.5"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "0",
+    "0",
+    "*",
+    "1",
+    "5",
+    "%",
+    "="
+   ],
+   "tokens": "",
+   "result": "30",
+   "history": [
+    "30"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "/",
+    "0",
+    "="
+   ],
+   "tokens": "",
+   "result": "Error",
+   "history": []
+  },
+  {
+   "keys": [
+    "-",
+    "5",
+    "*",
+    "3",
+    "="
+   ],
+   "tokens": "",
+   "result": "-15",
+   "history": [
+    "-15"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "+",
+    "*",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "result": "10",
+   "history": [
+    "10"
+   ]
+  },
+  {
+   "keys": [
+    ".",
+    "5",
+    "+",
+    "1",
+    "="
+   ],
+   "tokens": "",
+   "result": "1.5",
+   "history": [
+    "1.5"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    ".",
+    ".",
+    "5",
+    "="
+   ],
+   "tokens": "",
+   "result": "1.5",
+   "history": [
+    "1.5"
+   ]
+  },
+  {
+   "keys": [
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "*",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "="
+   ],
+   "tokens": "",
+   "result": "99999980000001",
+   "history": [
+    "99999980000001"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "2",
+    "3",
+    "DEL",
+    "DEL",
+    "="
+   ],
+   "tokens": "",
+   "result": "1",
+   "history": [
+    "1"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "+",
+    "="
+   ],
+   "tokens": "",
+   "result": "Error",
+   "history": []
+  },
+  {
+   "keys": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "*",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "="
+   ],
+   "tokens": "",
+   "result": "1e+21",
+   "history": [
+    "1e+21"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "+",
+    "2",
+    "=",
+    "C"
+   ],
+   "tokens": "",
+   "result": "0",
+   "history": [
+    "3"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "-",
+    "3",
+    "*",
+    "4",
+    "="
+   ],
+   "tokens": "",
+   "result": "-10",
+   "history": [
+    "-10"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "%",
+    "%",
+    "="
+   ],
+   "tokens": "",
+   "result": "Error",
+   "history": []
+  },
+  {
+   "keys": [
+    "1",
+    "/",
+    "3",
+    "="
+   ],
+   "tokens": "",
+   "result": "0.3333333333",
+   "history": [
+    "0.3333333333"
+   ]
+  },
+  {
+   "keys": [
+    "0",
+    ".",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "*",
+    "1",
+    "="
+   ],
+   "tokens": "",
+   "result": "1e-8",
+   "history": [
+    "1e-8"
+   ]
+  }
+ ],
+ "scientific": [
+  {
+   "keys": [
+    "9",
+    "0",
+    "sin",
+    "="
+   ],
+   "tokens": "",
+   "result": "1",
+   "history": [
+    "1"
+   ]
+  },
+  {
+   "keys": [
+    "RAD",
+    "3",
+    "cos",
+    "="
+   ],
+   "tokens": "",
+   "result": "-0.9899924966",
+   "history": [
+    "-0.9899924966"
+   ]
+  },
+  {
+   "keys": [
+    "3",
+    "0",
+    "sin"
+   ],
+   "tokens": "0.5",
+   "result": "0",
+   "history": []
+  },
+  {
+   "keys": [
+    "2",
+    "POW",
+    "1",
+    "0",
+    "="
+   ],
+   "tokens": "",
+   "result": "1024",
+   "history": [
+    "1024"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "sqrt",
+    "="
+   ],
+   "tokens": "",
+   "result": "1.4142135624",
+   "history": [
+    "1.4142135624"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "0",
+    "0",
+    "log",
+    "="
+   ],
+   "tokens": "",
+   "result": "2",
+   "history": [
+    "2"
+   ]
+  },
+  {
+   "keys": [
+    "e",
+    "ln",
+    "="
+   ],
+   "tokens": "",
+   "result": "1",
+   "history": [
+    "1"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "fact",
+    "="
+   ],
+   "tokens": "",
+   "result": "120",
+   "history": [
+    "120"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "0",
+    "fact",
+    "="
+   ],
+   "tokens": "",
+   "result": "2432902008176640000",
+   "history": [
+    "2432902008176640000"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "7",
+    "1",
+    "fact",
+    "="
+   ],
+   "tokens": "",
+   "result": "Error",
+   "history": []
+  },
+  {
+   "keys": [
+    "4",
+    "inv",
+    "="
+   ],
+   "tokens": "",
+   "result": "0.25",
+   "history": [
+    "0.25"
+   ]
+  },
+  {
+   "keys": [
+    "7",
+    "sign",
+    "="
+   ],
+   "tokens": "",
+   "result": "-7",
+   "history": [
+    "-7"
+   ]
+  },
+  {
+   "keys": [
+    "pi",
+    "*",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "result": "6.2831853072",
+   "history": [
+    "6.2831853072"
+   ]
+  },
+  {
+   "keys": [
+    "3",
+    "sq",
+    "+",
+    "1",
+    "="
+   ],
+   "tokens": "",
+   "result": "10",
+   "history": [
+    "10"
+   ]
+  },
+  {
+   "keys": [
+    "-",
+    "1",
+    "sqrt",
+    "="
+   ],
+   "tokens": "",
+   "result": "-1",
+   "history": [
+    "-1"
+   ]
+  },
+  {
+   "keys": [
+    "4",
+    "5",
+    "tan",
+    "="
+   ],
+   "tokens": "",
+   "result": "1",
+   "history": [
+    "1"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "+",
+    "3",
+    "=",
+    "sq",
+    "="
+   ],
+   "tokens": "",
+   "result": "25",
+   "history": [
+    "25",
+    "5"
+   ]
+  },
+  {
+   "keys": [
+    "0",
+    "log",
+    "="
+   ],
+   "tokens": "",
+   "result": "Error",
+   "history": []
+  },
+  {
+   "keys": [
+    "2",
+    "POW",
+    "0",
+    ".",
+    "5",
+    "="
+   ],
+   "tokens": "",
+   "result": "1.4142135624",
+   "history": [
+    "1.4142135624"
+   ]
+  }
+ ],
+ "programmer": [
+  {
+   "keys": [
+    "HEX",
+    "F",
+    "F"
+   ],
+   "result": "FF",
+   "operation": "FF",
+   "readouts": {
+    "HEX": "FF",
+    "DEC": "255",
+    "OCT": "377",
+    "BIN": "1111 1111"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "F",
+    "F",
+    "1"
+   ],
+   "result": "1",
+   "operation": "1",
+   "readouts": {
+    "HEX": "1",
+    "DEC": "1",
+    "OCT": "1",
+    "BIN": "1"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "DEC",
+    "2",
+    "5",
+    "5",
+    "HEX"
+   ],
+   "result": "FF",
+   "operation": "FF",
+   "readouts": {
+    "HEX": "FF",
+    "DEC": "255",
+    "OCT": "377",
+    "BIN": "1111 1111"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "1",
+    "2",
+    "+",
+    "3",
+    "*",
+    "4",
+    "="
+   ],
+   "result": "24",
+   "operation": "",
+   "readouts": {
+    "HEX": "18",
+    "DEC": "24",
+    "OCT": "30",
+    "BIN": "1 1000"
+   },
+   "history": [
+    {
+     "expression": "12 + 3 × 4 (DEC)",
+     "result": "24"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "<<",
+    "4",
+    "|",
+    "1",
+    "="
+   ],
+   "result": "17",
+   "operation": "",
+   "readouts": {
+    "HEX": "11",
+    "DEC": "17",
+    "OCT": "21",
+    "BIN": "1 0001"
+   },
+   "history": [
+    {
+     "expression": "1 << 4 OR 1 (DEC)",
+     "result": "17"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "7",
+    "/",
+    "2",
+    "="
+   ],
+   "result": "3",
+   "operation": "",
+   "readouts": {
+    "HEX": "3",
+    "DEC": "3",
+    "OCT": "3",
+    "BIN": "11"
+   },
+   "history": [
+    {
+     "expression": "7 ÷ 2 (DEC)",
+     "result": "3"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "7",
+    "-",
+    "1",
+    "0",
+    "="
+   ],
+   "result": "-3",
+   "operation": "",
+   "readouts": {
+    "HEX": "FFFF FFFD",
+    "DEC": "-3",
+    "OCT": "37777777775",
+    "BIN": "1111 1111 1111 1111 1111 1111 1111 1101"
+   },
+   "history": [
+    {
+     "expression": "7 − 10 (DEC)",
+     "result": "-3"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "NOT"
+   ],
+   "result": "-1",
+   "operation": "-1",
+   "readouts": {
+    "HEX": "FFFF FFFF",
+    "DEC": "-1",
+    "OCT": "37777777777",
+    "BIN": "1111 1111 1111 1111 1111 1111 1111 1111"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "W8",
+    "2",
+    "0",
+    "0"
+   ],
+   "result": "200",
+   "operation": "200",
+   "readouts": {
+    "HEX": "C8",
+    "DEC": "-56",
+    "OCT": "310",
+    "BIN": "1100 1000"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "W8",
+    "1",
+    "2",
+    "7",
+    "+",
+    "1",
+    "="
+   ],
+   "result": "-128",
+   "operation": "",
+   "readouts": {
+    "HEX": "80",
+    "DEC": "-128",
+    "OCT": "200",
+    "BIN": "1000 0000"
+   },
+   "history": [
+    {
+     "expression": "127 + 1 (DEC)",
+     "result": "-128"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "W64",
+    "1",
+    "<<",
+    "6",
+    "3",
+    "="
+   ],
+   "result": "-9223372036854775808",
+   "operation": "",
+   "readouts": {
+    "HEX": "8000 0000 0000 0000",
+    "DEC": "-9223372036854775808",
+    "OCT": "1000000000000000000000",
+    "BIN": "1000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000"
+   },
+   "history": [
+    {
+     "expression": "1 << 63 (DEC)",
+     "result": "-9223372036854775808"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "W64",
+    "NOT",
+    "BIN"
+   ],
+   "result": "1111111111111111111111111111111111111111111111111111111111111111",
+   "operation": "1111111111111111111111111111111111111111111111111111111111111111",
+   "readouts": {
+    "HEX": "FFFF FFFF FFFF FFFF",
+    "DEC": "-1",
+    "OCT": "1777777777777777777777",
+    "BIN": "1111 1111 1111 1111 1111 1111 1111 1111 1111 1111 1111 1111 1111 1111 1111 1111"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "1",
+    "/",
+    "0",
+    "="
+   ],
+   "result": "Error",
+   "operation": "",
+   "readouts": {
+    "HEX": "0",
+    "DEC": "0",
+    "OCT": "0",
+    "BIN": "0"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "5",
+    "&",
+    "3",
+    "^",
+    "1",
+    "="
+   ],
+   "result": "0",
+   "operation": "",
+   "readouts": {
+    "HEX": "0",
+    "DEC": "0",
+    "OCT": "0",
+    "BIN": "0"
+   },
+   "history": [
+    {
+     "expression": "5 AND 3 XOR 1 (DEC)",
+     "result": "0"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "HEX",
+    "F",
+    "F",
+    "F",
+    "F",
+    "DEL",
+    "OCT"
+   ],
+   "result": "7777",
+   "operation": "7777",
+   "readouts": {
+    "HEX": "FFF",
+    "DEC": "4095",
+    "OCT": "7777",
+    "BIN": "1111 1111 1111"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "-",
+    "3",
+    "="
+   ],
+   "result": "-3",
+   "operation": "",
+   "readouts": {
+    "HEX": "FFFF FFFD",
+    "DEC": "-3",
+    "OCT": "37777777775",
+    "BIN": "1111 1111 1111 1111 1111 1111 1111 1101"
+   },
+   "history": [
+    {
+     "expression": "0 − 3 (DEC)",
+     "result": "-3"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "0",
+    "W8",
+    "BIN"
+   ],
+   "result": "1010",
+   "operation": "1010",
+   "readouts": {
+    "HEX": "A",
+    "DEC": "10",
+    "OCT": "12",
+    "BIN": "1010"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "W16",
+    "9",
+    "9",
+    "9",
+    "9",
+    "9",
+    "="
+   ],
+   "result": "-31073",
+   "operation": "",
+   "readouts": {
+    "HEX": "869F",
+    "DEC": "-31073",
+    "OCT": "103237",
+    "BIN": "1000 0110 1001 1111"
+   },
+   "history": [
+    {
+     "expression": "99999 (DEC)",
+     "result": "-31073"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "6",
+    ">>",
+    "2",
+    "="
+   ],
+   "result": "4",
+   "operation": "",
+   "readouts": {
+    "HEX": "4",
+    "DEC": "4",
+    "OCT": "4",
+    "BIN": "100"
+   },
+   "history": [
+    {
+     "expression": "16 >> 2 (DEC)",
+     "result": "4"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "5",
+    "5",
+    "W8"
+   ],
+   "result": "-1",
+   "operation": "-1",
+   "readouts": {
+    "HEX": "FF",
+    "DEC": "-1",
+    "OCT": "377",
+    "BIN": "1111 1111"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "9",
+    "+",
+    "=",
+    "+",
+    "1",
+    "="
+   ],
+   "result": "10",
+   "operation": "",
+   "readouts": {
+    "HEX": "A",
+    "DEC": "10",
+    "OCT": "12",
+    "BIN": "1010"
+   },
+   "history": [
+    {
+     "expression": "9 + 1 (DEC)",
+     "result": "10"
+    },
+    {
+     "expression": "9 (DEC)",
+     "result": "9"
+    }
+   ]
+  }
+ ],
+ "converterFormat": [
+  {
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "value": 1234.5,
+   "text": "1,234.5"
+  },
+  {
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "value": 3.2e-11,
+   "text": "3.2 × 10⁻¹¹"
+  },
+  {
+   "value": 62.13711922373339,
+   "text": "62.137119"
+  },
+  {
+   "value": 1.609344,
+   "text": "1.609344"
+  },
+  {
+   "value": 1000000000000000,
+   "text": "1 × 10¹⁵"
+  },
+  {
+   "value": 250000000000000000000,
+   "text": "2.5 × 10²⁰"
+  },
+  {
+   "value": 0.5,
+   "text": "0.5"
+  },
+  {
+   "value": 100,
+   "text": "100"
+  },
+  {
+   "value": 0.000001,
+   "text": "0.000001"
+  },
+  {
+   "value": 999999.9999999,
+   "text": "1,000,000"
+  },
+  {
+   "value": 12345678.12345679,
+   "text": "12,345,678.1235"
+  },
+  {
+   "value": 0.3333333333333333,
+   "text": "0.3333333"
+  }
+ ],
+ "converter": [
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mps",
+   "to": "mps",
+   "text": "100 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mps",
+   "to": "kph",
+   "text": "360 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mps",
+   "to": "mph",
+   "text": "223.693629 mph"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mps",
+   "to": "fps",
+   "text": "328.08399 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mps",
+   "to": "knot",
+   "text": "194.384449 kn"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mps",
+   "to": "mach",
+   "text": "Mach 0.293867"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "kph",
+   "to": "mps",
+   "text": "27.777778 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "kph",
+   "to": "kph",
+   "text": "100 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "kph",
+   "to": "mph",
+   "text": "62.137119 mph"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "kph",
+   "to": "fps",
+   "text": "91.134442 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "kph",
+   "to": "knot",
+   "text": "53.99568 kn"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "kph",
+   "to": "mach",
+   "text": "Mach 0.08162972"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mph",
+   "to": "mps",
+   "text": "44.704 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mph",
+   "to": "kph",
+   "text": "160.9344 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mph",
+   "to": "mph",
+   "text": "100 mph"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mph",
+   "to": "fps",
+   "text": "146.666667 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mph",
+   "to": "knot",
+   "text": "86.897624 kn"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mph",
+   "to": "mach",
+   "text": "Mach 0.1313703"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "fps",
+   "to": "mps",
+   "text": "30.48 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "fps",
+   "to": "kph",
+   "text": "109.728 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "fps",
+   "to": "mph",
+   "text": "68.181818 mph"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "fps",
+   "to": "fps",
+   "text": "100 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "fps",
+   "to": "knot",
+   "text": "59.24838 kn"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "fps",
+   "to": "mach",
+   "text": "Mach 0.08957066"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "knot",
+   "to": "mps",
+   "text": "51.444444 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "knot",
+   "to": "kph",
+   "text": "185.2 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "knot",
+   "to": "mph",
+   "text": "115.077945 mph"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "knot",
+   "to": "fps",
+   "text": "168.780986 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "knot",
+   "to": "knot",
+   "text": "100 kn"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "knot",
+   "to": "mach",
+   "text": "Mach 0.1511782"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mach",
+   "to": "mps",
+   "text": "34,029 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mach",
+   "to": "kph",
+   "text": "122,504.4 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mach",
+   "to": "mph",
+   "text": "76,120.705082 mph"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mach",
+   "to": "fps",
+   "text": "111,643.700787 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mach",
+   "to": "knot",
+   "text": "66,147.084233 kn"
+  },
+  {
+   "set": "speed",
+   "value": 100,
+   "from": "mach",
+   "to": "mach",
+   "text": "Mach 100"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mps",
+   "to": "mps",
+   "text": "1 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mps",
+   "to": "kph",
+   "text": "3.6 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mps",
+   "to": "mph",
+   "text": "2.236936 mph"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mps",
+   "to": "fps",
+   "text": "3.28084 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mps",
+   "to": "knot",
+   "text": "1.943844 kn"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mps",
+   "to": "mach",
+   "text": "Mach 0.00293867"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "kph",
+   "to": "mps",
+   "text": "0.2777778 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "kph",
+   "to": "kph",
+   "text": "1 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "kph",
+   "to": "mph",
+   "text": "0.6213712 mph"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "kph",
+   "to": "fps",
+   "text": "0.9113444 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "kph",
+   "to": "knot",
+   "text": "0.5399568 kn"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "kph",
+   "to": "mach",
+   "text": "Mach 0.0008162972"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mph",
+   "to": "mps",
+   "text": "0.44704 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mph",
+   "to": "kph",
+   "text": "1.609344 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mph",
+   "to": "mph",
+   "text": "1 mph"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mph",
+   "to": "fps",
+   "text": "1.466667 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mph",
+   "to": "knot",
+   "text": "0.8689762 kn"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mph",
+   "to": "mach",
+   "text": "Mach 0.001313703"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "fps",
+   "to": "mps",
+   "text": "0.3048 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "fps",
+   "to": "kph",
+   "text": "1.09728 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "fps",
+   "to": "mph",
+   "text": "0.6818182 mph"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "fps",
+   "to": "fps",
+   "text": "1 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "fps",
+   "to": "knot",
+   "text": "0.5924838 kn"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "fps",
+   "to": "mach",
+   "text": "Mach 0.0008957066"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "knot",
+   "to": "mps",
+   "text": "0.5144444 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "knot",
+   "to": "kph",
+   "text": "1.852 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "knot",
+   "to": "mph",
+   "text": "1.150779 mph"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "knot",
+   "to": "fps",
+   "text": "1.68781 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "knot",
+   "to": "knot",
+   "text": "1 kn"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "knot",
+   "to": "mach",
+   "text": "Mach 0.001511782"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mach",
+   "to": "mps",
+   "text": "340.29 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mach",
+   "to": "kph",
+   "text": "1,225.044 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mach",
+   "to": "mph",
+   "text": "761.207051 mph"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mach",
+   "to": "fps",
+   "text": "1,116.437008 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mach",
+   "to": "knot",
+   "text": "661.470842 kn"
+  },
+  {
+   "set": "speed",
+   "value": 1,
+   "from": "mach",
+   "to": "mach",
+   "text": "Mach 1"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mps",
+   "to": "mps",
+   "text": "0.5 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mps",
+   "to": "kph",
+   "text": "1.8 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mps",
+   "to": "mph",
+   "text": "1.118468 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mps",
+   "to": "fps",
+   "text": "1.64042 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mps",
+   "to": "knot",
+   "text": "0.9719222 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mps",
+   "to": "mach",
+   "text": "Mach 0.001469335"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "kph",
+   "to": "mps",
+   "text": "0.1388889 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "kph",
+   "to": "kph",
+   "text": "0.5 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "kph",
+   "to": "mph",
+   "text": "0.3106856 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "kph",
+   "to": "fps",
+   "text": "0.4556722 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "kph",
+   "to": "knot",
+   "text": "0.2699784 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "kph",
+   "to": "mach",
+   "text": "Mach 0.0004081486"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mph",
+   "to": "mps",
+   "text": "0.22352 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mph",
+   "to": "kph",
+   "text": "0.804672 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mph",
+   "to": "mph",
+   "text": "0.5 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mph",
+   "to": "fps",
+   "text": "0.7333333 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mph",
+   "to": "knot",
+   "text": "0.4344881 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mph",
+   "to": "mach",
+   "text": "Mach 0.0006568515"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "fps",
+   "to": "mps",
+   "text": "0.1524 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "fps",
+   "to": "kph",
+   "text": "0.54864 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "fps",
+   "to": "mph",
+   "text": "0.3409091 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "fps",
+   "to": "fps",
+   "text": "0.5 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "fps",
+   "to": "knot",
+   "text": "0.2962419 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "fps",
+   "to": "mach",
+   "text": "Mach 0.0004478533"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "knot",
+   "to": "mps",
+   "text": "0.2572222 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "knot",
+   "to": "kph",
+   "text": "0.926 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "knot",
+   "to": "mph",
+   "text": "0.5753897 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "knot",
+   "to": "fps",
+   "text": "0.8439049 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "knot",
+   "to": "knot",
+   "text": "0.5 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "knot",
+   "to": "mach",
+   "text": "Mach 0.0007558912"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mach",
+   "to": "mps",
+   "text": "170.145 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mach",
+   "to": "kph",
+   "text": "612.522 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mach",
+   "to": "mph",
+   "text": "380.603525 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mach",
+   "to": "fps",
+   "text": "558.218504 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mach",
+   "to": "knot",
+   "text": "330.735421 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.5,
+   "from": "mach",
+   "to": "mach",
+   "text": "Mach 0.5"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mps",
+   "to": "mps",
+   "text": "90 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mps",
+   "to": "kph",
+   "text": "324 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mps",
+   "to": "mph",
+   "text": "201.324266 mph"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mps",
+   "to": "fps",
+   "text": "295.275591 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mps",
+   "to": "knot",
+   "text": "174.946004 kn"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mps",
+   "to": "mach",
+   "text": "Mach 0.2644803"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "kph",
+   "to": "mps",
+   "text": "25 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "kph",
+   "to": "kph",
+   "text": "90 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "kph",
+   "to": "mph",
+   "text": "55.923407 mph"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "kph",
+   "to": "fps",
+   "text": "82.020997 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "kph",
+   "to": "knot",
+   "text": "48.596112 kn"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "kph",
+   "to": "mach",
+   "text": "Mach 0.07346675"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mph",
+   "to": "mps",
+   "text": "40.2336 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mph",
+   "to": "kph",
+   "text": "144.84096 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mph",
+   "to": "mph",
+   "text": "90 mph"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mph",
+   "to": "fps",
+   "text": "132 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mph",
+   "to": "knot",
+   "text": "78.207862 kn"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mph",
+   "to": "mach",
+   "text": "Mach 0.1182333"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "fps",
+   "to": "mps",
+   "text": "27.432 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "fps",
+   "to": "kph",
+   "text": "98.7552 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "fps",
+   "to": "mph",
+   "text": "61.363636 mph"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "fps",
+   "to": "fps",
+   "text": "90 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "fps",
+   "to": "knot",
+   "text": "53.323542 kn"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "fps",
+   "to": "mach",
+   "text": "Mach 0.08061359"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "knot",
+   "to": "mps",
+   "text": "46.3 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "knot",
+   "to": "kph",
+   "text": "166.68 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "knot",
+   "to": "mph",
+   "text": "103.57015 mph"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "knot",
+   "to": "fps",
+   "text": "151.902887 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "knot",
+   "to": "knot",
+   "text": "90 kn"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "knot",
+   "to": "mach",
+   "text": "Mach 0.1360604"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mach",
+   "to": "mps",
+   "text": "30,626.1 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mach",
+   "to": "kph",
+   "text": "110,253.96 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mach",
+   "to": "mph",
+   "text": "68,508.634574 mph"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mach",
+   "to": "fps",
+   "text": "100,479.330709 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mach",
+   "to": "knot",
+   "text": "59,532.37581 kn"
+  },
+  {
+   "set": "speed",
+   "value": 90,
+   "from": "mach",
+   "to": "mach",
+   "text": "Mach 90"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mps",
+   "to": "mps",
+   "text": "1 × 10¹⁵ m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mps",
+   "to": "kph",
+   "text": "3.6 × 10¹⁵ km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mps",
+   "to": "mph",
+   "text": "2.236936 × 10¹⁵ mph"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mps",
+   "to": "fps",
+   "text": "3.28084 × 10¹⁵ ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mps",
+   "to": "knot",
+   "text": "1.943844 × 10¹⁵ kn"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mps",
+   "to": "mach",
+   "text": "Mach 2,938,669,957,980"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "kph",
+   "to": "mps",
+   "text": "277,777,777,778,000 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "kph",
+   "to": "kph",
+   "text": "1 × 10¹⁵ km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "kph",
+   "to": "mph",
+   "text": "621,371,192,237,000 mph"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "kph",
+   "to": "fps",
+   "text": "911,344,415,281,000 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "kph",
+   "to": "knot",
+   "text": "539,956,803,456,000 kn"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "kph",
+   "to": "mach",
+   "text": "Mach 816,297,210,549"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mph",
+   "to": "mps",
+   "text": "447,040,000,000,000 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mph",
+   "to": "kph",
+   "text": "1.609344 × 10¹⁵ km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mph",
+   "to": "mph",
+   "text": "1 × 10¹⁵ mph"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mph",
+   "to": "fps",
+   "text": "1.466667 × 10¹⁵ ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mph",
+   "to": "knot",
+   "text": "868,976,241,901,000 kn"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mph",
+   "to": "mach",
+   "text": "Mach 1,313,703,018,010"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "fps",
+   "to": "mps",
+   "text": "304,800,000,000,000 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "fps",
+   "to": "kph",
+   "text": "1.09728 × 10¹⁵ km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "fps",
+   "to": "mph",
+   "text": "681,818,181,818,000 mph"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "fps",
+   "to": "fps",
+   "text": "1 × 10¹⁵ ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "fps",
+   "to": "knot",
+   "text": "592,483,801,296,000 kn"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "fps",
+   "to": "mach",
+   "text": "Mach 895,706,603,191"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "knot",
+   "to": "mps",
+   "text": "514,444,444,444,000 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "knot",
+   "to": "kph",
+   "text": "1.852 × 10¹⁵ km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "knot",
+   "to": "mph",
+   "text": "1.150779 × 10¹⁵ mph"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "knot",
+   "to": "fps",
+   "text": "1.68781 × 10¹⁵ ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "knot",
+   "to": "knot",
+   "text": "1 × 10¹⁵ kn"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "knot",
+   "to": "mach",
+   "text": "Mach 1,511,782,433,940"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mach",
+   "to": "mps",
+   "text": "3.4029 × 10¹⁷ m/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mach",
+   "to": "kph",
+   "text": "1.225044 × 10¹⁸ km/h"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mach",
+   "to": "mph",
+   "text": "7.612071 × 10¹⁷ mph"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mach",
+   "to": "fps",
+   "text": "1.116437 × 10¹⁸ ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mach",
+   "to": "knot",
+   "text": "6.614708 × 10¹⁷ kn"
+  },
+  {
+   "set": "speed",
+   "value": 1000000000000000,
+   "from": "mach",
+   "to": "mach",
+   "text": "Mach 1 × 10¹⁵"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mps",
+   "to": "mps",
+   "text": "0.001 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mps",
+   "to": "kph",
+   "text": "0.0036 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mps",
+   "to": "mph",
+   "text": "0.002236936 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mps",
+   "to": "fps",
+   "text": "0.00328084 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mps",
+   "to": "knot",
+   "text": "0.001943844 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mps",
+   "to": "mach",
+   "text": "Mach 0.00000293867"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "kph",
+   "to": "mps",
+   "text": "0.0002777778 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "kph",
+   "to": "kph",
+   "text": "0.001 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "kph",
+   "to": "mph",
+   "text": "0.0006213712 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "kph",
+   "to": "fps",
+   "text": "0.0009113444 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "kph",
+   "to": "knot",
+   "text": "0.0005399568 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "kph",
+   "to": "mach",
+   "text": "Mach 8.162972 × 10⁻⁷"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mph",
+   "to": "mps",
+   "text": "0.00044704 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mph",
+   "to": "kph",
+   "text": "0.001609344 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mph",
+   "to": "mph",
+   "text": "0.001 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mph",
+   "to": "fps",
+   "text": "0.001466667 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mph",
+   "to": "knot",
+   "text": "0.0008689762 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mph",
+   "to": "mach",
+   "text": "Mach 0.000001313703"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "fps",
+   "to": "mps",
+   "text": "0.0003048 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "fps",
+   "to": "kph",
+   "text": "0.00109728 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "fps",
+   "to": "mph",
+   "text": "0.0006818182 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "fps",
+   "to": "fps",
+   "text": "0.001 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "fps",
+   "to": "knot",
+   "text": "0.0005924838 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "fps",
+   "to": "mach",
+   "text": "Mach 8.957066 × 10⁻⁷"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "knot",
+   "to": "mps",
+   "text": "0.0005144444 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "knot",
+   "to": "kph",
+   "text": "0.001852 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "knot",
+   "to": "mph",
+   "text": "0.001150779 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "knot",
+   "to": "fps",
+   "text": "0.00168781 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "knot",
+   "to": "knot",
+   "text": "0.001 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "knot",
+   "to": "mach",
+   "text": "Mach 0.000001511782"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mach",
+   "to": "mps",
+   "text": "0.34029 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mach",
+   "to": "kph",
+   "text": "1.225044 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mach",
+   "to": "mph",
+   "text": "0.7612071 mph"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mach",
+   "to": "fps",
+   "text": "1.116437 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mach",
+   "to": "knot",
+   "text": "0.6614708 kn"
+  },
+  {
+   "set": "speed",
+   "value": 0.001,
+   "from": "mach",
+   "to": "mach",
+   "text": "Mach 0.001"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mps",
+   "to": "mps",
+   "text": "123,456.789 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mps",
+   "to": "kph",
+   "text": "444,444.4404 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mps",
+   "to": "mph",
+   "text": "276,164.971815 mph"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mps",
+   "to": "fps",
+   "text": "405,041.958661 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mps",
+   "to": "knot",
+   "text": "239,980.799352 kn"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mps",
+   "to": "mach",
+   "text": "Mach 362.798757"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "kph",
+   "to": "mps",
+   "text": "34,293.5525 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "kph",
+   "to": "kph",
+   "text": "123,456.789 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "kph",
+   "to": "mph",
+   "text": "76,712.492171 mph"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "kph",
+   "to": "fps",
+   "text": "112,511.655184 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "kph",
+   "to": "knot",
+   "text": "66,661.333153 kn"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "kph",
+   "to": "mach",
+   "text": "Mach 100.777432"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mph",
+   "to": "mps",
+   "text": "55,190.122955 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mph",
+   "to": "kph",
+   "text": "198,684.442636 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mph",
+   "to": "mph",
+   "text": "123,456.789 mph"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mph",
+   "to": "fps",
+   "text": "181,069.9572 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mph",
+   "to": "knot",
+   "text": "107,281.016542 kn"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mph",
+   "to": "mach",
+   "text": "Mach 162.185556"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "fps",
+   "to": "mps",
+   "text": "37,629.629287 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "fps",
+   "to": "kph",
+   "text": "135,466.665434 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "fps",
+   "to": "mph",
+   "text": "84,175.083409 mph"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "fps",
+   "to": "fps",
+   "text": "123,456.789 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "fps",
+   "to": "knot",
+   "text": "73,146.147643 kn"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "fps",
+   "to": "mach",
+   "text": "Mach 110.581061"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "knot",
+   "to": "mps",
+   "text": "63,511.65923 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "knot",
+   "to": "kph",
+   "text": "228,641.973228 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "knot",
+   "to": "mph",
+   "text": "142,071.5355 mph"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "knot",
+   "to": "fps",
+   "text": "208,371.5854 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "knot",
+   "to": "knot",
+   "text": "123,456.789 kn"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "knot",
+   "to": "mach",
+   "text": "Mach 186.639805"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mach",
+   "to": "mps",
+   "text": "42,011,110.7288 m/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mach",
+   "to": "kph",
+   "text": "151,239,998.624 km/h"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mach",
+   "to": "mph",
+   "text": "93,976,178.2588 mph"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mach",
+   "to": "fps",
+   "text": "137,831,728.113 ft/s"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mach",
+   "to": "knot",
+   "text": "81,663,066.2115 kn"
+  },
+  {
+   "set": "speed",
+   "value": 123456.789,
+   "from": "mach",
+   "to": "mach",
+   "text": "Mach 123,456.789"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "us",
+   "to": "us",
+   "text": "100 µs"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "us",
+   "to": "ms",
+   "text": "0.1 ms"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "us",
+   "to": "s",
+   "text": "0.0001 s"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "us",
+   "to": "min",
+   "text": "0.000001666667 min"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "us",
+   "to": "h",
+   "text": "2.777778 × 10⁻⁸ h"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "us",
+   "to": "d",
+   "text": "1.157407 × 10⁻⁹ d"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "us",
+   "to": "wk",
+   "text": "1.653439 × 10⁻¹⁰ wk"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "us",
+   "to": "mo",
+   "text": "3.802649 × 10⁻¹¹ mo"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "us",
+   "to": "yr",
+   "text": "3.168874 × 10⁻¹² yr"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "ms",
+   "to": "us",
+   "text": "100,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "ms",
+   "to": "ms",
+   "text": "100 ms"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "ms",
+   "to": "s",
+   "text": "0.1 s"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "ms",
+   "to": "min",
+   "text": "0.001666667 min"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "ms",
+   "to": "h",
+   "text": "0.00002777778 h"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "ms",
+   "to": "d",
+   "text": "0.000001157407 d"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "ms",
+   "to": "wk",
+   "text": "1.653439 × 10⁻⁷ wk"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "ms",
+   "to": "mo",
+   "text": "3.802649 × 10⁻⁸ mo"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "ms",
+   "to": "yr",
+   "text": "3.168874 × 10⁻⁹ yr"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "s",
+   "to": "us",
+   "text": "100,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "s",
+   "to": "ms",
+   "text": "100,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "s",
+   "to": "s",
+   "text": "100 s"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "s",
+   "to": "min",
+   "text": "1.666667 min"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "s",
+   "to": "h",
+   "text": "0.02777778 h"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "s",
+   "to": "d",
+   "text": "0.001157407 d"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "s",
+   "to": "wk",
+   "text": "0.0001653439 wk"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "s",
+   "to": "mo",
+   "text": "0.00003802649 mo"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "s",
+   "to": "yr",
+   "text": "0.000003168874 yr"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "min",
+   "to": "us",
+   "text": "6,000,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "min",
+   "to": "ms",
+   "text": "6,000,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "min",
+   "to": "s",
+   "text": "6,000 s"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "min",
+   "to": "min",
+   "text": "100 min"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "min",
+   "to": "h",
+   "text": "1.666667 h"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "min",
+   "to": "d",
+   "text": "0.06944444 d"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "min",
+   "to": "wk",
+   "text": "0.009920635 wk"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "min",
+   "to": "mo",
+   "text": "0.002281589 mo"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "min",
+   "to": "yr",
+   "text": "0.0001901324 yr"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "h",
+   "to": "us",
+   "text": "360,000,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "h",
+   "to": "ms",
+   "text": "360,000,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "h",
+   "to": "s",
+   "text": "360,000 s"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "h",
+   "to": "min",
+   "text": "6,000 min"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "h",
+   "to": "h",
+   "text": "100 h"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "h",
+   "to": "d",
+   "text": "4.166667 d"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "h",
+   "to": "wk",
+   "text": "0.5952381 wk"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "h",
+   "to": "mo",
+   "text": "0.1368954 mo"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "h",
+   "to": "yr",
+   "text": "0.01140795 yr"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "d",
+   "to": "us",
+   "text": "8,640,000,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "d",
+   "to": "ms",
+   "text": "8,640,000,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "d",
+   "to": "s",
+   "text": "8,640,000 s"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "d",
+   "to": "min",
+   "text": "144,000 min"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "d",
+   "to": "h",
+   "text": "2,400 h"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "d",
+   "to": "d",
+   "text": "100 d"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "d",
+   "to": "wk",
+   "text": "14.285714 wk"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "d",
+   "to": "mo",
+   "text": "3.285488 mo"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "d",
+   "to": "yr",
+   "text": "0.2737907 yr"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "wk",
+   "to": "us",
+   "text": "60,480,000,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "wk",
+   "to": "ms",
+   "text": "60,480,000,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "wk",
+   "to": "s",
+   "text": "60,480,000 s"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "wk",
+   "to": "min",
+   "text": "1,008,000 min"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "wk",
+   "to": "h",
+   "text": "16,800 h"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "wk",
+   "to": "d",
+   "text": "700 d"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "wk",
+   "to": "wk",
+   "text": "100 wk"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "wk",
+   "to": "mo",
+   "text": "22.998419 mo"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "wk",
+   "to": "yr",
+   "text": "1.916535 yr"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "mo",
+   "to": "us",
+   "text": "262,974,600,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "mo",
+   "to": "ms",
+   "text": "262,974,600,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "mo",
+   "to": "s",
+   "text": "262,974,600 s"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "mo",
+   "to": "min",
+   "text": "4,382,910 min"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "mo",
+   "to": "h",
+   "text": "73,048.5 h"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "mo",
+   "to": "d",
+   "text": "3,043.6875 d"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "mo",
+   "to": "wk",
+   "text": "434.8125 wk"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "mo",
+   "to": "mo",
+   "text": "100 mo"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "mo",
+   "to": "yr",
+   "text": "8.333333 yr"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "yr",
+   "to": "us",
+   "text": "3.155695 × 10¹⁵ µs"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "yr",
+   "to": "ms",
+   "text": "3,155,695,200,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "yr",
+   "to": "s",
+   "text": "3,155,695,200 s"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "yr",
+   "to": "min",
+   "text": "52,594,920 min"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "yr",
+   "to": "h",
+   "text": "876,582 h"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "yr",
+   "to": "d",
+   "text": "36,524.25 d"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "yr",
+   "to": "wk",
+   "text": "5,217.75 wk"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "yr",
+   "to": "mo",
+   "text": "1,200 mo"
+  },
+  {
+   "set": "time",
+   "value": 100,
+   "from": "yr",
+   "to": "yr",
+   "text": "100 yr"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "us",
+   "to": "us",
+   "text": "1 µs"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "us",
+   "to": "ms",
+   "text": "0.001 ms"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "us",
+   "to": "s",
+   "text": "0.000001 s"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "us",
+   "to": "min",
+   "text": "1.666667 × 10⁻⁸ min"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "us",
+   "to": "h",
+   "text": "2.777778 × 10⁻¹⁰ h"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "us",
+   "to": "d",
+   "text": "1.157407 × 10⁻¹¹ d"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "us",
+   "to": "wk",
+   "text": "1.653439 × 10⁻¹² wk"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "us",
+   "to": "mo",
+   "text": "3.802649 × 10⁻¹³ mo"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "us",
+   "to": "yr",
+   "text": "3.168874 × 10⁻¹⁴ yr"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "ms",
+   "to": "us",
+   "text": "1,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "ms",
+   "to": "ms",
+   "text": "1 ms"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "ms",
+   "to": "s",
+   "text": "0.001 s"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "ms",
+   "to": "min",
+   "text": "0.00001666667 min"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "ms",
+   "to": "h",
+   "text": "2.777778 × 10⁻⁷ h"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "ms",
+   "to": "d",
+   "text": "1.157407 × 10⁻⁸ d"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "ms",
+   "to": "wk",
+   "text": "1.653439 × 10⁻⁹ wk"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "ms",
+   "to": "mo",
+   "text": "3.802649 × 10⁻¹⁰ mo"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "ms",
+   "to": "yr",
+   "text": "3.168874 × 10⁻¹¹ yr"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "s",
+   "to": "us",
+   "text": "1,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "s",
+   "to": "ms",
+   "text": "1,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "s",
+   "to": "s",
+   "text": "1 s"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "s",
+   "to": "min",
+   "text": "0.01666667 min"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "s",
+   "to": "h",
+   "text": "0.0002777778 h"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "s",
+   "to": "d",
+   "text": "0.00001157407 d"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "s",
+   "to": "wk",
+   "text": "0.000001653439 wk"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "s",
+   "to": "mo",
+   "text": "3.802649 × 10⁻⁷ mo"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "s",
+   "to": "yr",
+   "text": "3.168874 × 10⁻⁸ yr"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "min",
+   "to": "us",
+   "text": "60,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "min",
+   "to": "ms",
+   "text": "60,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "min",
+   "to": "s",
+   "text": "60 s"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "min",
+   "to": "min",
+   "text": "1 min"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "min",
+   "to": "h",
+   "text": "0.01666667 h"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "min",
+   "to": "d",
+   "text": "0.0006944444 d"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "min",
+   "to": "wk",
+   "text": "0.00009920635 wk"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "min",
+   "to": "mo",
+   "text": "0.00002281589 mo"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "min",
+   "to": "yr",
+   "text": "0.000001901324 yr"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "h",
+   "to": "us",
+   "text": "3,600,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "h",
+   "to": "ms",
+   "text": "3,600,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "h",
+   "to": "s",
+   "text": "3,600 s"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "h",
+   "to": "min",
+   "text": "60 min"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "h",
+   "to": "h",
+   "text": "1 h"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "h",
+   "to": "d",
+   "text": "0.04166667 d"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "h",
+   "to": "wk",
+   "text": "0.005952381 wk"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "h",
+   "to": "mo",
+   "text": "0.001368954 mo"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "h",
+   "to": "yr",
+   "text": "0.0001140795 yr"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "d",
+   "to": "us",
+   "text": "86,400,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "d",
+   "to": "ms",
+   "text": "86,400,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "d",
+   "to": "s",
+   "text": "86,400 s"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "d",
+   "to": "min",
+   "text": "1,440 min"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "d",
+   "to": "h",
+   "text": "24 h"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "d",
+   "to": "d",
+   "text": "1 d"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "d",
+   "to": "wk",
+   "text": "0.1428571 wk"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "d",
+   "to": "mo",
+   "text": "0.03285488 mo"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "d",
+   "to": "yr",
+   "text": "0.002737907 yr"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "wk",
+   "to": "us",
+   "text": "604,800,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "wk",
+   "to": "ms",
+   "text": "604,800,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "wk",
+   "to": "s",
+   "text": "604,800 s"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "wk",
+   "to": "min",
+   "text": "10,080 min"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "wk",
+   "to": "h",
+   "text": "168 h"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "wk",
+   "to": "d",
+   "text": "7 d"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "wk",
+   "to": "wk",
+   "text": "1 wk"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "wk",
+   "to": "mo",
+   "text": "0.2299842 mo"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "wk",
+   "to": "yr",
+   "text": "0.01916535 yr"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "mo",
+   "to": "us",
+   "text": "2,629,746,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "mo",
+   "to": "ms",
+   "text": "2,629,746,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "mo",
+   "to": "s",
+   "text": "2,629,746 s"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "mo",
+   "to": "min",
+   "text": "43,829.1 min"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "mo",
+   "to": "h",
+   "text": "730.485 h"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "mo",
+   "to": "d",
+   "text": "30.436875 d"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "mo",
+   "to": "wk",
+   "text": "4.348125 wk"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "mo",
+   "to": "mo",
+   "text": "1 mo"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "mo",
+   "to": "yr",
+   "text": "0.08333333 yr"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "yr",
+   "to": "us",
+   "text": "31,556,952,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "yr",
+   "to": "ms",
+   "text": "31,556,952,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "yr",
+   "to": "s",
+   "text": "31,556,952 s"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "yr",
+   "to": "min",
+   "text": "525,949.2 min"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "yr",
+   "to": "h",
+   "text": "8,765.82 h"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "yr",
+   "to": "d",
+   "text": "365.2425 d"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "yr",
+   "to": "wk",
+   "text": "52.1775 wk"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "yr",
+   "to": "mo",
+   "text": "12 mo"
+  },
+  {
+   "set": "time",
+   "value": 1,
+   "from": "yr",
+   "to": "yr",
+   "text": "1 yr"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "us",
+   "to": "us",
+   "text": "0.5 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "us",
+   "to": "ms",
+   "text": "0.0005 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "us",
+   "to": "s",
+   "text": "5 × 10⁻⁷ s"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "us",
+   "to": "min",
+   "text": "8.333333 × 10⁻⁹ min"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "us",
+   "to": "h",
+   "text": "1.388889 × 10⁻¹⁰ h"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "us",
+   "to": "d",
+   "text": "5.787037 × 10⁻¹² d"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "us",
+   "to": "wk",
+   "text": "8.267196 × 10⁻¹³ wk"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "us",
+   "to": "mo",
+   "text": "1.901324 × 10⁻¹³ mo"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "us",
+   "to": "yr",
+   "text": "1.584437 × 10⁻¹⁴ yr"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "ms",
+   "to": "us",
+   "text": "500 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "ms",
+   "to": "ms",
+   "text": "0.5 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "ms",
+   "to": "s",
+   "text": "0.0005 s"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "ms",
+   "to": "min",
+   "text": "0.000008333333 min"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "ms",
+   "to": "h",
+   "text": "1.388889 × 10⁻⁷ h"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "ms",
+   "to": "d",
+   "text": "5.787037 × 10⁻⁹ d"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "ms",
+   "to": "wk",
+   "text": "8.267196 × 10⁻¹⁰ wk"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "ms",
+   "to": "mo",
+   "text": "1.901324 × 10⁻¹⁰ mo"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "ms",
+   "to": "yr",
+   "text": "1.584437 × 10⁻¹¹ yr"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "s",
+   "to": "us",
+   "text": "500,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "s",
+   "to": "ms",
+   "text": "500 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "s",
+   "to": "s",
+   "text": "0.5 s"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "s",
+   "to": "min",
+   "text": "0.008333333 min"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "s",
+   "to": "h",
+   "text": "0.0001388889 h"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "s",
+   "to": "d",
+   "text": "0.000005787037 d"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "s",
+   "to": "wk",
+   "text": "8.267196 × 10⁻⁷ wk"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "s",
+   "to": "mo",
+   "text": "1.901324 × 10⁻⁷ mo"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "s",
+   "to": "yr",
+   "text": "1.584437 × 10⁻⁸ yr"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "min",
+   "to": "us",
+   "text": "30,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "min",
+   "to": "ms",
+   "text": "30,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "min",
+   "to": "s",
+   "text": "30 s"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "min",
+   "to": "min",
+   "text": "0.5 min"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "min",
+   "to": "h",
+   "text": "0.008333333 h"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "min",
+   "to": "d",
+   "text": "0.0003472222 d"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "min",
+   "to": "wk",
+   "text": "0.00004960317 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "min",
+   "to": "mo",
+   "text": "0.00001140795 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "min",
+   "to": "yr",
+   "text": "9.506622 × 10⁻⁷ yr"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "h",
+   "to": "us",
+   "text": "1,800,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "h",
+   "to": "ms",
+   "text": "1,800,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "h",
+   "to": "s",
+   "text": "1,800 s"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "h",
+   "to": "min",
+   "text": "30 min"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "h",
+   "to": "h",
+   "text": "0.5 h"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "h",
+   "to": "d",
+   "text": "0.02083333 d"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "h",
+   "to": "wk",
+   "text": "0.00297619 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "h",
+   "to": "mo",
+   "text": "0.0006844768 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "h",
+   "to": "yr",
+   "text": "0.00005703973 yr"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "d",
+   "to": "us",
+   "text": "43,200,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "d",
+   "to": "ms",
+   "text": "43,200,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "d",
+   "to": "s",
+   "text": "43,200 s"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "d",
+   "to": "min",
+   "text": "720 min"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "d",
+   "to": "h",
+   "text": "12 h"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "d",
+   "to": "d",
+   "text": "0.5 d"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "d",
+   "to": "wk",
+   "text": "0.07142857 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "d",
+   "to": "mo",
+   "text": "0.01642744 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "d",
+   "to": "yr",
+   "text": "0.001368954 yr"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "wk",
+   "to": "us",
+   "text": "302,400,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "wk",
+   "to": "ms",
+   "text": "302,400,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "wk",
+   "to": "s",
+   "text": "302,400 s"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "wk",
+   "to": "min",
+   "text": "5,040 min"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "wk",
+   "to": "h",
+   "text": "84 h"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "wk",
+   "to": "d",
+   "text": "3.5 d"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "wk",
+   "to": "wk",
+   "text": "0.5 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "wk",
+   "to": "mo",
+   "text": "0.1149921 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "wk",
+   "to": "yr",
+   "text": "0.009582675 yr"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "mo",
+   "to": "us",
+   "text": "1,314,873,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "mo",
+   "to": "ms",
+   "text": "1,314,873,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "mo",
+   "to": "s",
+   "text": "1,314,873 s"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "mo",
+   "to": "min",
+   "text": "21,914.55 min"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "mo",
+   "to": "h",
+   "text": "365.2425 h"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "mo",
+   "to": "d",
+   "text": "15.218438 d"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "mo",
+   "to": "wk",
+   "text": "2.174063 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "mo",
+   "to": "mo",
+   "text": "0.5 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "mo",
+   "to": "yr",
+   "text": "0.04166667 yr"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "yr",
+   "to": "us",
+   "text": "15,778,476,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "yr",
+   "to": "ms",
+   "text": "15,778,476,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "yr",
+   "to": "s",
+   "text": "15,778,476 s"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "yr",
+   "to": "min",
+   "text": "262,974.6 min"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "yr",
+   "to": "h",
+   "text": "4,382.91 h"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "yr",
+   "to": "d",
+   "text": "182.62125 d"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "yr",
+   "to": "wk",
+   "text": "26.08875 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "yr",
+   "to": "mo",
+   "text": "6 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.5,
+   "from": "yr",
+   "to": "yr",
+   "text": "0.5 yr"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "us",
+   "to": "us",
+   "text": "90 µs"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "us",
+   "to": "ms",
+   "text": "0.09 ms"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "us",
+   "to": "s",
+   "text": "0.00009 s"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "us",
+   "to": "min",
+   "text": "0.0000015 min"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "us",
+   "to": "h",
+   "text": "2.5 × 10⁻⁸ h"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "us",
+   "to": "d",
+   "text": "1.041667 × 10⁻⁹ d"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "us",
+   "to": "wk",
+   "text": "1.488095 × 10⁻¹⁰ wk"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "us",
+   "to": "mo",
+   "text": "3.422384 × 10⁻¹¹ mo"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "us",
+   "to": "yr",
+   "text": "2.851986 × 10⁻¹² yr"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "ms",
+   "to": "us",
+   "text": "90,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "ms",
+   "to": "ms",
+   "text": "90 ms"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "ms",
+   "to": "s",
+   "text": "0.09 s"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "ms",
+   "to": "min",
+   "text": "0.0015 min"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "ms",
+   "to": "h",
+   "text": "0.000025 h"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "ms",
+   "to": "d",
+   "text": "0.000001041667 d"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "ms",
+   "to": "wk",
+   "text": "1.488095 × 10⁻⁷ wk"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "ms",
+   "to": "mo",
+   "text": "3.422384 × 10⁻⁸ mo"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "ms",
+   "to": "yr",
+   "text": "2.851986 × 10⁻⁹ yr"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "s",
+   "to": "us",
+   "text": "90,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "s",
+   "to": "ms",
+   "text": "90,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "s",
+   "to": "s",
+   "text": "90 s"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "s",
+   "to": "min",
+   "text": "1.5 min"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "s",
+   "to": "h",
+   "text": "0.025 h"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "s",
+   "to": "d",
+   "text": "0.001041667 d"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "s",
+   "to": "wk",
+   "text": "0.0001488095 wk"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "s",
+   "to": "mo",
+   "text": "0.00003422384 mo"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "s",
+   "to": "yr",
+   "text": "0.000002851986 yr"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "min",
+   "to": "us",
+   "text": "5,400,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "min",
+   "to": "ms",
+   "text": "5,400,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "min",
+   "to": "s",
+   "text": "5,400 s"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "min",
+   "to": "min",
+   "text": "90 min"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "min",
+   "to": "h",
+   "text": "1.5 h"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "min",
+   "to": "d",
+   "text": "0.0625 d"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "min",
+   "to": "wk",
+   "text": "0.008928571 wk"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "min",
+   "to": "mo",
+   "text": "0.00205343 mo"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "min",
+   "to": "yr",
+   "text": "0.0001711192 yr"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "h",
+   "to": "us",
+   "text": "324,000,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "h",
+   "to": "ms",
+   "text": "324,000,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "h",
+   "to": "s",
+   "text": "324,000 s"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "h",
+   "to": "min",
+   "text": "5,400 min"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "h",
+   "to": "h",
+   "text": "90 h"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "h",
+   "to": "d",
+   "text": "3.75 d"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "h",
+   "to": "wk",
+   "text": "0.5357143 wk"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "h",
+   "to": "mo",
+   "text": "0.1232058 mo"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "h",
+   "to": "yr",
+   "text": "0.01026715 yr"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "d",
+   "to": "us",
+   "text": "7,776,000,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "d",
+   "to": "ms",
+   "text": "7,776,000,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "d",
+   "to": "s",
+   "text": "7,776,000 s"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "d",
+   "to": "min",
+   "text": "129,600 min"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "d",
+   "to": "h",
+   "text": "2,160 h"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "d",
+   "to": "d",
+   "text": "90 d"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "d",
+   "to": "wk",
+   "text": "12.857143 wk"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "d",
+   "to": "mo",
+   "text": "2.95694 mo"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "d",
+   "to": "yr",
+   "text": "0.2464116 yr"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "wk",
+   "to": "us",
+   "text": "54,432,000,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "wk",
+   "to": "ms",
+   "text": "54,432,000,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "wk",
+   "to": "s",
+   "text": "54,432,000 s"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "wk",
+   "to": "min",
+   "text": "907,200 min"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "wk",
+   "to": "h",
+   "text": "15,120 h"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "wk",
+   "to": "d",
+   "text": "630 d"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "wk",
+   "to": "wk",
+   "text": "90 wk"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "wk",
+   "to": "mo",
+   "text": "20.698577 mo"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "wk",
+   "to": "yr",
+   "text": "1.724881 yr"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "mo",
+   "to": "us",
+   "text": "236,677,140,000,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "mo",
+   "to": "ms",
+   "text": "236,677,140,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "mo",
+   "to": "s",
+   "text": "236,677,140 s"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "mo",
+   "to": "min",
+   "text": "3,944,619 min"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "mo",
+   "to": "h",
+   "text": "65,743.65 h"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "mo",
+   "to": "d",
+   "text": "2,739.31875 d"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "mo",
+   "to": "wk",
+   "text": "391.33125 wk"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "mo",
+   "to": "mo",
+   "text": "90 mo"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "mo",
+   "to": "yr",
+   "text": "7.5 yr"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "yr",
+   "to": "us",
+   "text": "2.840126 × 10¹⁵ µs"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "yr",
+   "to": "ms",
+   "text": "2,840,125,680,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "yr",
+   "to": "s",
+   "text": "2,840,125,680 s"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "yr",
+   "to": "min",
+   "text": "47,335,428 min"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "yr",
+   "to": "h",
+   "text": "788,923.8 h"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "yr",
+   "to": "d",
+   "text": "32,871.825 d"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "yr",
+   "to": "wk",
+   "text": "4,695.975 wk"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "yr",
+   "to": "mo",
+   "text": "1,080 mo"
+  },
+  {
+   "set": "time",
+   "value": 90,
+   "from": "yr",
+   "to": "yr",
+   "text": "90 yr"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "us",
+   "to": "us",
+   "text": "1 × 10¹⁵ µs"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "us",
+   "to": "ms",
+   "text": "1,000,000,000,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "us",
+   "to": "s",
+   "text": "1,000,000,000 s"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "us",
+   "to": "min",
+   "text": "16,666,666.6667 min"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "us",
+   "to": "h",
+   "text": "277,777.777778 h"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "us",
+   "to": "d",
+   "text": "11,574.074074 d"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "us",
+   "to": "wk",
+   "text": "1,653.439153 wk"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "us",
+   "to": "mo",
+   "text": "380.264862 mo"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "us",
+   "to": "yr",
+   "text": "31.688739 yr"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "ms",
+   "to": "us",
+   "text": "1 × 10¹⁸ µs"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "ms",
+   "to": "ms",
+   "text": "1 × 10¹⁵ ms"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "ms",
+   "to": "s",
+   "text": "1,000,000,000,000 s"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "ms",
+   "to": "min",
+   "text": "16,666,666,666.7 min"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "ms",
+   "to": "h",
+   "text": "277,777,777.778 h"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "ms",
+   "to": "d",
+   "text": "11,574,074.0741 d"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "ms",
+   "to": "wk",
+   "text": "1,653,439.15344 wk"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "ms",
+   "to": "mo",
+   "text": "380,264.862082 mo"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "ms",
+   "to": "yr",
+   "text": "31,688.738507 yr"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "s",
+   "to": "us",
+   "text": "1 × 10²¹ µs"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "s",
+   "to": "ms",
+   "text": "1 × 10¹⁸ ms"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "s",
+   "to": "s",
+   "text": "1 × 10¹⁵ s"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "s",
+   "to": "min",
+   "text": "16,666,666,666,700 min"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "s",
+   "to": "h",
+   "text": "277,777,777,778 h"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "s",
+   "to": "d",
+   "text": "11,574,074,074.1 d"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "s",
+   "to": "wk",
+   "text": "1,653,439,153.44 wk"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "s",
+   "to": "mo",
+   "text": "380,264,862.082 mo"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "s",
+   "to": "yr",
+   "text": "31,688,738.5068 yr"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "min",
+   "to": "us",
+   "text": "6 × 10²² µs"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "min",
+   "to": "ms",
+   "text": "6 × 10¹⁹ ms"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "min",
+   "to": "s",
+   "text": "6 × 10¹⁶ s"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "min",
+   "to": "min",
+   "text": "1 × 10¹⁵ min"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "min",
+   "to": "h",
+   "text": "16,666,666,666,700 h"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "min",
+   "to": "d",
+   "text": "694,444,444,444 d"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "min",
+   "to": "wk",
+   "text": "99,206,349,206.3 wk"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "min",
+   "to": "mo",
+   "text": "22,815,891,724.9 mo"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "min",
+   "to": "yr",
+   "text": "1,901,324,310.41 yr"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "h",
+   "to": "us",
+   "text": "3.6 × 10²⁴ µs"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "h",
+   "to": "ms",
+   "text": "3.6 × 10²¹ ms"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "h",
+   "to": "s",
+   "text": "3.6 × 10¹⁸ s"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "h",
+   "to": "min",
+   "text": "6 × 10¹⁶ min"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "h",
+   "to": "h",
+   "text": "1 × 10¹⁵ h"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "h",
+   "to": "d",
+   "text": "41,666,666,666,700 d"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "h",
+   "to": "wk",
+   "text": "5,952,380,952,380 wk"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "h",
+   "to": "mo",
+   "text": "1,368,953,503,490 mo"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "h",
+   "to": "yr",
+   "text": "114,079,458,625 yr"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "d",
+   "to": "us",
+   "text": "8.64 × 10²⁵ µs"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "d",
+   "to": "ms",
+   "text": "8.64 × 10²² ms"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "d",
+   "to": "s",
+   "text": "8.64 × 10¹⁹ s"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "d",
+   "to": "min",
+   "text": "1.44 × 10¹⁸ min"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "d",
+   "to": "h",
+   "text": "2.4 × 10¹⁶ h"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "d",
+   "to": "d",
+   "text": "1 × 10¹⁵ d"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "d",
+   "to": "wk",
+   "text": "142,857,142,857,000 wk"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "d",
+   "to": "mo",
+   "text": "32,854,884,083,900 mo"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "d",
+   "to": "yr",
+   "text": "2,737,907,006,990 yr"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "wk",
+   "to": "us",
+   "text": "6.048 × 10²⁶ µs"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "wk",
+   "to": "ms",
+   "text": "6.048 × 10²³ ms"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "wk",
+   "to": "s",
+   "text": "6.048 × 10²⁰ s"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "wk",
+   "to": "min",
+   "text": "1.008 × 10¹⁹ min"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "wk",
+   "to": "h",
+   "text": "1.68 × 10¹⁷ h"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "wk",
+   "to": "d",
+   "text": "7 × 10¹⁵ d"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "wk",
+   "to": "wk",
+   "text": "1 × 10¹⁵ wk"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "wk",
+   "to": "mo",
+   "text": "229,984,188,587,000 mo"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "wk",
+   "to": "yr",
+   "text": "19,165,349,048,900 yr"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "mo",
+   "to": "us",
+   "text": "2.629746 × 10²⁷ µs"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "mo",
+   "to": "ms",
+   "text": "2.629746 × 10²⁴ ms"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "mo",
+   "to": "s",
+   "text": "2.629746 × 10²¹ s"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "mo",
+   "to": "min",
+   "text": "4.38291 × 10¹⁹ min"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "mo",
+   "to": "h",
+   "text": "7.30485 × 10¹⁷ h"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "mo",
+   "to": "d",
+   "text": "3.043688 × 10¹⁶ d"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "mo",
+   "to": "wk",
+   "text": "4.348125 × 10¹⁵ wk"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "mo",
+   "to": "mo",
+   "text": "1 × 10¹⁵ mo"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "mo",
+   "to": "yr",
+   "text": "83,333,333,333,300 yr"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "yr",
+   "to": "us",
+   "text": "3.155695 × 10²⁸ µs"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "yr",
+   "to": "ms",
+   "text": "3.155695 × 10²⁵ ms"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "yr",
+   "to": "s",
+   "text": "3.155695 × 10²² s"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "yr",
+   "to": "min",
+   "text": "5.259492 × 10²⁰ min"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "yr",
+   "to": "h",
+   "text": "8.76582 × 10¹⁸ h"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "yr",
+   "to": "d",
+   "text": "3.652425 × 10¹⁷ d"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "yr",
+   "to": "wk",
+   "text": "5.21775 × 10¹⁶ wk"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "yr",
+   "to": "mo",
+   "text": "1.2 × 10¹⁶ mo"
+  },
+  {
+   "set": "time",
+   "value": 1000000000000000,
+   "from": "yr",
+   "to": "yr",
+   "text": "1 × 10¹⁵ yr"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "us",
+   "to": "us",
+   "text": "0.001 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "us",
+   "to": "ms",
+   "text": "0.000001 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "us",
+   "to": "s",
+   "text": "1 × 10⁻⁹ s"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "us",
+   "to": "min",
+   "text": "1.666667 × 10⁻¹¹ min"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "us",
+   "to": "h",
+   "text": "2.777778 × 10⁻¹³ h"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "us",
+   "to": "d",
+   "text": "1.157407 × 10⁻¹⁴ d"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "us",
+   "to": "wk",
+   "text": "1.653439 × 10⁻¹⁵ wk"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "us",
+   "to": "mo",
+   "text": "3.802649 × 10⁻¹⁶ mo"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "us",
+   "to": "yr",
+   "text": "3.168874 × 10⁻¹⁷ yr"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "ms",
+   "to": "us",
+   "text": "1 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "ms",
+   "to": "ms",
+   "text": "0.001 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "ms",
+   "to": "s",
+   "text": "0.000001 s"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "ms",
+   "to": "min",
+   "text": "1.666667 × 10⁻⁸ min"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "ms",
+   "to": "h",
+   "text": "2.777778 × 10⁻¹⁰ h"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "ms",
+   "to": "d",
+   "text": "1.157407 × 10⁻¹¹ d"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "ms",
+   "to": "wk",
+   "text": "1.653439 × 10⁻¹² wk"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "ms",
+   "to": "mo",
+   "text": "3.802649 × 10⁻¹³ mo"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "ms",
+   "to": "yr",
+   "text": "3.168874 × 10⁻¹⁴ yr"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "s",
+   "to": "us",
+   "text": "1,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "s",
+   "to": "ms",
+   "text": "1 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "s",
+   "to": "s",
+   "text": "0.001 s"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "s",
+   "to": "min",
+   "text": "0.00001666667 min"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "s",
+   "to": "h",
+   "text": "2.777778 × 10⁻⁷ h"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "s",
+   "to": "d",
+   "text": "1.157407 × 10⁻⁸ d"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "s",
+   "to": "wk",
+   "text": "1.653439 × 10⁻⁹ wk"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "s",
+   "to": "mo",
+   "text": "3.802649 × 10⁻¹⁰ mo"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "s",
+   "to": "yr",
+   "text": "3.168874 × 10⁻¹¹ yr"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "min",
+   "to": "us",
+   "text": "60,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "min",
+   "to": "ms",
+   "text": "60 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "min",
+   "to": "s",
+   "text": "0.06 s"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "min",
+   "to": "min",
+   "text": "0.001 min"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "min",
+   "to": "h",
+   "text": "0.00001666667 h"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "min",
+   "to": "d",
+   "text": "6.944444 × 10⁻⁷ d"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "min",
+   "to": "wk",
+   "text": "9.920635 × 10⁻⁸ wk"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "min",
+   "to": "mo",
+   "text": "2.281589 × 10⁻⁸ mo"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "min",
+   "to": "yr",
+   "text": "1.901324 × 10⁻⁹ yr"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "h",
+   "to": "us",
+   "text": "3,600,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "h",
+   "to": "ms",
+   "text": "3,600 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "h",
+   "to": "s",
+   "text": "3.6 s"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "h",
+   "to": "min",
+   "text": "0.06 min"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "h",
+   "to": "h",
+   "text": "0.001 h"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "h",
+   "to": "d",
+   "text": "0.00004166667 d"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "h",
+   "to": "wk",
+   "text": "0.000005952381 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "h",
+   "to": "mo",
+   "text": "0.000001368954 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "h",
+   "to": "yr",
+   "text": "1.140795 × 10⁻⁷ yr"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "d",
+   "to": "us",
+   "text": "86,400,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "d",
+   "to": "ms",
+   "text": "86,400 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "d",
+   "to": "s",
+   "text": "86.4 s"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "d",
+   "to": "min",
+   "text": "1.44 min"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "d",
+   "to": "h",
+   "text": "0.024 h"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "d",
+   "to": "d",
+   "text": "0.001 d"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "d",
+   "to": "wk",
+   "text": "0.0001428571 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "d",
+   "to": "mo",
+   "text": "0.00003285488 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "d",
+   "to": "yr",
+   "text": "0.000002737907 yr"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "wk",
+   "to": "us",
+   "text": "604,800,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "wk",
+   "to": "ms",
+   "text": "604,800 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "wk",
+   "to": "s",
+   "text": "604.8 s"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "wk",
+   "to": "min",
+   "text": "10.08 min"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "wk",
+   "to": "h",
+   "text": "0.168 h"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "wk",
+   "to": "d",
+   "text": "0.007 d"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "wk",
+   "to": "wk",
+   "text": "0.001 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "wk",
+   "to": "mo",
+   "text": "0.0002299842 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "wk",
+   "to": "yr",
+   "text": "0.00001916535 yr"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "mo",
+   "to": "us",
+   "text": "2,629,746,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "mo",
+   "to": "ms",
+   "text": "2,629,746 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "mo",
+   "to": "s",
+   "text": "2,629.746 s"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "mo",
+   "to": "min",
+   "text": "43.8291 min"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "mo",
+   "to": "h",
+   "text": "0.730485 h"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "mo",
+   "to": "d",
+   "text": "0.03043688 d"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "mo",
+   "to": "wk",
+   "text": "0.004348125 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "mo",
+   "to": "mo",
+   "text": "0.001 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "mo",
+   "to": "yr",
+   "text": "0.00008333333 yr"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "yr",
+   "to": "us",
+   "text": "31,556,952,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "yr",
+   "to": "ms",
+   "text": "31,556,952 ms"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "yr",
+   "to": "s",
+   "text": "31,556.952 s"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "yr",
+   "to": "min",
+   "text": "525.9492 min"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "yr",
+   "to": "h",
+   "text": "8.76582 h"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "yr",
+   "to": "d",
+   "text": "0.3652425 d"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "yr",
+   "to": "wk",
+   "text": "0.0521775 wk"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "yr",
+   "to": "mo",
+   "text": "0.012 mo"
+  },
+  {
+   "set": "time",
+   "value": 0.001,
+   "from": "yr",
+   "to": "yr",
+   "text": "0.001 yr"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "us",
+   "to": "us",
+   "text": "123,456.789 µs"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "us",
+   "to": "ms",
+   "text": "123.456789 ms"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "us",
+   "to": "s",
+   "text": "0.1234568 s"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "us",
+   "to": "min",
+   "text": "0.002057613 min"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "us",
+   "to": "h",
+   "text": "0.00003429355 h"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "us",
+   "to": "d",
+   "text": "0.000001428898 d"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "us",
+   "to": "wk",
+   "text": "2.041283 × 10⁻⁷ wk"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "us",
+   "to": "mo",
+   "text": "4.694628 × 10⁻⁸ mo"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "us",
+   "to": "yr",
+   "text": "3.91219 × 10⁻⁹ yr"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "ms",
+   "to": "us",
+   "text": "123,456,789 µs"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "ms",
+   "to": "ms",
+   "text": "123,456.789 ms"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "ms",
+   "to": "s",
+   "text": "123.456789 s"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "ms",
+   "to": "min",
+   "text": "2.057613 min"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "ms",
+   "to": "h",
+   "text": "0.03429355 h"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "ms",
+   "to": "d",
+   "text": "0.001428898 d"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "ms",
+   "to": "wk",
+   "text": "0.0002041283 wk"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "ms",
+   "to": "mo",
+   "text": "0.00004694628 mo"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "ms",
+   "to": "yr",
+   "text": "0.00000391219 yr"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "s",
+   "to": "us",
+   "text": "123,456,789,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "s",
+   "to": "ms",
+   "text": "123,456,789 ms"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "s",
+   "to": "s",
+   "text": "123,456.789 s"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "s",
+   "to": "min",
+   "text": "2,057.61315 min"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "s",
+   "to": "h",
+   "text": "34.293553 h"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "s",
+   "to": "d",
+   "text": "1.428898 d"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "s",
+   "to": "wk",
+   "text": "0.2041283 wk"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "s",
+   "to": "mo",
+   "text": "0.04694628 mo"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "s",
+   "to": "yr",
+   "text": "0.00391219 yr"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "min",
+   "to": "us",
+   "text": "7,407,407,340,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "min",
+   "to": "ms",
+   "text": "7,407,407,340 ms"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "min",
+   "to": "s",
+   "text": "7,407,407.34 s"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "min",
+   "to": "min",
+   "text": "123,456.789 min"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "min",
+   "to": "h",
+   "text": "2,057.61315 h"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "min",
+   "to": "d",
+   "text": "85.733881 d"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "min",
+   "to": "wk",
+   "text": "12.247697 wk"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "min",
+   "to": "mo",
+   "text": "2.816777 mo"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "min",
+   "to": "yr",
+   "text": "0.2347314 yr"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "h",
+   "to": "us",
+   "text": "444,444,440,400,000 µs"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "h",
+   "to": "ms",
+   "text": "444,444,440,400 ms"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "h",
+   "to": "s",
+   "text": "444,444,440.4 s"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "h",
+   "to": "min",
+   "text": "7,407,407.34 min"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "h",
+   "to": "h",
+   "text": "123,456.789 h"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "h",
+   "to": "d",
+   "text": "5,144.032875 d"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "h",
+   "to": "wk",
+   "text": "734.861839 wk"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "h",
+   "to": "mo",
+   "text": "169.006604 mo"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "h",
+   "to": "yr",
+   "text": "14.083884 yr"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "d",
+   "to": "us",
+   "text": "1.066667 × 10¹⁶ µs"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "d",
+   "to": "ms",
+   "text": "10,666,666,569,600 ms"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "d",
+   "to": "s",
+   "text": "10,666,666,569.6 s"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "d",
+   "to": "min",
+   "text": "177,777,776.16 min"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "d",
+   "to": "h",
+   "text": "2,962,962.936 h"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "d",
+   "to": "d",
+   "text": "123,456.789 d"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "d",
+   "to": "wk",
+   "text": "17,636.684143 wk"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "d",
+   "to": "mo",
+   "text": "4,056.158492 mo"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "d",
+   "to": "yr",
+   "text": "338.013208 yr"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "wk",
+   "to": "us",
+   "text": "7.466667 × 10¹⁶ µs"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "wk",
+   "to": "ms",
+   "text": "74,666,665,987,200 ms"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "wk",
+   "to": "s",
+   "text": "74,666,665,987.2 s"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "wk",
+   "to": "min",
+   "text": "1,244,444,433.12 min"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "wk",
+   "to": "h",
+   "text": "20,740,740.552 h"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "wk",
+   "to": "d",
+   "text": "864,197.523 d"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "wk",
+   "to": "wk",
+   "text": "123,456.789 wk"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "wk",
+   "to": "mo",
+   "text": "28,393.109444 mo"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "wk",
+   "to": "yr",
+   "text": "2,366.092454 yr"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "mo",
+   "to": "us",
+   "text": "3.2466 × 10¹⁷ µs"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "mo",
+   "to": "ms",
+   "text": "324,659,997,046,000 ms"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "mo",
+   "to": "s",
+   "text": "324,659,997,046 s"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "mo",
+   "to": "min",
+   "text": "5,410,999,950.76 min"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "mo",
+   "to": "h",
+   "text": "90,183,332.5127 h"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "mo",
+   "to": "d",
+   "text": "3,757,638.85469 d"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "mo",
+   "to": "wk",
+   "text": "536,805.550671 wk"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "mo",
+   "to": "mo",
+   "text": "123,456.789 mo"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "mo",
+   "to": "yr",
+   "text": "10,288.06575 yr"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "yr",
+   "to": "us",
+   "text": "3.89592 × 10¹⁸ µs"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "yr",
+   "to": "ms",
+   "text": "3.89592 × 10¹⁵ ms"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "yr",
+   "to": "s",
+   "text": "3,895,919,964,550 s"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "yr",
+   "to": "min",
+   "text": "64,931,999,409.1 min"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "yr",
+   "to": "h",
+   "text": "1,082,199,990.15 h"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "yr",
+   "to": "d",
+   "text": "45,091,666.2563 d"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "yr",
+   "to": "wk",
+   "text": "6,441,666.60805 wk"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "yr",
+   "to": "mo",
+   "text": "1,481,481.468 mo"
+  },
+  {
+   "set": "time",
+   "value": 123456.789,
+   "from": "yr",
+   "to": "yr",
+   "text": "123,456.789 yr"
+  }
+ ],
+ "converterReads": [
+  {
+   "set": "speed",
+   "input": "",
+   "out": {
+    "hint": "Enter a speed to convert."
+   }
+  },
+  {
+   "set": "speed",
+   "input": " ",
+   "out": {
+    "hint": "Enter a speed to convert."
+   }
+  },
+  {
+   "set": "speed",
+   "input": ".",
+   "out": {
+    "hint": "Finish typing the number."
+   }
+  },
+  {
+   "set": "speed",
+   "input": "-",
+   "out": {
+    "hint": "Finish typing the number."
+   }
+  },
+  {
+   "set": "speed",
+   "input": "+",
+   "out": {
+    "hint": "Finish typing the number."
+   }
+  },
+  {
+   "set": "speed",
+   "input": "-5",
+   "out": {
+    "error": "Enter a speed of 0 or more."
+   }
+  },
+  {
+   "set": "speed",
+   "input": "−5",
+   "out": {
+    "error": "Enter a speed of 0 or more."
+   }
+  },
+  {
+   "set": "speed",
+   "input": "abc",
+   "out": {
+    "error": "Enter a valid number, like 100 or 62.5."
+   }
+  },
+  {
+   "set": "speed",
+   "input": "1,250.5",
+   "out": {
+    "value": 1250.5
+   }
+  },
+  {
+   "set": "speed",
+   "input": "1,25",
+   "out": {
+    "error": "Enter a valid number, like 100 or 62.5."
+   }
+  },
+  {
+   "set": "speed",
+   "input": "12.",
+   "out": {
+    "value": 12
+   }
+  },
+  {
+   "set": "speed",
+   "input": ".5",
+   "out": {
+    "value": 0.5
+   }
+  },
+  {
+   "set": "speed",
+   "input": "+7",
+   "out": {
+    "value": 7
+   }
+  },
+  {
+   "set": "speed",
+   "input": "1e3",
+   "out": {
+    "error": "Enter a valid number, like 100 or 62.5."
+   }
+  },
+  {
+   "set": "speed",
+   "input": "1000000000000000",
+   "out": {
+    "value": 1000000000000000
+   }
+  },
+  {
+   "set": "speed",
+   "input": "1000000000000001",
+   "out": {
+    "error": "Enter a speed up to 1,000,000,000,000,000."
+   }
+  },
+  {
+   "set": "speed",
+   "input": "0",
+   "out": {
+    "value": 0
+   }
+  },
+  {
+   "set": "speed",
+   "from": "mps",
+   "to": "mps",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "speed",
+   "from": "mps",
+   "to": "kph",
+   "formula": "km/h = m/s × 3.6"
+  },
+  {
+   "set": "speed",
+   "from": "mps",
+   "to": "mph",
+   "formula": "mph = m/s × 2.236936"
+  },
+  {
+   "set": "speed",
+   "from": "mps",
+   "to": "fps",
+   "formula": "ft/s = m/s × 3.28084"
+  },
+  {
+   "set": "speed",
+   "from": "mps",
+   "to": "knot",
+   "formula": "kn = m/s × 1.943844"
+  },
+  {
+   "set": "speed",
+   "from": "mps",
+   "to": "mach",
+   "formula": "Mach = m/s ÷ 340.29"
+  },
+  {
+   "set": "speed",
+   "from": "kph",
+   "to": "mps",
+   "formula": "m/s = km/h ÷ 3.6"
+  },
+  {
+   "set": "speed",
+   "from": "kph",
+   "to": "kph",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "speed",
+   "from": "kph",
+   "to": "mph",
+   "formula": "mph = km/h ÷ 1.609344"
+  },
+  {
+   "set": "speed",
+   "from": "kph",
+   "to": "fps",
+   "formula": "ft/s = km/h ÷ 1.09728"
+  },
+  {
+   "set": "speed",
+   "from": "kph",
+   "to": "knot",
+   "formula": "kn = km/h ÷ 1.852"
+  },
+  {
+   "set": "speed",
+   "from": "kph",
+   "to": "mach",
+   "formula": "Mach = km/h ÷ 1,225.044"
+  },
+  {
+   "set": "speed",
+   "from": "mph",
+   "to": "mps",
+   "formula": "m/s = mph ÷ 2.236936"
+  },
+  {
+   "set": "speed",
+   "from": "mph",
+   "to": "kph",
+   "formula": "km/h = mph × 1.609344"
+  },
+  {
+   "set": "speed",
+   "from": "mph",
+   "to": "mph",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "speed",
+   "from": "mph",
+   "to": "fps",
+   "formula": "ft/s = mph × 1.466667"
+  },
+  {
+   "set": "speed",
+   "from": "mph",
+   "to": "knot",
+   "formula": "kn = mph ÷ 1.150779"
+  },
+  {
+   "set": "speed",
+   "from": "mph",
+   "to": "mach",
+   "formula": "Mach = mph ÷ 761.207051"
+  },
+  {
+   "set": "speed",
+   "from": "fps",
+   "to": "mps",
+   "formula": "m/s = ft/s ÷ 3.28084"
+  },
+  {
+   "set": "speed",
+   "from": "fps",
+   "to": "kph",
+   "formula": "km/h = ft/s × 1.09728"
+  },
+  {
+   "set": "speed",
+   "from": "fps",
+   "to": "mph",
+   "formula": "mph = ft/s ÷ 1.466667"
+  },
+  {
+   "set": "speed",
+   "from": "fps",
+   "to": "fps",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "speed",
+   "from": "fps",
+   "to": "knot",
+   "formula": "kn = ft/s ÷ 1.68781"
+  },
+  {
+   "set": "speed",
+   "from": "fps",
+   "to": "mach",
+   "formula": "Mach = ft/s ÷ 1,116.437008"
+  },
+  {
+   "set": "speed",
+   "from": "knot",
+   "to": "mps",
+   "formula": "m/s = kn ÷ 1.943844"
+  },
+  {
+   "set": "speed",
+   "from": "knot",
+   "to": "kph",
+   "formula": "km/h = kn × 1.852"
+  },
+  {
+   "set": "speed",
+   "from": "knot",
+   "to": "mph",
+   "formula": "mph = kn × 1.150779"
+  },
+  {
+   "set": "speed",
+   "from": "knot",
+   "to": "fps",
+   "formula": "ft/s = kn × 1.68781"
+  },
+  {
+   "set": "speed",
+   "from": "knot",
+   "to": "knot",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "speed",
+   "from": "knot",
+   "to": "mach",
+   "formula": "Mach = kn ÷ 661.470842"
+  },
+  {
+   "set": "speed",
+   "from": "mach",
+   "to": "mps",
+   "formula": "m/s = Mach × 340.29"
+  },
+  {
+   "set": "speed",
+   "from": "mach",
+   "to": "kph",
+   "formula": "km/h = Mach × 1,225.044"
+  },
+  {
+   "set": "speed",
+   "from": "mach",
+   "to": "mph",
+   "formula": "mph = Mach × 761.207051"
+  },
+  {
+   "set": "speed",
+   "from": "mach",
+   "to": "fps",
+   "formula": "ft/s = Mach × 1,116.437008"
+  },
+  {
+   "set": "speed",
+   "from": "mach",
+   "to": "knot",
+   "formula": "kn = Mach × 661.470842"
+  },
+  {
+   "set": "speed",
+   "from": "mach",
+   "to": "mach",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "time",
+   "input": "",
+   "out": {
+    "hint": "Enter a duration to convert."
+   }
+  },
+  {
+   "set": "time",
+   "input": " ",
+   "out": {
+    "hint": "Enter a duration to convert."
+   }
+  },
+  {
+   "set": "time",
+   "input": ".",
+   "out": {
+    "hint": "Finish typing the number."
+   }
+  },
+  {
+   "set": "time",
+   "input": "-",
+   "out": {
+    "hint": "Finish typing the number."
+   }
+  },
+  {
+   "set": "time",
+   "input": "+",
+   "out": {
+    "hint": "Finish typing the number."
+   }
+  },
+  {
+   "set": "time",
+   "input": "-5",
+   "out": {
+    "error": "Enter a duration of 0 or more."
+   }
+  },
+  {
+   "set": "time",
+   "input": "−5",
+   "out": {
+    "error": "Enter a duration of 0 or more."
+   }
+  },
+  {
+   "set": "time",
+   "input": "abc",
+   "out": {
+    "error": "Enter a valid number, like 90 or 1.5."
+   }
+  },
+  {
+   "set": "time",
+   "input": "1,250.5",
+   "out": {
+    "value": 1250.5
+   }
+  },
+  {
+   "set": "time",
+   "input": "1,25",
+   "out": {
+    "error": "Enter a valid number, like 90 or 1.5."
+   }
+  },
+  {
+   "set": "time",
+   "input": "12.",
+   "out": {
+    "value": 12
+   }
+  },
+  {
+   "set": "time",
+   "input": ".5",
+   "out": {
+    "value": 0.5
+   }
+  },
+  {
+   "set": "time",
+   "input": "+7",
+   "out": {
+    "value": 7
+   }
+  },
+  {
+   "set": "time",
+   "input": "1e3",
+   "out": {
+    "error": "Enter a valid number, like 90 or 1.5."
+   }
+  },
+  {
+   "set": "time",
+   "input": "1000000000000000",
+   "out": {
+    "value": 1000000000000000
+   }
+  },
+  {
+   "set": "time",
+   "input": "1000000000000001",
+   "out": {
+    "error": "Enter a duration up to 1,000,000,000,000,000."
+   }
+  },
+  {
+   "set": "time",
+   "input": "0",
+   "out": {
+    "value": 0
+   }
+  },
+  {
+   "set": "time",
+   "from": "us",
+   "to": "us",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "time",
+   "from": "us",
+   "to": "ms",
+   "formula": "ms = µs ÷ 1,000"
+  },
+  {
+   "set": "time",
+   "from": "us",
+   "to": "s",
+   "formula": "s = µs ÷ 1,000,000"
+  },
+  {
+   "set": "time",
+   "from": "us",
+   "to": "min",
+   "formula": "min = µs ÷ 60,000,000"
+  },
+  {
+   "set": "time",
+   "from": "us",
+   "to": "h",
+   "formula": "h = µs ÷ 3,600,000,000"
+  },
+  {
+   "set": "time",
+   "from": "us",
+   "to": "d",
+   "formula": "d = µs ÷ 86,400,000,000"
+  },
+  {
+   "set": "time",
+   "from": "us",
+   "to": "wk",
+   "formula": "wk = µs ÷ 604,800,000,000"
+  },
+  {
+   "set": "time",
+   "from": "us",
+   "to": "mo",
+   "formula": "mo = µs ÷ 2,629,746,000,000"
+  },
+  {
+   "set": "time",
+   "from": "us",
+   "to": "yr",
+   "formula": "yr = µs ÷ 31,556,952,000,000"
+  },
+  {
+   "set": "time",
+   "from": "ms",
+   "to": "us",
+   "formula": "µs = ms × 1,000"
+  },
+  {
+   "set": "time",
+   "from": "ms",
+   "to": "ms",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "time",
+   "from": "ms",
+   "to": "s",
+   "formula": "s = ms ÷ 1,000"
+  },
+  {
+   "set": "time",
+   "from": "ms",
+   "to": "min",
+   "formula": "min = ms ÷ 60,000"
+  },
+  {
+   "set": "time",
+   "from": "ms",
+   "to": "h",
+   "formula": "h = ms ÷ 3,600,000"
+  },
+  {
+   "set": "time",
+   "from": "ms",
+   "to": "d",
+   "formula": "d = ms ÷ 86,400,000"
+  },
+  {
+   "set": "time",
+   "from": "ms",
+   "to": "wk",
+   "formula": "wk = ms ÷ 604,800,000"
+  },
+  {
+   "set": "time",
+   "from": "ms",
+   "to": "mo",
+   "formula": "mo = ms ÷ 2,629,746,000"
+  },
+  {
+   "set": "time",
+   "from": "ms",
+   "to": "yr",
+   "formula": "yr = ms ÷ 31,556,952,000"
+  },
+  {
+   "set": "time",
+   "from": "s",
+   "to": "us",
+   "formula": "µs = s × 1,000,000"
+  },
+  {
+   "set": "time",
+   "from": "s",
+   "to": "ms",
+   "formula": "ms = s × 1,000"
+  },
+  {
+   "set": "time",
+   "from": "s",
+   "to": "s",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "time",
+   "from": "s",
+   "to": "min",
+   "formula": "min = s ÷ 60"
+  },
+  {
+   "set": "time",
+   "from": "s",
+   "to": "h",
+   "formula": "h = s ÷ 3,600"
+  },
+  {
+   "set": "time",
+   "from": "s",
+   "to": "d",
+   "formula": "d = s ÷ 86,400"
+  },
+  {
+   "set": "time",
+   "from": "s",
+   "to": "wk",
+   "formula": "wk = s ÷ 604,800"
+  },
+  {
+   "set": "time",
+   "from": "s",
+   "to": "mo",
+   "formula": "mo = s ÷ 2,629,746"
+  },
+  {
+   "set": "time",
+   "from": "s",
+   "to": "yr",
+   "formula": "yr = s ÷ 31,556,952"
+  },
+  {
+   "set": "time",
+   "from": "min",
+   "to": "us",
+   "formula": "µs = min × 60,000,000"
+  },
+  {
+   "set": "time",
+   "from": "min",
+   "to": "ms",
+   "formula": "ms = min × 60,000"
+  },
+  {
+   "set": "time",
+   "from": "min",
+   "to": "s",
+   "formula": "s = min × 60"
+  },
+  {
+   "set": "time",
+   "from": "min",
+   "to": "min",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "time",
+   "from": "min",
+   "to": "h",
+   "formula": "h = min ÷ 60"
+  },
+  {
+   "set": "time",
+   "from": "min",
+   "to": "d",
+   "formula": "d = min ÷ 1,440"
+  },
+  {
+   "set": "time",
+   "from": "min",
+   "to": "wk",
+   "formula": "wk = min ÷ 10,080"
+  },
+  {
+   "set": "time",
+   "from": "min",
+   "to": "mo",
+   "formula": "mo = min ÷ 43,829.1"
+  },
+  {
+   "set": "time",
+   "from": "min",
+   "to": "yr",
+   "formula": "yr = min ÷ 525,949.2"
+  },
+  {
+   "set": "time",
+   "from": "h",
+   "to": "us",
+   "formula": "µs = h × 3,600,000,000"
+  },
+  {
+   "set": "time",
+   "from": "h",
+   "to": "ms",
+   "formula": "ms = h × 3,600,000"
+  },
+  {
+   "set": "time",
+   "from": "h",
+   "to": "s",
+   "formula": "s = h × 3,600"
+  },
+  {
+   "set": "time",
+   "from": "h",
+   "to": "min",
+   "formula": "min = h × 60"
+  },
+  {
+   "set": "time",
+   "from": "h",
+   "to": "h",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "time",
+   "from": "h",
+   "to": "d",
+   "formula": "d = h ÷ 24"
+  },
+  {
+   "set": "time",
+   "from": "h",
+   "to": "wk",
+   "formula": "wk = h ÷ 168"
+  },
+  {
+   "set": "time",
+   "from": "h",
+   "to": "mo",
+   "formula": "mo = h ÷ 730.485"
+  },
+  {
+   "set": "time",
+   "from": "h",
+   "to": "yr",
+   "formula": "yr = h ÷ 8,765.82"
+  },
+  {
+   "set": "time",
+   "from": "d",
+   "to": "us",
+   "formula": "µs = d × 86,400,000,000"
+  },
+  {
+   "set": "time",
+   "from": "d",
+   "to": "ms",
+   "formula": "ms = d × 86,400,000"
+  },
+  {
+   "set": "time",
+   "from": "d",
+   "to": "s",
+   "formula": "s = d × 86,400"
+  },
+  {
+   "set": "time",
+   "from": "d",
+   "to": "min",
+   "formula": "min = d × 1,440"
+  },
+  {
+   "set": "time",
+   "from": "d",
+   "to": "h",
+   "formula": "h = d × 24"
+  },
+  {
+   "set": "time",
+   "from": "d",
+   "to": "d",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "time",
+   "from": "d",
+   "to": "wk",
+   "formula": "wk = d ÷ 7"
+  },
+  {
+   "set": "time",
+   "from": "d",
+   "to": "mo",
+   "formula": "mo = d ÷ 30.436875"
+  },
+  {
+   "set": "time",
+   "from": "d",
+   "to": "yr",
+   "formula": "yr = d ÷ 365.2425"
+  },
+  {
+   "set": "time",
+   "from": "wk",
+   "to": "us",
+   "formula": "µs = wk × 604,800,000,000"
+  },
+  {
+   "set": "time",
+   "from": "wk",
+   "to": "ms",
+   "formula": "ms = wk × 604,800,000"
+  },
+  {
+   "set": "time",
+   "from": "wk",
+   "to": "s",
+   "formula": "s = wk × 604,800"
+  },
+  {
+   "set": "time",
+   "from": "wk",
+   "to": "min",
+   "formula": "min = wk × 10,080"
+  },
+  {
+   "set": "time",
+   "from": "wk",
+   "to": "h",
+   "formula": "h = wk × 168"
+  },
+  {
+   "set": "time",
+   "from": "wk",
+   "to": "d",
+   "formula": "d = wk × 7"
+  },
+  {
+   "set": "time",
+   "from": "wk",
+   "to": "wk",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "time",
+   "from": "wk",
+   "to": "mo",
+   "formula": "mo = wk ÷ 4.348125"
+  },
+  {
+   "set": "time",
+   "from": "wk",
+   "to": "yr",
+   "formula": "yr = wk ÷ 52.1775"
+  },
+  {
+   "set": "time",
+   "from": "mo",
+   "to": "us",
+   "formula": "µs = mo × 2,629,746,000,000"
+  },
+  {
+   "set": "time",
+   "from": "mo",
+   "to": "ms",
+   "formula": "ms = mo × 2,629,746,000"
+  },
+  {
+   "set": "time",
+   "from": "mo",
+   "to": "s",
+   "formula": "s = mo × 2,629,746"
+  },
+  {
+   "set": "time",
+   "from": "mo",
+   "to": "min",
+   "formula": "min = mo × 43,829.1"
+  },
+  {
+   "set": "time",
+   "from": "mo",
+   "to": "h",
+   "formula": "h = mo × 730.485"
+  },
+  {
+   "set": "time",
+   "from": "mo",
+   "to": "d",
+   "formula": "d = mo × 30.436875"
+  },
+  {
+   "set": "time",
+   "from": "mo",
+   "to": "wk",
+   "formula": "wk = mo × 4.348125"
+  },
+  {
+   "set": "time",
+   "from": "mo",
+   "to": "mo",
+   "formula": "Same unit, no conversion"
+  },
+  {
+   "set": "time",
+   "from": "mo",
+   "to": "yr",
+   "formula": "yr = mo ÷ 12"
+  },
+  {
+   "set": "time",
+   "from": "yr",
+   "to": "us",
+   "formula": "µs = yr × 31,556,952,000,000"
+  },
+  {
+   "set": "time",
+   "from": "yr",
+   "to": "ms",
+   "formula": "ms = yr × 31,556,952,000"
+  },
+  {
+   "set": "time",
+   "from": "yr",
+   "to": "s",
+   "formula": "s = yr × 31,556,952"
+  },
+  {
+   "set": "time",
+   "from": "yr",
+   "to": "min",
+   "formula": "min = yr × 525,949.2"
+  },
+  {
+   "set": "time",
+   "from": "yr",
+   "to": "h",
+   "formula": "h = yr × 8,765.82"
+  },
+  {
+   "set": "time",
+   "from": "yr",
+   "to": "d",
+   "formula": "d = yr × 365.2425"
+  },
+  {
+   "set": "time",
+   "from": "yr",
+   "to": "wk",
+   "formula": "wk = yr × 52.1775"
+  },
+  {
+   "set": "time",
+   "from": "yr",
+   "to": "mo",
+   "formula": "mo = yr × 12"
+  },
+  {
+   "set": "time",
+   "from": "yr",
+   "to": "yr",
+   "formula": "Same unit, no conversion"
+  }
+ ],
+ "temperature": [
+  {
+   "from": "C",
+   "to": "C",
+   "input": "25",
+   "read": {
+    "value": 25
+   },
+   "expression": "25 °C",
+   "result": "25 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "25",
+   "read": {
+    "value": 25
+   },
+   "expression": "25 °C",
+   "result": "77 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "25",
+   "read": {
+    "value": 25
+   },
+   "expression": "25 °C",
+   "result": "298.15 K"
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "-40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °C",
+   "result": "−40 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "-40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °C",
+   "result": "−40 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "-40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °C",
+   "result": "233.15 K"
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "−40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °C",
+   "result": "−40 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "−40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °C",
+   "result": "−40 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "−40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °C",
+   "result": "233.15 K"
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "-273.15",
+   "read": {
+    "value": -273.15
+   },
+   "expression": "−273.15 °C",
+   "result": "−273.15 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "-273.15",
+   "read": {
+    "value": -273.15
+   },
+   "expression": "−273.15 °C",
+   "result": "−459.67 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "-273.15",
+   "read": {
+    "value": -273.15
+   },
+   "expression": "−273.15 °C",
+   "result": "0 K"
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "-273.16",
+   "read": {
+    "error": "That's below absolute zero (−273.15 °C), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "-273.16",
+   "read": {
+    "error": "That's below absolute zero (−273.15 °C), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "-273.16",
+   "read": {
+    "error": "That's below absolute zero (−273.15 °C), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "-459.67",
+   "read": {
+    "error": "That's below absolute zero (−273.15 °C), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "-459.67",
+   "read": {
+    "error": "That's below absolute zero (−273.15 °C), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "-459.67",
+   "read": {
+    "error": "That's below absolute zero (−273.15 °C), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "0",
+   "read": {
+    "value": 0
+   },
+   "expression": "0 °C",
+   "result": "0 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "0",
+   "read": {
+    "value": 0
+   },
+   "expression": "0 °C",
+   "result": "32 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "0",
+   "read": {
+    "value": 0
+   },
+   "expression": "0 °C",
+   "result": "273.15 K"
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "98.6",
+   "read": {
+    "value": 98.6
+   },
+   "expression": "98.6 °C",
+   "result": "98.6 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "98.6",
+   "read": {
+    "value": 98.6
+   },
+   "expression": "98.6 °C",
+   "result": "209.48 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "98.6",
+   "read": {
+    "value": 98.6
+   },
+   "expression": "98.6 °C",
+   "result": "371.75 K"
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "1,250.5",
+   "read": {
+    "value": 1250.5
+   },
+   "expression": "1,250.5 °C",
+   "result": "1,250.5 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "1,250.5",
+   "read": {
+    "value": 1250.5
+   },
+   "expression": "1,250.5 °C",
+   "result": "2,282.9 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "1,250.5",
+   "read": {
+    "value": 1250.5
+   },
+   "expression": "1,250.5 °C",
+   "result": "1,523.65 K"
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "1e3",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "1e3",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "1e3",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "",
+   "read": {
+    "hint": "Enter a temperature to convert."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "",
+   "read": {
+    "hint": "Enter a temperature to convert."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "",
+   "read": {
+    "hint": "Enter a temperature to convert."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "-",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "-",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "-",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": ".",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": ".",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": ".",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "1000000000000",
+   "read": {
+    "value": 1000000000000
+   },
+   "expression": "1,000,000,000,000 °C",
+   "result": "1,000,000,000,000 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "1000000000000",
+   "read": {
+    "value": 1000000000000
+   },
+   "expression": "1,000,000,000,000 °C",
+   "result": "1,800,000,000,032 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "1000000000000",
+   "read": {
+    "value": 1000000000000
+   },
+   "expression": "1,000,000,000,000 °C",
+   "result": "1,000,000,000,273.15 K"
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "1000000000001",
+   "read": {
+    "error": "Enter a temperature up to 1,000,000,000,000."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "1000000000001",
+   "read": {
+    "error": "Enter a temperature up to 1,000,000,000,000."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "1000000000001",
+   "read": {
+    "error": "Enter a temperature up to 1,000,000,000,000."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "0.00001",
+   "read": {
+    "value": 0.00001
+   },
+   "expression": "0.00001 °C",
+   "result": "0 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "0.00001",
+   "read": {
+    "value": 0.00001
+   },
+   "expression": "0.00001 °C",
+   "result": "32 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "0.00001",
+   "read": {
+    "value": 0.00001
+   },
+   "expression": "0.00001 °C",
+   "result": "273.15 K"
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "-0.00001",
+   "read": {
+    "value": -0.00001
+   },
+   "expression": "−0.00001 °C",
+   "result": "0 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "-0.00001",
+   "read": {
+    "value": -0.00001
+   },
+   "expression": "−0.00001 °C",
+   "result": "32 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "-0.00001",
+   "read": {
+    "value": -0.00001
+   },
+   "expression": "−0.00001 °C",
+   "result": "273.15 K"
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "12,34",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "12,34",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "12,34",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "C",
+   "to": "C",
+   "input": "300.123456789",
+   "read": {
+    "value": 300.123456789
+   },
+   "expression": "300.123456789 °C",
+   "result": "300.1235 °C"
+  },
+  {
+   "from": "C",
+   "to": "F",
+   "input": "300.123456789",
+   "read": {
+    "value": 300.123456789
+   },
+   "expression": "300.123456789 °C",
+   "result": "572.2222 °F"
+  },
+  {
+   "from": "C",
+   "to": "K",
+   "input": "300.123456789",
+   "read": {
+    "value": 300.123456789
+   },
+   "expression": "300.123456789 °C",
+   "result": "573.2735 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "25",
+   "read": {
+    "value": 25
+   },
+   "expression": "25 °F",
+   "result": "−3.8889 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "25",
+   "read": {
+    "value": 25
+   },
+   "expression": "25 °F",
+   "result": "25 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "25",
+   "read": {
+    "value": 25
+   },
+   "expression": "25 °F",
+   "result": "269.2611 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "-40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °F",
+   "result": "−40 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "-40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °F",
+   "result": "−40 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "-40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °F",
+   "result": "233.15 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "−40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °F",
+   "result": "−40 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "−40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °F",
+   "result": "−40 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "−40",
+   "read": {
+    "value": -40
+   },
+   "expression": "−40 °F",
+   "result": "233.15 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "-273.15",
+   "read": {
+    "value": -273.15
+   },
+   "expression": "−273.15 °F",
+   "result": "−169.5278 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "-273.15",
+   "read": {
+    "value": -273.15
+   },
+   "expression": "−273.15 °F",
+   "result": "−273.15 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "-273.15",
+   "read": {
+    "value": -273.15
+   },
+   "expression": "−273.15 °F",
+   "result": "103.6222 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "-273.16",
+   "read": {
+    "value": -273.16
+   },
+   "expression": "−273.16 °F",
+   "result": "−169.5333 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "-273.16",
+   "read": {
+    "value": -273.16
+   },
+   "expression": "−273.16 °F",
+   "result": "−273.16 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "-273.16",
+   "read": {
+    "value": -273.16
+   },
+   "expression": "−273.16 °F",
+   "result": "103.6167 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "-459.67",
+   "read": {
+    "value": -459.67
+   },
+   "expression": "−459.67 °F",
+   "result": "−273.15 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "-459.67",
+   "read": {
+    "value": -459.67
+   },
+   "expression": "−459.67 °F",
+   "result": "−459.67 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "-459.67",
+   "read": {
+    "value": -459.67
+   },
+   "expression": "−459.67 °F",
+   "result": "0 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "0",
+   "read": {
+    "value": 0
+   },
+   "expression": "0 °F",
+   "result": "−17.7778 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "0",
+   "read": {
+    "value": 0
+   },
+   "expression": "0 °F",
+   "result": "0 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "0",
+   "read": {
+    "value": 0
+   },
+   "expression": "0 °F",
+   "result": "255.3722 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "98.6",
+   "read": {
+    "value": 98.6
+   },
+   "expression": "98.6 °F",
+   "result": "37 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "98.6",
+   "read": {
+    "value": 98.6
+   },
+   "expression": "98.6 °F",
+   "result": "98.6 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "98.6",
+   "read": {
+    "value": 98.6
+   },
+   "expression": "98.6 °F",
+   "result": "310.15 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "1,250.5",
+   "read": {
+    "value": 1250.5
+   },
+   "expression": "1,250.5 °F",
+   "result": "676.9444 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "1,250.5",
+   "read": {
+    "value": 1250.5
+   },
+   "expression": "1,250.5 °F",
+   "result": "1,250.5 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "1,250.5",
+   "read": {
+    "value": 1250.5
+   },
+   "expression": "1,250.5 °F",
+   "result": "950.0944 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "1e3",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "1e3",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "1e3",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "",
+   "read": {
+    "hint": "Enter a temperature to convert."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "",
+   "read": {
+    "hint": "Enter a temperature to convert."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "",
+   "read": {
+    "hint": "Enter a temperature to convert."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "-",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "-",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "-",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": ".",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": ".",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": ".",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "1000000000000",
+   "read": {
+    "value": 1000000000000
+   },
+   "expression": "1,000,000,000,000 °F",
+   "result": "555,555,555,537.7778 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "1000000000000",
+   "read": {
+    "value": 1000000000000
+   },
+   "expression": "1,000,000,000,000 °F",
+   "result": "1,000,000,000,000 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "1000000000000",
+   "read": {
+    "value": 1000000000000
+   },
+   "expression": "1,000,000,000,000 °F",
+   "result": "555,555,555,810.9279 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "1000000000001",
+   "read": {
+    "error": "Enter a temperature up to 1,000,000,000,000."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "1000000000001",
+   "read": {
+    "error": "Enter a temperature up to 1,000,000,000,000."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "1000000000001",
+   "read": {
+    "error": "Enter a temperature up to 1,000,000,000,000."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "0.00001",
+   "read": {
+    "value": 0.00001
+   },
+   "expression": "0.00001 °F",
+   "result": "−17.7778 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "0.00001",
+   "read": {
+    "value": 0.00001
+   },
+   "expression": "0.00001 °F",
+   "result": "0 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "0.00001",
+   "read": {
+    "value": 0.00001
+   },
+   "expression": "0.00001 °F",
+   "result": "255.3722 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "-0.00001",
+   "read": {
+    "value": -0.00001
+   },
+   "expression": "−0.00001 °F",
+   "result": "−17.7778 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "-0.00001",
+   "read": {
+    "value": -0.00001
+   },
+   "expression": "−0.00001 °F",
+   "result": "0 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "-0.00001",
+   "read": {
+    "value": -0.00001
+   },
+   "expression": "−0.00001 °F",
+   "result": "255.3722 K"
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "12,34",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "12,34",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "12,34",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "F",
+   "to": "C",
+   "input": "300.123456789",
+   "read": {
+    "value": 300.123456789
+   },
+   "expression": "300.123456789 °F",
+   "result": "148.9575 °C"
+  },
+  {
+   "from": "F",
+   "to": "F",
+   "input": "300.123456789",
+   "read": {
+    "value": 300.123456789
+   },
+   "expression": "300.123456789 °F",
+   "result": "300.1235 °F"
+  },
+  {
+   "from": "F",
+   "to": "K",
+   "input": "300.123456789",
+   "read": {
+    "value": 300.123456789
+   },
+   "expression": "300.123456789 °F",
+   "result": "422.1075 K"
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "25",
+   "read": {
+    "value": 25
+   },
+   "expression": "25 K",
+   "result": "−248.15 °C"
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "25",
+   "read": {
+    "value": 25
+   },
+   "expression": "25 K",
+   "result": "−414.67 °F"
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "25",
+   "read": {
+    "value": 25
+   },
+   "expression": "25 K",
+   "result": "25 K"
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "-40",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "-40",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "-40",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "−40",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "−40",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "−40",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "-273.15",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "-273.15",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "-273.15",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "-273.16",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "-273.16",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "-273.16",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "-459.67",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "-459.67",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "-459.67",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "0",
+   "read": {
+    "value": 0
+   },
+   "expression": "0 K",
+   "result": "−273.15 °C"
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "0",
+   "read": {
+    "value": 0
+   },
+   "expression": "0 K",
+   "result": "−459.67 °F"
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "0",
+   "read": {
+    "value": 0
+   },
+   "expression": "0 K",
+   "result": "0 K"
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "98.6",
+   "read": {
+    "value": 98.6
+   },
+   "expression": "98.6 K",
+   "result": "−174.55 °C"
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "98.6",
+   "read": {
+    "value": 98.6
+   },
+   "expression": "98.6 K",
+   "result": "−282.19 °F"
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "98.6",
+   "read": {
+    "value": 98.6
+   },
+   "expression": "98.6 K",
+   "result": "98.6 K"
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "1,250.5",
+   "read": {
+    "value": 1250.5
+   },
+   "expression": "1,250.5 K",
+   "result": "977.35 °C"
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "1,250.5",
+   "read": {
+    "value": 1250.5
+   },
+   "expression": "1,250.5 K",
+   "result": "1,791.23 °F"
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "1,250.5",
+   "read": {
+    "value": 1250.5
+   },
+   "expression": "1,250.5 K",
+   "result": "1,250.5 K"
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "1e3",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "1e3",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "1e3",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "",
+   "read": {
+    "hint": "Enter a temperature to convert."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "",
+   "read": {
+    "hint": "Enter a temperature to convert."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "",
+   "read": {
+    "hint": "Enter a temperature to convert."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "-",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "-",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "-",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": ".",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": ".",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": ".",
+   "read": {
+    "hint": "Finish typing the number."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "1000000000000",
+   "read": {
+    "value": 1000000000000
+   },
+   "expression": "1,000,000,000,000 K",
+   "result": "999,999,999,726.85 °C"
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "1000000000000",
+   "read": {
+    "value": 1000000000000
+   },
+   "expression": "1,000,000,000,000 K",
+   "result": "1,799,999,999,540.33 °F"
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "1000000000000",
+   "read": {
+    "value": 1000000000000
+   },
+   "expression": "1,000,000,000,000 K",
+   "result": "1,000,000,000,000 K"
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "1000000000001",
+   "read": {
+    "error": "Enter a temperature up to 1,000,000,000,000."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "1000000000001",
+   "read": {
+    "error": "Enter a temperature up to 1,000,000,000,000."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "1000000000001",
+   "read": {
+    "error": "Enter a temperature up to 1,000,000,000,000."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "0.00001",
+   "read": {
+    "value": 0.00001
+   },
+   "expression": "0.00001 K",
+   "result": "−273.15 °C"
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "0.00001",
+   "read": {
+    "value": 0.00001
+   },
+   "expression": "0.00001 K",
+   "result": "−459.67 °F"
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "0.00001",
+   "read": {
+    "value": 0.00001
+   },
+   "expression": "0.00001 K",
+   "result": "0 K"
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "-0.00001",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "-0.00001",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "-0.00001",
+   "read": {
+    "error": "That's below absolute zero (0 K), the lowest possible temperature."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "12,34",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "12,34",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "12,34",
+   "read": {
+    "error": "Enter a valid number, like 25, -40 or 98.6."
+   },
+   "expression": null,
+   "result": null
+  },
+  {
+   "from": "K",
+   "to": "C",
+   "input": "300.123456789",
+   "read": {
+    "value": 300.123456789
+   },
+   "expression": "300.123456789 K",
+   "result": "26.9735 °C"
+  },
+  {
+   "from": "K",
+   "to": "F",
+   "input": "300.123456789",
+   "read": {
+    "value": 300.123456789
+   },
+   "expression": "300.123456789 K",
+   "result": "80.5522 °F"
+  },
+  {
+   "from": "K",
+   "to": "K",
+   "input": "300.123456789",
+   "read": {
+    "value": 300.123456789
+   },
+   "expression": "300.123456789 K",
+   "result": "300.1235 K"
+  }
+ ],
+ "bmi": [
+  {
+   "case": {
+    "system": "metric",
+    "cm": "170",
+    "weight": "65"
+   },
+   "result": "22.5",
+   "operation": "65 kg ÷ (1.7 m)² =",
+   "category": "Healthy weight",
+   "range": "53.5 – 72 kg",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": "30%",
+   "history": [
+    {
+     "expression": "170 cm, 65 kg",
+     "result": "BMI 22.5 (Healthy weight)"
+    }
+   ]
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": "180",
+    "weight": "100"
+   },
+   "result": "30.9",
+   "operation": "100 kg ÷ (1.8 m)² =",
+   "category": "Obesity class I",
+   "range": "59.9 – 80.7 kg",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": "63.59999999999999%",
+   "history": [
+    {
+     "expression": "180 cm, 100 kg",
+     "result": "BMI 30.9 (Obesity class I)"
+    }
+   ]
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": "160",
+    "weight": "45"
+   },
+   "result": "17.6",
+   "operation": "45 kg ÷ (1.6 m)² =",
+   "category": "Underweight",
+   "range": "47.4 – 63.7 kg",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": "10.400000000000006%",
+   "history": [
+    {
+     "expression": "160 cm, 45 kg",
+     "result": "BMI 17.6 (Underweight)"
+    }
+   ]
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": "150",
+    "weight": "95"
+   },
+   "result": "42.2",
+   "operation": "95 kg ÷ (1.5 m)² =",
+   "category": "Obesity class III",
+   "range": "41.6 – 56 kg",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": "100%",
+   "history": [
+    {
+     "expression": "150 cm, 95 kg",
+     "result": "BMI 42.2 (Obesity class III)"
+    }
+   ]
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": "175.5",
+    "weight": "72.3"
+   },
+   "result": "23.5",
+   "operation": "72.3 kg ÷ (1.755 m)² =",
+   "category": "Healthy weight",
+   "range": "57 – 76.7 kg",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": "34%",
+   "history": [
+    {
+     "expression": "175.5 cm, 72.3 kg",
+     "result": "BMI 23.5 (Healthy weight)"
+    }
+   ]
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": "",
+    "weight": ""
+   },
+   "result": "—",
+   "operation": "",
+   "category": "Enter your height and weight to see your BMI.",
+   "range": "—",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": null,
+   "history": []
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": "30",
+    "weight": "65"
+   },
+   "result": "—",
+   "operation": "",
+   "category": "",
+   "range": "—",
+   "heightMsg": "Enter a height between 50 and 280 cm.",
+   "weightMsg": "",
+   "marker": null,
+   "history": []
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": "170",
+    "weight": "-5"
+   },
+   "result": "—",
+   "operation": "",
+   "category": "",
+   "range": "53.5 – 72 kg",
+   "heightMsg": "",
+   "weightMsg": "Enter a positive number.",
+   "marker": null,
+   "history": []
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": ".",
+    "weight": "70"
+   },
+   "result": "—",
+   "operation": "",
+   "category": "",
+   "range": "—",
+   "heightMsg": "Finish typing the number.",
+   "weightMsg": "",
+   "marker": null,
+   "history": []
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": "170",
+    "weight": "1,000"
+   },
+   "result": "—",
+   "operation": "",
+   "category": "",
+   "range": "53.5 – 72 kg",
+   "heightMsg": "",
+   "weightMsg": "Enter a number, like 170 or 65.5.",
+   "marker": null,
+   "history": []
+  },
+  {
+   "case": {
+    "system": "us",
+    "ft": "5",
+    "in": "7",
+    "weight": "143"
+   },
+   "result": "22.4",
+   "operation": "703 × 143 lb ÷ (67 in)² =",
+   "category": "Healthy weight",
+   "range": "118.1 – 159 lb",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": "29.599999999999994%",
+   "history": [
+    {
+     "expression": "5 ft 7 in, 143 lb",
+     "result": "BMI 22.4 (Healthy weight)"
+    }
+   ]
+  },
+  {
+   "case": {
+    "system": "us",
+    "ft": "6",
+    "in": "12",
+    "weight": "200"
+   },
+   "result": "—",
+   "operation": "",
+   "category": "",
+   "range": "—",
+   "heightMsg": "Inches should be less than 12.",
+   "weightMsg": "",
+   "marker": null,
+   "history": []
+  },
+  {
+   "case": {
+    "system": "us",
+    "ft": "",
+    "in": "70",
+    "weight": "160"
+   },
+   "result": "23.0",
+   "operation": "703 × 160 lb ÷ (70 in)² =",
+   "category": "Healthy weight",
+   "range": "128.9 – 173.5 lb",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": "32%",
+   "history": [
+    {
+     "expression": "70 in, 160 lb",
+     "result": "BMI 23.0 (Healthy weight)"
+    }
+   ]
+  },
+  {
+   "case": {
+    "system": "us",
+    "ft": "0",
+    "in": "19",
+    "weight": "50"
+   },
+   "result": "—",
+   "operation": "",
+   "category": "",
+   "range": "—",
+   "heightMsg": "Enter a height between 1 ft 8 in and 9 ft 2 in.",
+   "weightMsg": "",
+   "marker": null,
+   "history": []
+  },
+  {
+   "case": {
+    "system": "us",
+    "ft": "",
+    "in": "",
+    "weight": "150"
+   },
+   "result": "—",
+   "operation": "",
+   "category": "Enter your height to see your BMI.",
+   "range": "—",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": null,
+   "history": []
+  },
+  {
+   "case": {
+    "system": "us",
+    "ft": "5",
+    "in": "",
+    "weight": "120"
+   },
+   "result": "23.4",
+   "operation": "703 × 120 lb ÷ (60 in)² =",
+   "category": "Healthy weight",
+   "range": "94.7 – 127.5 lb",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": "33.599999999999994%",
+   "history": [
+    {
+     "expression": "5 ft 0 in, 120 lb",
+     "result": "BMI 23.4 (Healthy weight)"
+    }
+   ]
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": "200",
+    "weight": "160"
+   },
+   "result": "40.0",
+   "operation": "160 kg ÷ (2 m)² =",
+   "category": "Obesity class III",
+   "range": "74 – 99.6 kg",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": "100%",
+   "history": [
+    {
+     "expression": "200 cm, 160 kg",
+     "result": "BMI 40.0 (Obesity class III)"
+    }
+   ]
+  },
+  {
+   "case": {
+    "system": "metric",
+    "cm": "165",
+    "weight": "60.6"
+   },
+   "result": "22.3",
+   "operation": "60.6 kg ÷ (1.65 m)² =",
+   "category": "Healthy weight",
+   "range": "50.4 – 67.8 kg",
+   "heightMsg": "",
+   "weightMsg": "",
+   "marker": "29.200000000000003%",
+   "history": [
+    {
+     "expression": "165 cm, 60.6 kg",
+     "result": "BMI 22.3 (Healthy weight)"
+    }
+   ]
+  }
+ ],
+ "bmiSwitch": [
+  {
+   "case": {
+    "cm": "170",
+    "weight": "65"
+   },
+   "us": {
+    "ft": "5",
+    "in": "6.9",
+    "weight": "143.3"
+   },
+   "back": {
+    "cm": "169.9",
+    "weight": "65"
+   }
+  },
+  {
+   "case": {
+    "cm": "183.4",
+    "weight": "81.7"
+   },
+   "us": {
+    "ft": "6",
+    "in": "0.2",
+    "weight": "180.1"
+   },
+   "back": {
+    "cm": "183.4",
+    "weight": "81.7"
+   }
+  },
+  {
+   "case": {
+    "cm": "",
+    "weight": "70"
+   },
+   "us": {
+    "ft": "",
+    "in": "",
+    "weight": "154.3"
+   },
+   "back": {
+    "cm": "",
+    "weight": "70"
+   }
+  }
+ ],
+ "money": [
+  {
+   "code": "USD",
+   "value": 1,
+   "text": "1.00"
+  },
+  {
+   "code": "USD",
+   "value": 58.712,
+   "text": "58.71"
+  },
+  {
+   "code": "USD",
+   "value": 1234567.891,
+   "text": "1,234,567.89"
+  },
+  {
+   "code": "USD",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "USD",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "USD",
+   "value": 0.5,
+   "text": "0.50"
+  },
+  {
+   "code": "USD",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000.00"
+  },
+  {
+   "code": "PHP",
+   "value": 1,
+   "text": "1.00"
+  },
+  {
+   "code": "PHP",
+   "value": 58.712,
+   "text": "58.71"
+  },
+  {
+   "code": "PHP",
+   "value": 1234567.891,
+   "text": "1,234,567.89"
+  },
+  {
+   "code": "PHP",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "PHP",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "PHP",
+   "value": 0.5,
+   "text": "0.50"
+  },
+  {
+   "code": "PHP",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000.00"
+  },
+  {
+   "code": "JPY",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "JPY",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "JPY",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "JPY",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "JPY",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "JPY",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "JPY",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "KRW",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "KRW",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "KRW",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "KRW",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "KRW",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "KRW",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "KRW",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "KWD",
+   "value": 1,
+   "text": "1.000"
+  },
+  {
+   "code": "KWD",
+   "value": 58.712,
+   "text": "58.712"
+  },
+  {
+   "code": "KWD",
+   "value": 1234567.891,
+   "text": "1,234,567.891"
+  },
+  {
+   "code": "KWD",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "KWD",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "KWD",
+   "value": 0.5,
+   "text": "0.500"
+  },
+  {
+   "code": "KWD",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000.000"
+  },
+  {
+   "code": "BHD",
+   "value": 1,
+   "text": "1.000"
+  },
+  {
+   "code": "BHD",
+   "value": 58.712,
+   "text": "58.712"
+  },
+  {
+   "code": "BHD",
+   "value": 1234567.891,
+   "text": "1,234,567.891"
+  },
+  {
+   "code": "BHD",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "BHD",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "BHD",
+   "value": 0.5,
+   "text": "0.500"
+  },
+  {
+   "code": "BHD",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000.000"
+  },
+  {
+   "code": "EUR",
+   "value": 1,
+   "text": "1.00"
+  },
+  {
+   "code": "EUR",
+   "value": 58.712,
+   "text": "58.71"
+  },
+  {
+   "code": "EUR",
+   "value": 1234567.891,
+   "text": "1,234,567.89"
+  },
+  {
+   "code": "EUR",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "EUR",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "EUR",
+   "value": 0.5,
+   "text": "0.50"
+  },
+  {
+   "code": "EUR",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000.00"
+  },
+  {
+   "code": "IDR",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "IDR",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "IDR",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "IDR",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "IDR",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "IDR",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "IDR",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "HUF",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "HUF",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "HUF",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "HUF",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "HUF",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "HUF",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "HUF",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "CLP",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "CLP",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "CLP",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "CLP",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "CLP",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "CLP",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "CLP",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "ISK",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "ISK",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "ISK",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "ISK",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "ISK",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "ISK",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "ISK",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "VND",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "VND",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "VND",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "VND",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "VND",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "VND",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "VND",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "TWD",
+   "value": 1,
+   "text": "1.00"
+  },
+  {
+   "code": "TWD",
+   "value": 58.712,
+   "text": "58.71"
+  },
+  {
+   "code": "TWD",
+   "value": 1234567.891,
+   "text": "1,234,567.89"
+  },
+  {
+   "code": "TWD",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "TWD",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "TWD",
+   "value": 0.5,
+   "text": "0.50"
+  },
+  {
+   "code": "TWD",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000.00"
+  },
+  {
+   "code": "XAF",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "XAF",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "XAF",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "XAF",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "XAF",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "XAF",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "XAF",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "MGA",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "MGA",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "MGA",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "MGA",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "MGA",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "MGA",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "MGA",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "IQD",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "IQD",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "IQD",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "IQD",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "IQD",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "IQD",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "IQD",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "TND",
+   "value": 1,
+   "text": "1.000"
+  },
+  {
+   "code": "TND",
+   "value": 58.712,
+   "text": "58.712"
+  },
+  {
+   "code": "TND",
+   "value": 1234567.891,
+   "text": "1,234,567.891"
+  },
+  {
+   "code": "TND",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "TND",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "TND",
+   "value": 0.5,
+   "text": "0.500"
+  },
+  {
+   "code": "TND",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000.000"
+  },
+  {
+   "code": "UGX",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "UGX",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "UGX",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "UGX",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "UGX",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "UGX",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "UGX",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "COP",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "COP",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "COP",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "COP",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "COP",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "COP",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "COP",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  },
+  {
+   "code": "PYG",
+   "value": 1,
+   "text": "1"
+  },
+  {
+   "code": "PYG",
+   "value": 58.712,
+   "text": "59"
+  },
+  {
+   "code": "PYG",
+   "value": 1234567.891,
+   "text": "1,234,568"
+  },
+  {
+   "code": "PYG",
+   "value": 0.004,
+   "text": "0.004"
+  },
+  {
+   "code": "PYG",
+   "value": 0.0000123,
+   "text": "0.0000123"
+  },
+  {
+   "code": "PYG",
+   "value": 0.5,
+   "text": "1"
+  },
+  {
+   "code": "PYG",
+   "value": 58700000000000000,
+   "text": "58,700,000,000,000,000"
+  }
+ ],
+ "amounts": [
+  {
+   "input": "",
+   "out": {
+    "error": "Enter an amount to convert.",
+    "empty": true
+   }
+  },
+  {
+   "input": "1",
+   "out": {
+    "value": 1
+   }
+  },
+  {
+   "input": "-1",
+   "out": {
+    "error": "Enter a positive amount."
+   }
+  },
+  {
+   "input": "0",
+   "out": {
+    "error": "Enter an amount greater than 0."
+   }
+  },
+  {
+   "input": "1,500.75",
+   "out": {
+    "value": 1500.75
+   }
+  },
+  {
+   "input": "1,50",
+   "out": {
+    "error": "Enter a valid number, like 1500 or 99.95."
+   }
+  },
+  {
+   "input": "abc",
+   "out": {
+    "error": "Enter a valid number, like 1500 or 99.95."
+   }
+  },
+  {
+   "input": ".5",
+   "out": {
+    "value": 0.5
+   }
+  },
+  {
+   "input": "12.",
+   "out": {
+    "value": 12
+   }
+  },
+  {
+   "input": "1000000000000000",
+   "out": {
+    "value": 1000000000000000
+   }
+  },
+  {
+   "input": "1000000000000001",
+   "out": {
+    "error": "Enter an amount up to 1,000,000,000,000,000."
+   }
+  },
+  {
+   "input": " 2 ",
+   "out": {
+    "value": 2
+   }
+  }
+ ],
+ "numberFmt": [
+  {
+   "value": 58.712,
+   "text": "58.712"
+  },
+  {
+   "value": 1234.5,
+   "text": "1,234.5"
+  },
+  {
+   "value": 1e-9,
+   "text": "0.000000001"
+  },
+  {
+   "value": 1000000000000000,
+   "text": "1,000,000,000,000,000"
+  },
+  {
+   "value": 0.3333333333333333,
+   "text": "0.3333333333"
+  }
+ ],
+ "rateDates": [
+  {
+   "iso": "2026-12-04",
+   "text": "Fri, Dec 4, 2026"
+  },
+  {
+   "iso": "2026-01-01",
+   "text": "Thu, Jan 1, 2026"
+  },
+  {
+   "iso": "2024-02-29",
+   "text": "Thu, Feb 29, 2024"
+  }
+ ],
+ "errors": [
+  {
+   "error": [
+    "offline"
+   ],
+   "text": "No internet connection. Check your connection, then retry."
+  },
+  {
+   "error": [
+    "network"
+   ],
+   "text": "Couldn't reach the Frankfurter rate service. It may be down, or your network may be blocking it."
+  },
+  {
+   "error": [
+    "timeout"
+   ],
+   "text": "The rate service took too long to respond."
+  },
+  {
+   "error": [
+    "format"
+   ],
+   "text": "The rate service sent a response that couldn't be read."
+  },
+  {
+   "error": [
+    "empty",
+    0,
+    "No exchange rate was returned for USD → XYZ."
+   ],
+   "text": "No exchange rate was returned for USD → XYZ."
+  },
+  {
+   "error": [
+    "http",
+    404,
+    ""
+   ],
+   "text": "No exchange rate is available for USD → PHP."
+  },
+  {
+   "error": [
+    "http",
+    422,
+    "invalid currency: xyz"
+   ],
+   "text": "XYZ isn't supported by the rate service."
+  },
+  {
+   "error": [
+    "http",
+    429,
+    ""
+   ],
+   "text": "Too many requests to the rate service. Wait a moment, then retry."
+  },
+  {
+   "error": [
+    "http",
+    503,
+    ""
+   ],
+   "text": "The rate service is unavailable right now (error 503)."
+  },
+  {
+   "error": [
+    "http",
+    400,
+    ""
+   ],
+   "text": "The rate service returned an error (400)."
+  }
+ ]
+}
