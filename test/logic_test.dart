@@ -110,14 +110,52 @@ void main() {
       expect(press('5 fact =').result, '120');
     });
 
-    // The web app shows Error, or drops the start of the sum, for these
-    test('fixes: a negative number after a minus', () {
-      expect(press('3 - 0.5 sign =').result, '3.5'); // web: Error
+    test('a negative computed number keeps its sign as a whole', () {
+      expect(press('3 - 0.5 sign =').result, '3.5');
+      expect(press('5 sign pow 2 =').result, '25'); // (−5)²
+      expect(press('- 5 pow 2 =').result, '-25'); // −(5²)
+      expect(press('3 - 5 sign').prettyExpression, '3−(−5)');
     });
 
-    test('fixes: a function after π or e keeps the rest of the sum', () {
-      expect(press('2 + pi sq =').result, '11.8696044011'); // web: 9.8696044011
-      expect(press('12 + e ln =').result, '13'); // web: 1
+    test('a function after π or e keeps the rest of the sum', () {
+      expect(press('2 + pi sq =').result, '11.8696044011');
+      expect(press('12 + e ln =').result, '13');
+      expect(press('1 + 5 sq sq =').result, '626');
+    });
+
+    test('an operator continues from the last result', () {
+      expect(press('5 + 3 = + 2 =').result, '10');
+      expect(press('5 + 3 = - 2 =').result, '6');
+      expect(press('2 + 3 = pow 2 =').result, '25');
+      expect(press('1 / 3 = * 3 =').result, '1'); // full precision, not 0.9999999999
+      expect(press('1 / 0 = + 2 =').result, '2'); // nothing to continue from after Error
+    });
+
+    test('numbers next to π, e or a result multiply, never glue digits', () {
+      expect(press('2 pi =').result, '6.2831853072');
+      expect(press('2 sq 5 =').result, '20');
+      expect(press('2 pi').prettyExpression, '2×3.1415926536');
+    });
+
+    test('no leading zeros', () {
+      expect(press('0 1 0 + 1 =').result, '11');
+      expect(press('0 0 . 5').tokens.join(), '0.5');
+    });
+
+    test('xʸ and operators replace each other; a minus after xʸ is a negative exponent', () {
+      expect(press('2 pow pow 3 =').result, '8');
+      expect(press('2 pow * 3 =').result, '6');
+      expect(press('2 pow - 3 =').result, '0.125');
+    });
+
+    test('math errors show at once', () {
+      expect(press('9 0 tan').result, 'Error');
+      expect(press('1 sign sqrt').result, 'Error');
+      expect(press('0 ln').result, 'Error');
+      expect(press('3.5 fact').result, 'Error');
+      expect(press('1 7 1 fact').result, 'Error');
+      expect(press('1 sign sqrt').tokens, isEmpty);
+      expect(press('1 sign sqrt').lastResult, isNull);
     });
   });
 
@@ -142,6 +180,20 @@ void main() {
       expect(run('127 + 1 =', width: 8).resultText, '-128');
       final e = run('1 << 63 =', width: 64);
       expect(e.readout(NumberBase.hex), '8000 0000 0000 0000');
+    });
+
+    test('typed numbers stay within the bit width', () {
+      expect(run('300', width: 8).resultText, '30'); // the last 0 would overflow
+      expect(run('127', width: 8).resultText, '127');
+      expect(run('128', width: 8).resultText, '12'); // 8-bit signed DEC goes up to 127
+      final hex = ProgrammerEngine()
+        ..setWidth(8)
+        ..setBase(NumberBase.hex);
+      for (final d in ['F', 'F', 'F']) {
+        hex.addDigit(d);
+      }
+      expect(hex.resultText, 'FF');
+      expect(run('007').resultText, '7'); // no leading zeros
     });
 
     test('digits the base can\'t use are ignored', () {

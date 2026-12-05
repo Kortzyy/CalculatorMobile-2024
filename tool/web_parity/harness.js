@@ -62,6 +62,7 @@ function keypad(file, sequences, sci) {
   const results = [];
   for (const seq of sequences) {
     const ctx = makeContext();
+    load(ctx, 'keypad.js');   // the shared keypad logic, then the page's own script
     load(ctx, file);
     for (const k of seq) {
       if (/^[0-9.]$/.test(k)) run(ctx, `addNumber(${JSON.stringify(k)})`);
@@ -77,8 +78,10 @@ function keypad(file, sequences, sci) {
     results.push({
       keys: seq,
       tokens: run(ctx, 'operation.join("")'),
+      operation: run(ctx, 'prettyExpression()'),
       result: ctx.__get('#result').textContent || '0',
       history: ctx.__history.map((h) => h.result),
+      historyExpressions: ctx.__history.map((h) => h.expression),
     });
   }
   return results;
@@ -90,6 +93,11 @@ out.standard = keypad('calculator.js', [
   ['.', '5', '+', '1', '='], ['1', '.', '.', '5', '='], ['9', '9', '9', '9', '9', '9', '9', '*', '9', '9', '9', '9', '9', '9', '9', '='],
   ['1', '2', '3', 'DEL', 'DEL', '='], ['5', '+', '='], ['1', '0', '0', '0', '0', '0', '0', '0', '0', '0', '*', '1', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '='],
   ['1', '+', '2', '=', 'C'], ['2', '-', '3', '*', '4', '='], ['5', '%', '%', '='], ['1', '/', '3', '='], ['0', '.', '0', '0', '0', '0', '0', '0', '0', '1', '*', '1', '='],
+  // Continuing from the result, leading zeros, and a minus at the start
+  ['5', '+', '3', '=', '+', '2', '='], ['5', '+', '3', '=', '-', '2', '=', '*', '3', '='], ['1', '/', '3', '=', '*', '3', '='],
+  ['5', '=', '7', '+', '1', '='], ['1', '/', '0', '=', '+', '2', '='], ['1', '+', '1', '=', 'C', '-', '4', '='],
+  ['0', '1', '0', '+', '1', '='], ['0', '0', '.', '5', '='], ['-', '*', '5', '='], ['-', '-', '5', '='], ['5', '%', '3', '='],
+  ['2', '+', '3', '=', '%', '='], ['9', '=', 'DEL', '+', '1', '='],
 ], false);
 
 out.scientific = keypad('scientific.js', [
@@ -97,6 +105,16 @@ out.scientific = keypad('scientific.js', [
   ['1', '0', '0', 'log', '='], ['e', 'ln', '='], ['5', 'fact', '='], ['2', '0', 'fact', '='], ['1', '7', '1', 'fact', '='],
   ['4', 'inv', '='], ['7', 'sign', '='], ['pi', '*', '2', '='], ['3', 'sq', '+', '1', '='], ['-', '1', 'sqrt', '='],
   ['4', '5', 'tan', '='], ['2', '+', '3', '=', 'sq', '='], ['0', 'log', '='], ['2', 'POW', '0', '.', '5', '='],
+  // Function keys on computed numbers, constants next to numbers, negative numbers, powers
+  ['2', '+', 'pi', 'sq', '='], ['1', '2', '+', 'e', 'ln', '='], ['1', '+', '5', 'sq', 'sq', '='], ['2', 'pi', '='], ['pi', '2', '='],
+  ['e', 'pi', '='], ['2', 'sq', '5', '='], ['2', 'sq', '+', 'DEL', '3', '='], ['3', '-', '0', '.', '5', 'sign', '='],
+  ['5', 'sign', 'POW', '2', '='], ['-', '5', 'POW', '2', '='], ['2', 'POW', 'POW', '3', '='], ['2', 'POW', '*', '3', '='],
+  ['2', 'POW', '-', '3', '='], ['2', 'POW', '-', '*', '3', '='], ['5', '+', 'POW', '2', '='], ['2', '+', '3', '=', 'POW', '2', '='],
+  ['2', '+', '3', '=', '+', '1', '='], ['5', '+', 'sin', '='], ['5', '=', 'sign', '='],
+  // Math errors show at once, and nothing is left to continue from
+  ['9', '0', 'tan'], ['2', '7', '0', 'tan', '='], ['RAD', '9', '0', 'tan', '='], ['-', '1', 'sqrt'], ['1', 'sign', 'sqrt'],
+  ['0', 'ln'], ['1', '7', '1', 'fact'], ['1', '7', '0', 'fact', '='], ['3', '.', '5', 'fact'], ['4', 'sign', 'fact', '+', '1', '='],
+  ['0', 'inv', '+', '2', '='], ['0', '1', '0', '='],
 ], true);
 
 // ── Programmer ──
@@ -108,6 +126,10 @@ out.scientific = keypad('scientific.js', [
     ['W64', '1', '<<', '6', '3', '='], ['W64', 'NOT', 'BIN'], ['1', '/', '0', '='], ['5', '&', '3', '^', '1', '='],
     ['HEX', 'F', 'F', 'F', 'F', 'DEL', 'OCT'], ['-', '3', '='], ['1', '0', 'W8', 'BIN'], ['W16', '9', '9', '9', '9', '9', '='],
     ['1', '6', '>>', '2', '='], ['2', '5', '5', 'W8'], ['9', '+', '=', '+', '1', '='],
+    // Typed numbers stay within the bit width; no leading zeros
+    ['W8', '3', '0', '0'], ['W8', '1', '2', '8'], ['W8', 'HEX', '1', 'F', 'F'], ['W8', 'BIN', '1', '1', '1', '1', '1', '1', '1', '1', '1'],
+    ['W16', '6', '5', '5', '3', '6', '='], ['W64', '9', '2', '2', '3', '3', '7', '2', '0', '3', '6', '8', '5', '4', '7', '7', '5', '8', '0', '8'],
+    ['NOT', '1'], ['0', '0', '7'], ['HEX', '0', '0', 'F'],
   ];
   for (const seq of seqs) {
     const ctx = makeContext();

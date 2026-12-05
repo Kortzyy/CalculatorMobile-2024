@@ -2,9 +2,6 @@
 // the web app's own scripts showed for the same key presses and inputs; see
 // test/fixtures/README.md for how it was made.
 //
-// A few cases differ on purpose, where the web app has a bug the app fixes.
-// They are listed in `knownWebBugs` with the reason, and tested in
-// logic_test.dart instead.
 
 import 'dart:convert';
 import 'dart:io';
@@ -40,7 +37,7 @@ void main() {
   });
 
   group('Standard and Scientific keypads', () {
-    void runKeys(StandardEngine engine, List<String> keys, List<String> history) {
+    void runKeys(StandardEngine engine, List<String> keys, List<HistoryEntry> history) {
       for (final k in keys) {
         if (RegExp(r'^[0-9.]$').hasMatch(k)) {
           engine.addNumber(k);
@@ -48,7 +45,7 @@ void main() {
           engine.addOperator(k);
         } else if (k == '=') {
           final entry = engine.calculate();
-          if (entry != null) history.insert(0, entry.result);
+          if (entry != null) history.insert(0, entry);
         } else if (k == 'C') {
           engine.clearAll();
         } else if (k == 'DEL') {
@@ -70,12 +67,14 @@ void main() {
         for (final row in section(name)) {
           final keys = (row['keys'] as List).cast<String>();
           final engine = StandardEngine();
-          final history = <String>[];
+          final history = <HistoryEntry>[];
           runKeys(engine, keys, history);
           final what = '$name ${keys.join(' ')}';
           expect(engine.tokens.join(), row['tokens'], reason: '$what: expression');
+          expect(engine.prettyExpression, row['operation'], reason: '$what: expression line');
           expect(engine.result, row['result'], reason: '$what: result');
-          expect(history, row['history'], reason: '$what: history');
+          expect([for (final h in history) h.result], row['history'], reason: '$what: history');
+          expect([for (final h in history) h.expression], row['historyExpressions'], reason: '$what: history');
         }
       });
     }

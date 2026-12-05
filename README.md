@@ -46,7 +46,7 @@ flutter test
 
 `test/web_parity_test.dart` checks the app against the web app itself: `test/fixtures/web_parity.json` holds what the web app's own JavaScript showed for the same key presses and inputs (made with `tool/web_parity/harness.js`). The other tests cover number formatting, the keypads, the Currency screen with a fake rate service (offline, errors, saved rates) and the screens on a phone.
 
-The app fixes two web app bugs in the Scientific calculator, and has tests for them: `3 − 0.5 ± =` gives 3.5 (the web shows Error), and a function key after π or e keeps the rest of the sum (`2 + π x² =` gives 11.8696044011, where the web gives 9.8696044011).
+The Standard and Scientific keypads follow the same rules as the web app's `keypad.js`: an operator after `=` continues from the result, a number next to π, e or a result multiplies it (`2π`), a negative number from `±` keeps its sign as a whole (`(−5)² = 25`), and √−1, log 0, tan 90° or 3.5! show Error at once. `test/logic_test.dart` has a test for each rule.
 
 ## Project structure
 

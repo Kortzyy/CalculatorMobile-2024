@@ -89,7 +89,7 @@ void main() {
     semantics.dispose();
   });
 
-  testWidgets('Scientific: 2 + π x² = keeps the 2 (a web app bug)', (tester) async {
+  testWidgets('Scientific: 2 + π x² = keeps the 2', (tester) async {
     usePhone(tester);
     final semantics = tester.ensureSemantics();
     await tester.pumpWidget(CalculatorApp(store: MemoryStore(), initial: CalcId.scientific));

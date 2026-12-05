@@ -41,8 +41,7 @@ class _StandardPageState extends State<StandardPage> {
       _run(() => _engine.addNumber(ch));
       return true;
     }
-    final ops = widget.scientific ? const ['+', '-', '*', '/'] : const ['+', '-', '*', '/', '%'];
-    if (ch != null && ops.contains(ch)) {
+    if (ch != null && StandardEngine.operators.contains(ch)) {
       _run(() => _engine.addOperator(ch));
       return true;
     }
