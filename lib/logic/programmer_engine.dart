@@ -82,13 +82,20 @@ class ProgrammerEngine {
 
   // ── Input ──
 
+  /// Whether a value can be typed at the current bit width (signed in DEC,
+  /// all bits in HEX, OCT and BIN).
+  bool fits(BigInt value) => (base == NumberBase.dec ? value.toSigned(width) : value.toUnsigned(width)) == value;
+
   void addDigit(String digit) {
     hasError = false;
     if (!digitEnabled(digit)) return;
+    // No leading zeros, and a digit that would overflow the bit width is ignored
+    final text = lastIsNumber && tokens.last != '0' ? tokens.last + digit : digit;
+    if (!fits(parse(text))) return;
     if (lastIsNumber) {
-      tokens[tokens.length - 1] += digit;
+      tokens[tokens.length - 1] = text;
     } else {
-      tokens.add(digit);
+      tokens.add(text);
     }
   }
 

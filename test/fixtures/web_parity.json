@@ -8,9 +8,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "3",
    "history": [
     "3"
+   ],
+   "historyExpressions": [
+    "1+2"
    ]
   },
   {
@@ -21,9 +25,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "3.5",
    "history": [
     "3.5"
+   ],
+   "historyExpressions": [
+    "7÷2"
    ]
   },
   {
@@ -38,9 +46,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "0.3",
    "history": [
     "0.3"
+   ],
+   "historyExpressions": [
+    "0.1+0.2"
    ]
   },
   {
@@ -51,9 +63,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "0.5",
    "history": [
     "0.5"
+   ],
+   "historyExpressions": [
+    "50%"
    ]
   },
   {
@@ -68,9 +84,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "30",
    "history": [
     "30"
+   ],
+   "historyExpressions": [
+    "200×15%"
    ]
   },
   {
@@ -81,8 +101,10 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "Error",
-   "history": []
+   "history": [],
+   "historyExpressions": []
   },
   {
    "keys": [
@@ -93,9 +115,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "-15",
    "history": [
     "-15"
+   ],
+   "historyExpressions": [
+    "−5×3"
    ]
   },
   {
@@ -107,9 +133,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "10",
    "history": [
     "10"
+   ],
+   "historyExpressions": [
+    "5×2"
    ]
   },
   {
@@ -121,9 +151,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1.5",
    "history": [
     "1.5"
+   ],
+   "historyExpressions": [
+    "0.5+1"
    ]
   },
   {
@@ -135,8 +169,12 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1.5",
    "history": [
+    "1.5"
+   ],
+   "historyExpressions": [
     "1.5"
    ]
   },
@@ -160,9 +198,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "99999980000001",
    "history": [
     "99999980000001"
+   ],
+   "historyExpressions": [
+    "9999999×9999999"
    ]
   },
   {
@@ -175,8 +217,12 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1",
    "history": [
+    "1"
+   ],
+   "historyExpressions": [
     "1"
    ]
   },
@@ -187,8 +233,10 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "Error",
-   "history": []
+   "history": [],
+   "historyExpressions": []
   },
   {
    "keys": [
@@ -219,9 +267,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1e+21",
    "history": [
     "1e+21"
+   ],
+   "historyExpressions": [
+    "1000000000×1000000000000"
    ]
   },
   {
@@ -233,9 +285,13 @@
     "C"
    ],
    "tokens": "",
+   "operation": "",
    "result": "0",
    "history": [
     "3"
+   ],
+   "historyExpressions": [
+    "1+2"
    ]
   },
   {
@@ -248,9 +304,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "-10",
    "history": [
     "-10"
+   ],
+   "historyExpressions": [
+    "2−3×4"
    ]
   },
   {
@@ -261,8 +321,10 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "Error",
-   "history": []
+   "history": [],
+   "historyExpressions": []
   },
   {
    "keys": [
@@ -272,9 +334,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "0.3333333333",
    "history": [
     "0.3333333333"
+   ],
+   "historyExpressions": [
+    "1÷3"
    ]
   },
   {
@@ -294,9 +360,274 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1e-8",
    "history": [
     "1e-8"
+   ],
+   "historyExpressions": [
+    "0.00000001×1"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "+",
+    "3",
+    "=",
+    "+",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "10",
+   "history": [
+    "10",
+    "8"
+   ],
+   "historyExpressions": [
+    "8+2",
+    "5+3"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "+",
+    "3",
+    "=",
+    "-",
+    "2",
+    "=",
+    "*",
+    "3",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "18",
+   "history": [
+    "18",
+    "6",
+    "8"
+   ],
+   "historyExpressions": [
+    "6×3",
+    "8−2",
+    "5+3"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "/",
+    "3",
+    "=",
+    "*",
+    "3",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "1",
+   "history": [
+    "1",
+    "0.3333333333"
+   ],
+   "historyExpressions": [
+    "0.3333333333×3",
+    "1÷3"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "=",
+    "7",
+    "+",
+    "1",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "8",
+   "history": [
+    "8",
+    "5"
+   ],
+   "historyExpressions": [
+    "7+1",
+    "5"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "/",
+    "0",
+    "=",
+    "+",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "2",
+   "history": [
+    "2"
+   ],
+   "historyExpressions": [
+    "2"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "+",
+    "1",
+    "=",
+    "C",
+    "-",
+    "4",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "-4",
+   "history": [
+    "-4",
+    "2"
+   ],
+   "historyExpressions": [
+    "−4",
+    "1+1"
+   ]
+  },
+  {
+   "keys": [
+    "0",
+    "1",
+    "0",
+    "+",
+    "1",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "11",
+   "history": [
+    "11"
+   ],
+   "historyExpressions": [
+    "10+1"
+   ]
+  },
+  {
+   "keys": [
+    "0",
+    "0",
+    ".",
+    "5",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "0.5",
+   "history": [
+    "0.5"
+   ],
+   "historyExpressions": [
+    "0.5"
+   ]
+  },
+  {
+   "keys": [
+    "-",
+    "*",
+    "5",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "5",
+   "history": [
+    "5"
+   ],
+   "historyExpressions": [
+    "5"
+   ]
+  },
+  {
+   "keys": [
+    "-",
+    "-",
+    "5",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "-5",
+   "history": [
+    "-5"
+   ],
+   "historyExpressions": [
+    "−5"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "%",
+    "3",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "Error",
+   "history": [],
+   "historyExpressions": []
+  },
+  {
+   "keys": [
+    "2",
+    "+",
+    "3",
+    "=",
+    "%",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "0.05",
+   "history": [
+    "0.05",
+    "5"
+   ],
+   "historyExpressions": [
+    "5%",
+    "2+3"
+   ]
+  },
+  {
+   "keys": [
+    "9",
+    "=",
+    "DEL",
+    "+",
+    "1",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "10",
+   "history": [
+    "10",
+    "9"
+   ],
+   "historyExpressions": [
+    "9+1",
+    "9"
    ]
   }
  ],
@@ -309,8 +640,12 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1",
    "history": [
+    "1"
+   ],
+   "historyExpressions": [
     "1"
    ]
   },
@@ -322,9 +657,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "-0.9899924966",
    "history": [
     "-0.9899924966"
+   ],
+   "historyExpressions": [
+    "−0.9899924966"
    ]
   },
   {
@@ -334,8 +673,10 @@
     "sin"
    ],
    "tokens": "0.5",
+   "operation": "0.5",
    "result": "0",
-   "history": []
+   "history": [],
+   "historyExpressions": []
   },
   {
    "keys": [
@@ -346,9 +687,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1024",
    "history": [
     "1024"
+   ],
+   "historyExpressions": [
+    "2^10"
    ]
   },
   {
@@ -358,8 +703,12 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1.4142135624",
    "history": [
+    "1.4142135624"
+   ],
+   "historyExpressions": [
     "1.4142135624"
    ]
   },
@@ -372,8 +721,12 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "2",
    "history": [
+    "2"
+   ],
+   "historyExpressions": [
     "2"
    ]
   },
@@ -384,8 +737,12 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1",
    "history": [
+    "1"
+   ],
+   "historyExpressions": [
     "1"
    ]
   },
@@ -396,8 +753,12 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "120",
    "history": [
+    "120"
+   ],
+   "historyExpressions": [
     "120"
    ]
   },
@@ -409,8 +770,12 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "2432902008176640000",
    "history": [
+    "2432902008176640000"
+   ],
+   "historyExpressions": [
     "2432902008176640000"
    ]
   },
@@ -423,8 +788,10 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "Error",
-   "history": []
+   "history": [],
+   "historyExpressions": []
   },
   {
    "keys": [
@@ -433,8 +800,12 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "0.25",
    "history": [
+    "0.25"
+   ],
+   "historyExpressions": [
     "0.25"
    ]
   },
@@ -445,9 +816,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "-7",
    "history": [
     "-7"
+   ],
+   "historyExpressions": [
+    "−7"
    ]
   },
   {
@@ -458,9 +833,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "6.2831853072",
    "history": [
     "6.2831853072"
+   ],
+   "historyExpressions": [
+    "3.1415926536×2"
    ]
   },
   {
@@ -472,9 +851,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "10",
    "history": [
     "10"
+   ],
+   "historyExpressions": [
+    "9+1"
    ]
   },
   {
@@ -485,9 +868,13 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "-1",
    "history": [
     "-1"
+   ],
+   "historyExpressions": [
+    "−1"
    ]
   },
   {
@@ -498,8 +885,12 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1",
    "history": [
+    "1"
+   ],
+   "historyExpressions": [
     "1"
    ]
   },
@@ -513,10 +904,15 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "25",
    "history": [
     "25",
     "5"
+   ],
+   "historyExpressions": [
+    "25",
+    "2+3"
    ]
   },
   {
@@ -526,8 +922,10 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "Error",
-   "history": []
+   "history": [],
+   "historyExpressions": []
   },
   {
    "keys": [
@@ -539,9 +937,553 @@
     "="
    ],
    "tokens": "",
+   "operation": "",
    "result": "1.4142135624",
    "history": [
     "1.4142135624"
+   ],
+   "historyExpressions": [
+    "2^0.5"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "+",
+    "pi",
+    "sq",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "11.8696044011",
+   "history": [
+    "11.8696044011"
+   ],
+   "historyExpressions": [
+    "2+9.8696044011"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "2",
+    "+",
+    "e",
+    "ln",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "13",
+   "history": [
+    "13"
+   ],
+   "historyExpressions": [
+    "12+1"
+   ]
+  },
+  {
+   "keys": [
+    "1",
+    "+",
+    "5",
+    "sq",
+    "sq",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "626",
+   "history": [
+    "626"
+   ],
+   "historyExpressions": [
+    "1+625"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "pi",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "6.2831853072",
+   "history": [
+    "6.2831853072"
+   ],
+   "historyExpressions": [
+    "2×3.1415926536"
+   ]
+  },
+  {
+   "keys": [
+    "pi",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "6.2831853072",
+   "history": [
+    "6.2831853072"
+   ],
+   "historyExpressions": [
+    "3.1415926536×2"
+   ]
+  },
+  {
+   "keys": [
+    "e",
+    "pi",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "8.5397342227",
+   "history": [
+    "8.5397342227"
+   ],
+   "historyExpressions": [
+    "2.7182818285×3.1415926536"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "sq",
+    "5",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "20",
+   "history": [
+    "20"
+   ],
+   "historyExpressions": [
+    "4×5"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "sq",
+    "+",
+    "DEL",
+    "3",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "12",
+   "history": [
+    "12"
+   ],
+   "historyExpressions": [
+    "4×3"
+   ]
+  },
+  {
+   "keys": [
+    "3",
+    "-",
+    "0",
+    ".",
+    "5",
+    "sign",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "3.5",
+   "history": [
+    "3.5"
+   ],
+   "historyExpressions": [
+    "3−(−0.5)"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "sign",
+    "POW",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "25",
+   "history": [
+    "25"
+   ],
+   "historyExpressions": [
+    "(−5)^2"
+   ]
+  },
+  {
+   "keys": [
+    "-",
+    "5",
+    "POW",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "-25",
+   "history": [
+    "-25"
+   ],
+   "historyExpressions": [
+    "−5^2"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "POW",
+    "POW",
+    "3",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "8",
+   "history": [
+    "8"
+   ],
+   "historyExpressions": [
+    "2^3"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "POW",
+    "*",
+    "3",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "6",
+   "history": [
+    "6"
+   ],
+   "historyExpressions": [
+    "2×3"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "POW",
+    "-",
+    "3",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "0.125",
+   "history": [
+    "0.125"
+   ],
+   "historyExpressions": [
+    "2^−3"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "POW",
+    "-",
+    "*",
+    "3",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "6",
+   "history": [
+    "6"
+   ],
+   "historyExpressions": [
+    "2×3"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "+",
+    "POW",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "25",
+   "history": [
+    "25"
+   ],
+   "historyExpressions": [
+    "5^2"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "+",
+    "3",
+    "=",
+    "POW",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "25",
+   "history": [
+    "25",
+    "5"
+   ],
+   "historyExpressions": [
+    "5^2",
+    "2+3"
+   ]
+  },
+  {
+   "keys": [
+    "2",
+    "+",
+    "3",
+    "=",
+    "+",
+    "1",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "6",
+   "history": [
+    "6",
+    "5"
+   ],
+   "historyExpressions": [
+    "5+1",
+    "2+3"
+   ]
+  },
+  {
+   "keys": [
+    "5",
+    "+",
+    "sin",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "Error",
+   "history": [],
+   "historyExpressions": []
+  },
+  {
+   "keys": [
+    "5",
+    "=",
+    "sign",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "-5",
+   "history": [
+    "-5",
+    "5"
+   ],
+   "historyExpressions": [
+    "−5",
+    "5"
+   ]
+  },
+  {
+   "keys": [
+    "9",
+    "0",
+    "tan"
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "Error",
+   "history": [],
+   "historyExpressions": []
+  },
+  {
+   "keys": [
+    "2",
+    "7",
+    "0",
+    "tan",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "Error",
+   "history": [],
+   "historyExpressions": []
+  },
+  {
+   "keys": [
+    "RAD",
+    "9",
+    "0",
+    "tan",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "-1.9952004122",
+   "history": [
+    "-1.9952004122"
+   ],
+   "historyExpressions": [
+    "−1.9952004122"
+   ]
+  },
+  {
+   "keys": [
+    "-",
+    "1",
+    "sqrt"
+   ],
+   "tokens": "-1",
+   "operation": "−1",
+   "result": "0",
+   "history": [],
+   "historyExpressions": []
+  },
+  {
+   "keys": [
+    "1",
+    "sign",
+    "sqrt"
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "Error",
+   "history": [],
+   "historyExpressions": []
+  },
+  {
+   "keys": [
+    "0",
+    "ln"
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "Error",
+   "history": [],
+   "historyExpressions": []
+  },
+  {
+   "keys": [
+    "1",
+    "7",
+    "1",
+    "fact"
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "Error",
+   "history": [],
+   "historyExpressions": []
+  },
+  {
+   "keys": [
+    "1",
+    "7",
+    "0",
+    "fact",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "7.257415615307994e+306",
+   "history": [
+    "7.257415615307994e+306"
+   ],
+   "historyExpressions": [
+    "7.257415615307994e+306"
+   ]
+  },
+  {
+   "keys": [
+    "3",
+    ".",
+    "5",
+    "fact"
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "Error",
+   "history": [],
+   "historyExpressions": []
+  },
+  {
+   "keys": [
+    "4",
+    "sign",
+    "fact",
+    "+",
+    "1",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "1",
+   "history": [
+    "1"
+   ],
+   "historyExpressions": [
+    "1"
+   ]
+  },
+  {
+   "keys": [
+    "0",
+    "inv",
+    "+",
+    "2",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "2",
+   "history": [
+    "2"
+   ],
+   "historyExpressions": [
+    "2"
+   ]
+  },
+  {
+   "keys": [
+    "0",
+    "1",
+    "0",
+    "="
+   ],
+   "tokens": "",
+   "operation": "",
+   "result": "10",
+   "history": [
+    "10"
+   ],
+   "historyExpressions": [
+    "10"
    ]
   }
  ],
@@ -711,13 +1653,13 @@
     "0",
     "0"
    ],
-   "result": "200",
-   "operation": "200",
+   "result": "20",
+   "operation": "20",
    "readouts": {
-    "HEX": "C8",
-    "DEC": "-56",
-    "OCT": "310",
-    "BIN": "1100 1000"
+    "HEX": "14",
+    "DEC": "20",
+    "OCT": "24",
+    "BIN": "1 0100"
    },
    "history": []
   },
@@ -895,18 +1837,18 @@
     "9",
     "="
    ],
-   "result": "-31073",
+   "result": "9999",
    "operation": "",
    "readouts": {
-    "HEX": "869F",
-    "DEC": "-31073",
-    "OCT": "103237",
-    "BIN": "1000 0110 1001 1111"
+    "HEX": "270F",
+    "DEC": "9999",
+    "OCT": "23417",
+    "BIN": "10 0111 0000 1111"
    },
    "history": [
     {
-     "expression": "99999 (DEC)",
-     "result": "-31073"
+     "expression": "9999 (DEC)",
+     "result": "9999"
     }
    ]
   },
@@ -977,6 +1919,188 @@
      "result": "9"
     }
    ]
+  },
+  {
+   "keys": [
+    "W8",
+    "3",
+    "0",
+    "0"
+   ],
+   "result": "30",
+   "operation": "30",
+   "readouts": {
+    "HEX": "1E",
+    "DEC": "30",
+    "OCT": "36",
+    "BIN": "1 1110"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "W8",
+    "1",
+    "2",
+    "8"
+   ],
+   "result": "12",
+   "operation": "12",
+   "readouts": {
+    "HEX": "C",
+    "DEC": "12",
+    "OCT": "14",
+    "BIN": "1100"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "W8",
+    "HEX",
+    "1",
+    "F",
+    "F"
+   ],
+   "result": "1F",
+   "operation": "1F",
+   "readouts": {
+    "HEX": "1F",
+    "DEC": "31",
+    "OCT": "37",
+    "BIN": "1 1111"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "W8",
+    "BIN",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "result": "11111111",
+   "operation": "11111111",
+   "readouts": {
+    "HEX": "FF",
+    "DEC": "-1",
+    "OCT": "377",
+    "BIN": "1111 1111"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "W16",
+    "6",
+    "5",
+    "5",
+    "3",
+    "6",
+    "="
+   ],
+   "result": "6553",
+   "operation": "",
+   "readouts": {
+    "HEX": "1999",
+    "DEC": "6553",
+    "OCT": "14631",
+    "BIN": "1 1001 1001 1001"
+   },
+   "history": [
+    {
+     "expression": "6553 (DEC)",
+     "result": "6553"
+    }
+   ]
+  },
+  {
+   "keys": [
+    "W64",
+    "9",
+    "2",
+    "2",
+    "3",
+    "3",
+    "7",
+    "2",
+    "0",
+    "3",
+    "6",
+    "8",
+    "5",
+    "4",
+    "7",
+    "7",
+    "5",
+    "8",
+    "0",
+    "8"
+   ],
+   "result": "922337203685477580",
+   "operation": "922337203685477580",
+   "readouts": {
+    "HEX": "CCC CCCC CCCC CCCC",
+    "DEC": "922337203685477580",
+    "OCT": "63146314631463146314",
+    "BIN": "1100 1100 1100 1100 1100 1100 1100 1100 1100 1100 1100 1100 1100 1100 1100"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "NOT",
+    "1"
+   ],
+   "result": "-11",
+   "operation": "-11",
+   "readouts": {
+    "HEX": "FFFF FFF5",
+    "DEC": "-11",
+    "OCT": "37777777765",
+    "BIN": "1111 1111 1111 1111 1111 1111 1111 0101"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "0",
+    "0",
+    "7"
+   ],
+   "result": "7",
+   "operation": "7",
+   "readouts": {
+    "HEX": "7",
+    "DEC": "7",
+    "OCT": "7",
+    "BIN": "111"
+   },
+   "history": []
+  },
+  {
+   "keys": [
+    "HEX",
+    "0",
+    "0",
+    "F"
+   ],
+   "result": "F",
+   "operation": "F",
+   "readouts": {
+    "HEX": "F",
+    "DEC": "15",
+    "OCT": "17",
+    "BIN": "1111"
+   },
+   "history": []
   }
  ],
  "converterFormat": [

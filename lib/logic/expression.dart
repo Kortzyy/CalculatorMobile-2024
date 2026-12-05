@@ -1,17 +1,17 @@
-// Evaluates the expressions built by the Standard and Scientific calculators.
-//
-// The web app joins its tokens into a string, turns `N%` into `(N/100)` and
-// runs it with `eval`. This parser does the same arithmetic without `eval`:
+// Evaluates the expressions built by the Standard and Scientific calculators,
+// with the same grammar as `evaluate()` in the web app's keypad.js:
 //
 //   expression := term (('+' | '-') term)*
 //   term       := unary (('*' | '/') unary)*
 //   unary      := ('-' | '+') unary | power
 //   power      := percent ('**' unary)?      (right-associative)
-//   percent    := number '%'?                (N% is N / 100)
+//   percent    := primary '%'?               (N% is N / 100)
+//   primary    := number | '(' expression ')'
 //
-// Numbers may be written as `12`, `12.`, `.5`, `1.5e-7`, `Infinity` or `NaN`,
-// which is how JavaScript prints the results that the calculators put back
-// into an expression.
+// Brackets only come from the calculator itself, around a negative computed
+// number: `3-(-5)`, `(-2)**2`. Numbers may be written as `12`, `12.`, `.5`,
+// `1.5e-7`, `Infinity` or `NaN`, which is how JavaScript prints the results
+// that the calculators put back into an expression.
 
 import 'dart:math' as math;
 
@@ -92,8 +92,17 @@ class _Parser {
   }
 
   double _percent() {
-    final value = _numberLiteral();
+    final value = _primary();
     return _eat('%') ? value / 100 : value;
+  }
+
+  double _primary() {
+    if (_eat('(')) {
+      final value = _expression();
+      if (!_eat(')')) throw ExpressionError('Missing ")" at $pos');
+      return value;
+    }
+    return _numberLiteral();
   }
 
   double _numberLiteral() {
