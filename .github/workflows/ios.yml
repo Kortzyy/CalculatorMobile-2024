@@ -33,4 +33,4 @@ jobs:
           name: CalculatorMobile-iOS-IPA
           path: build/ios/ipa/*.ipa
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 90
