@@ -23,6 +23,7 @@ import '../widgets/painters.dart';
 import '../widgets/sheets.dart';
 import 'history_panel.dart';
 import 'side_menu.dart';
+import 'update_sheet.dart';
 
 const lastPageKey = 'calculator.lastPage';
 
@@ -47,14 +48,23 @@ class _AppShellState extends State<AppShell> {
   bool _historyDrawerOpen = false;
   bool _historyDocked = true;
 
-  void _select(CalcId id) {
+  void _closeMenu() {
     if (_scaffoldKey.currentState?.isDrawerOpen ?? false) Navigator.of(context).pop();
+  }
+
+  void _select(CalcId id) {
+    _closeMenu();
     if (id == _current) return;
     setState(() {
       _current = id;
       _built.add(id);
     });
     AppScope.of(context).store.write(lastPageKey, id.name);
+  }
+
+  void _checkForUpdates() {
+    _closeMenu();
+    showUpdateSheet(context);
   }
 
   Future<void> _toggleHistory(double width) async {
@@ -131,7 +141,7 @@ class _AppShellState extends State<AppShell> {
       onEndDrawerChanged: (open) => setState(() => _historyDrawerOpen = open),
       drawer: sidebar
           ? null
-          : SideMenu(current: _current, onSelect: _select, onClose: () => Navigator.of(context).pop()),
+          : SideMenu(current: _current, onSelect: _select, onCheckUpdates: _checkForUpdates, onClose: _closeMenu),
       endDrawer: width >= Breakpoints.tablet && width < Breakpoints.docked
           ? Padding(
               padding: EdgeInsets.fromLTRB(0, Space.sm + MediaQuery.paddingOf(context).top, Space.sm, Space.sm),
@@ -155,7 +165,7 @@ class _AppShellState extends State<AppShell> {
                   padding: const EdgeInsets.all(Space.sm),
                   child: SizedBox(
                     width: Layout.sidebarWidth,
-                    child: SideMenuPanel(current: _current, onSelect: _select),
+                    child: SideMenuPanel(current: _current, onSelect: _select, onCheckUpdates: _checkForUpdates),
                   ),
                 ),
               Expanded(child: main),

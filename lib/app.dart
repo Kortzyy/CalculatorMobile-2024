@@ -3,6 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app_state.dart';
 import 'logic/key_value_store.dart';
+import 'logic/update_checker.dart';
 import 'shell/app_shell.dart';
 import 'theme/tokens.dart';
 
@@ -47,9 +48,10 @@ ThemeData buildTheme() {
 }
 
 class CalculatorApp extends StatefulWidget {
-  const CalculatorApp({super.key, required this.store, this.initial = CalcId.standard});
+  const CalculatorApp({super.key, required this.store, required this.updates, this.initial = CalcId.standard});
 
   final KeyValueStore store;
+  final UpdateChecker updates;
   final CalcId initial;
 
   @override
@@ -70,6 +72,7 @@ class _CalculatorAppState extends State<CalculatorApp> {
     return AppScope(
       history: _history,
       store: widget.store,
+      updates: widget.updates,
       child: MaterialApp(
         title: 'Calculator',
         debugShowCheckedModeBanner: false,

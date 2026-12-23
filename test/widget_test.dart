@@ -1,5 +1,6 @@
-// The app on a phone-sized screen: key presses, History, the side menu and
-// the Currency screen with a fake rate service.
+// The app on a phone-sized screen: key presses, History, the side menu,
+// Check for updates with a fake GitHub, and the Currency screen with a fake
+// rate service.
 
 import 'dart:convert';
 
@@ -7,6 +8,7 @@ import 'package:calculator_mobile/app.dart';
 import 'package:calculator_mobile/app_state.dart';
 import 'package:calculator_mobile/logic/currency.dart';
 import 'package:calculator_mobile/logic/key_value_store.dart';
+import 'package:calculator_mobile/logic/update_checker.dart';
 import 'package:calculator_mobile/pages/currency_page.dart';
 import 'package:calculator_mobile/shell/app_shell.dart' show lastPageKey;
 import 'package:flutter/services.dart';
@@ -21,6 +23,19 @@ void usePhone(WidgetTester tester, {Size size = const Size(390, 844)}) {
   tester.view.padding = const FakeViewPadding(top: 94, bottom: 68);
   addTearDown(tester.view.reset);
 }
+
+/// "Check for updates" with a fake GitHub, which has no release when [tag] is null.
+UpdateChecker fakeUpdates([String? tag]) => UpdateChecker(
+  installedVersion: '1.0.0',
+  client: MockClient(
+    (_) async => tag == null
+        ? http.Response('{"message":"Not Found"}', 404)
+        : http.Response(jsonEncode({'tag_name': tag, 'html_url': '$releasesPage/tag/$tag'}), 200),
+  ),
+);
+
+Widget testApp({Key? key, KeyValueStore? store, UpdateChecker? updates, CalcId initial = CalcId.standard}) =>
+    CalculatorApp(key: key, store: store ?? MemoryStore(), updates: updates ?? fakeUpdates(), initial: initial);
 
 Future<void> tapKey(WidgetTester tester, String label) async {
   await tester.tap(find.bySemanticsLabel(label));
@@ -43,7 +58,7 @@ void main() {
       return null;
     });
 
-    await tester.pumpWidget(CalculatorApp(store: MemoryStore()));
+    await tester.pumpWidget(testApp());
     await tester.pumpAndSettle();
     expect(find.text('Standard'), findsWidgets);
 
@@ -68,7 +83,7 @@ void main() {
     usePhone(tester);
     final semantics = tester.ensureSemantics();
     final store = MemoryStore();
-    await tester.pumpWidget(CalculatorApp(store: store));
+    await tester.pumpWidget(testApp(store: store));
     await tester.pumpAndSettle();
 
     for (final calc in [
@@ -90,10 +105,65 @@ void main() {
     semantics.dispose();
   });
 
+  group('Check for updates', () {
+    Future<void> openSheet(WidgetTester tester, UpdateChecker updates) async {
+      usePhone(tester);
+      await tester.pumpWidget(testApp(updates: updates));
+      await tester.pumpAndSettle();
+      await tapKey(tester, 'Menu');
+      await tester.pumpAndSettle();
+      await tester.tap(find.bySemanticsLabel('Check for updates'));
+      await tester.pumpAndSettle();
+      expect(find.bySemanticsLabel('Close menu'), findsNothing, reason: 'the menu closes behind the sheet');
+    }
+
+    testWidgets('offers a newer release and opens its page', (tester) async {
+      final semantics = tester.ensureSemantics();
+      const launcher = MethodChannel('plugins.flutter.io/url_launcher');
+      final opened = <String>[];
+      var browser = false;
+      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(launcher, (call) async {
+        opened.add((call.arguments as Map)['url'] as String);
+        return browser;
+      });
+      addTearDown(() => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(launcher, null));
+
+      await openSheet(tester, fakeUpdates('v1.1.0'));
+      expect(find.text('A new version is available.'), findsOneWidget);
+      expect(find.text('1.0.0'), findsOneWidget);
+      expect(find.text('1.1.0'), findsOneWidget);
+
+      // Without a browser, the address is shown instead
+      await tapKey(tester, 'Get version 1.1.0');
+      await tester.pumpAndSettle();
+      expect(opened, ['$releasesPage/tag/v1.1.0']);
+      expect(find.textContaining('Go to $releasesPage/tag/v1.1.0'), findsOneWidget);
+
+      browser = true;
+      await tapKey(tester, 'Get version 1.1.0');
+      await tester.pumpAndSettle();
+      expect(opened, hasLength(2));
+      expect(find.textContaining("Couldn't open your browser"), findsNothing);
+      semantics.dispose();
+    });
+
+    testWidgets('says when the app is up to date, or nothing is released yet', (tester) async {
+      final semantics = tester.ensureSemantics();
+      await openSheet(tester, fakeUpdates('v1.0.0'));
+      expect(find.text('You have the latest version.'), findsOneWidget);
+      expect(find.bySemanticsLabel('Check again'), findsOneWidget);
+      await tester.pumpWidget(const SizedBox());
+
+      await openSheet(tester, fakeUpdates());
+      expect(find.text('No releases have been published yet.'), findsOneWidget);
+      semantics.dispose();
+    });
+  });
+
   testWidgets('Scientific: 2 + π x² = keeps the 2', (tester) async {
     usePhone(tester);
     final semantics = tester.ensureSemantics();
-    await tester.pumpWidget(CalculatorApp(store: MemoryStore(), initial: CalcId.scientific));
+    await tester.pumpWidget(testApp(initial: CalcId.scientific));
     await tester.pumpAndSettle();
     await tapKeys(tester, ['2', 'Add', 'Pi', 'Square', 'Equals']);
     await tester.pumpAndSettle();
@@ -104,7 +174,7 @@ void main() {
   testWidgets('Programmer: HEX digits only work in HEX', (tester) async {
     usePhone(tester);
     final semantics = tester.ensureSemantics();
-    await tester.pumpWidget(CalculatorApp(store: MemoryStore(), initial: CalcId.programmer));
+    await tester.pumpWidget(testApp(initial: CalcId.programmer));
     await tester.pumpAndSettle();
     await tapKey(tester, 'F'); // disabled in DEC
     await tester.pumpAndSettle();
@@ -122,7 +192,7 @@ void main() {
       CalcId.time: ['Duration'],
     };
     for (final MapEntry(key: calc, value: names) in labels.entries) {
-      await tester.pumpWidget(CalculatorApp(key: ValueKey(calc), store: MemoryStore(), initial: calc));
+      await tester.pumpWidget(testApp(key: ValueKey(calc), initial: calc));
       await tester.pumpAndSettle();
       final fields = find.byType(TextField);
       for (final (i, name) in names.indexed) {
@@ -135,7 +205,7 @@ void main() {
   testWidgets('every screen fits a small phone without scrolling errors', (tester) async {
     usePhone(tester, size: const Size(360, 640));
     for (final calc in CalcId.values) {
-      await tester.pumpWidget(CalculatorApp(key: ValueKey(calc), store: MemoryStore(), initial: calc));
+      await tester.pumpWidget(testApp(key: ValueKey(calc), initial: calc));
       await tester.pump(const Duration(milliseconds: 500));
       expect(tester.takeException(), isNull, reason: calc.title);
     }
@@ -172,6 +242,7 @@ void main() {
         AppScope(
           history: history,
           store: store,
+          updates: fakeUpdates(),
           child: MaterialApp(
             theme: buildTheme(),
             home: Scaffold(body: CurrencyPage(model: model)),
