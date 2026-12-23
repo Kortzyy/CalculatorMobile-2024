@@ -11,6 +11,8 @@ import 'package:calculator_mobile/logic/key_value_store.dart';
 import 'package:calculator_mobile/logic/update_checker.dart';
 import 'package:calculator_mobile/pages/currency_page.dart';
 import 'package:calculator_mobile/shell/app_shell.dart' show lastPageKey;
+import 'package:calculator_mobile/shell/side_menu.dart';
+import 'package:calculator_mobile/widgets/controls.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -103,6 +105,82 @@ void main() {
       expect(tester.takeException(), isNull, reason: '${calc.title} overflowed or threw');
     }
     semantics.dispose();
+  });
+
+  group('The side menu', () {
+    Future<void> openMenu(WidgetTester tester, {CalcId initial = CalcId.standard, UpdateChecker? updates}) async {
+      await tester.pumpWidget(testApp(initial: initial, updates: updates));
+      await tester.pumpAndSettle();
+      await tapKey(tester, 'Menu');
+      await tester.pumpAndSettle();
+    }
+
+    testWidgets('fills the height and leaves room beside it to tap it closed', (tester) async {
+      usePhone(tester, size: const Size(320, 700));
+      final semantics = tester.ensureSemantics();
+      await openMenu(tester);
+      final panel = tester.getRect(find.byType(SideMenuPanel));
+      expect(panel.top, 47 + 8); // under the status bar
+      expect(panel.bottom, 700 - 34 - 8); // above the navigation bar
+      expect(panel.right, lessThan(320 - 48));
+
+      await tester.tapAt(const Offset(310, 350));
+      await tester.pumpAndSettle();
+      expect(find.byType(SideMenuPanel), findsNothing);
+      semantics.dispose();
+    });
+
+    testWidgets('on a short screen, opens on the current calculator with the rest in place', (tester) async {
+      usePhone(tester, size: const Size(740, 360));
+      final semantics = tester.ensureSemantics();
+      await openMenu(tester, initial: CalcId.time);
+      for (final label in ['Close menu', 'Time', 'Check for updates']) {
+        expect(find.bySemanticsLabel(label).hitTestable(), findsOneWidget, reason: label);
+      }
+      expect(tester.takeException(), isNull);
+      semantics.dispose();
+    });
+
+    testWidgets('keeps a hardware keyboard away from the calculator behind it, and closes on Esc', (tester) async {
+      usePhone(tester);
+      final semantics = tester.ensureSemantics();
+      await tester.pumpWidget(testApp());
+      await tester.pumpAndSettle();
+      await tapKeys(tester, ['1', '2', 'Add', '7', 'Equals', 'Menu']);
+      await tester.pumpAndSettle();
+
+      await tester.sendKeyEvent(LogicalKeyboardKey.digit5, character: '5');
+      await tester.sendKeyEvent(LogicalKeyboardKey.escape);
+      await tester.pumpAndSettle();
+      expect(find.byType(SideMenuPanel), findsNothing);
+      expect(find.text('19'), findsOneWidget);
+
+      await tester.sendKeyEvent(LogicalKeyboardKey.escape); // now it clears, as before
+      await tester.pumpAndSettle();
+      expect(find.text('19'), findsNothing);
+      semantics.dispose();
+    });
+
+    testWidgets('opens from the title too', (tester) async {
+      usePhone(tester);
+      await tester.pumpWidget(testApp());
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Standard'));
+      await tester.pumpAndSettle();
+      expect(find.byType(SideMenuPanel), findsOneWidget);
+    });
+
+    testWidgets('shows the version a check has found', (tester) async {
+      usePhone(tester);
+      final semantics = tester.ensureSemantics();
+      final updates = fakeUpdates('v1.1.0');
+      await updates.check();
+      await openMenu(tester, updates: updates);
+      expect(find.text('Version 1.0.0'), findsOneWidget);
+      expect(find.bySemanticsLabel('Check for updates, version 1.1.0 is available'), findsOneWidget);
+      expect(tester.getSize(find.byType(Tag)).height, lessThan(24));
+      semantics.dispose();
+    });
   });
 
   group('Check for updates', () {

@@ -22,7 +22,7 @@ The mobile version of [CalculatorWeb-2024](https://github.com/Kortzyy/Calculator
 - **Time** converter from microseconds to years
 - **History** for each calculator; tap an entry to copy its result
 - **Check for updates**, in the menu: compares the installed version with the newest [release](https://github.com/Kortzyy/CalculatorMobile-2024/releases) on GitHub and opens its page. It only checks when you tap it
-- A side menu to switch calculators; the app opens on the one you used last
+- A side menu to switch calculators: tap the Menu button or the title, or swipe in from the left edge. The app opens on the one you used last
 - Fits one screen without scrolling, from small phones (portrait and landscape) to tablets. On short screens the keys shrink down to 34 px. Large system text sizes are followed up to 1.3×
 - The Standard, Scientific and Programmer calculators work with a hardware keyboard too: digits, operators, `Enter`, `Backspace`, and `Esc` to clear
 

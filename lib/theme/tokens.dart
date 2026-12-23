@@ -171,6 +171,7 @@ abstract final class Layout {
   /// Keypad cards on tablets (they shrink to fit).
   static const cardHeight = 736.0;
   static const sidebarWidth = 264.0;
+  static const drawerWidth = 304.0;
   static const historyWidth = 320.0;
   static const controlHeight = 48.0;
   static const targetMin = 44.0;
