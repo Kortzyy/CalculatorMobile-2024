@@ -139,7 +139,7 @@ class _MenuItem extends StatelessWidget {
                 ? AppColors.accent
                 : pressed
                 ? AppColors.whiteA(0.08)
-                : const Color(0x00000000),
+                : AppColors.transparent,
             borderRadius: BorderRadius.circular(Radii.full),
             boxShadow: current
                 ? const [BoxShadow(color: Color(0xE62F6BEB), offset: Offset(0, 8), blurRadius: 20, spreadRadius: -8)]

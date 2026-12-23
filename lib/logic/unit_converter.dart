@@ -3,8 +3,8 @@
 // time), so any pair converts as: value × from.size ÷ to.size.
 
 import 'format.dart';
-import 'standard_engine.dart' show HistoryEntry;
-import 'temperature.dart' show ReadResult;
+import 'history_entry.dart';
+import 'read_result.dart';
 
 class Unit {
   const Unit(this.id, this.symbol, this.name, this.size, {this.prefix = false});

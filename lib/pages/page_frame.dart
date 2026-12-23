@@ -342,6 +342,9 @@ class DetailsButton extends StatelessWidget {
   );
 }
 
+/// The tag on the From and To units in an "All units" list.
+String pairTag({required bool isFrom, required bool isTo}) => [if (isFrom) 'From', if (isTo) 'To'].join(' · ');
+
 /// From | swap | To, with the labels on one row and the pickers on the next.
 class PairRow extends StatelessWidget {
   const PairRow({super.key, required this.from, required this.to, required this.swap});

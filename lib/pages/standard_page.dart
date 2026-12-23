@@ -2,6 +2,8 @@
 // (DEG | RAD and trigonometry · powers and roots · logarithms and constants)
 // above the same number block as Standard.
 
+import 'dart:math' as math;
+
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -214,7 +216,7 @@ class _StandardPageState extends State<StandardPage> {
       final leftNeeded = trayH + stackGap + 56;
       return FitOrScroll(
         available: m.height,
-        needed: [needed, leftNeeded].reduce((a, b) => a > b ? a : b),
+        needed: math.max(needed, leftNeeded),
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [

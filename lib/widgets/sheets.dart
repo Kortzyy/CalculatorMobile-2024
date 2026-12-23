@@ -92,10 +92,24 @@ class PanelHead extends StatelessWidget {
   }
 }
 
+/// Opens a bottom sheet over the dimmed screen. [builder] draws the glass,
+/// with a [SheetFrame].
+Future<T?> showGlassSheet<T>(BuildContext context, {required WidgetBuilder builder, String? barrierLabel}) =>
+    showModalBottomSheet<T>(
+      context: context,
+      isScrollControlled: true,
+      useSafeArea: true,
+      backgroundColor: AppColors.transparent,
+      barrierColor: AppColors.scrim,
+      barrierLabel: barrierLabel,
+      elevation: 0,
+      builder: builder,
+    );
+
 /// Opens a Details sheet: a bottom sheet on phones, a dialog on tablets.
 Future<void> showDetailsSheet(BuildContext context, {required String title, required WidgetBuilder builder}) {
   final closeLabel = 'Close ${title.toLowerCase()}';
-  if (MediaQuery.sizeOf(context).width >= 768) {
+  if (MediaQuery.sizeOf(context).width >= Breakpoints.tablet) {
     return showGeneralDialog(
       context: context,
       barrierDismissible: true,
@@ -139,14 +153,9 @@ Future<void> showDetailsSheet(BuildContext context, {required String title, requ
       ),
     );
   }
-  return showModalBottomSheet<void>(
-    context: context,
-    isScrollControlled: true,
-    useSafeArea: true,
-    backgroundColor: const Color(0x00000000),
-    barrierColor: AppColors.scrim,
+  return showGlassSheet<void>(
+    context,
     barrierLabel: closeLabel,
-    elevation: 0,
     builder: (context) => SheetFrame(
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -210,20 +219,12 @@ class DetailsBody extends StatelessWidget {
 
 /// One row of a pick list (units, currencies).
 class PickRow extends StatelessWidget {
-  const PickRow({
-    super.key,
-    required this.code,
-    required this.name,
-    required this.selected,
-    required this.onTap,
-    this.codeWidth = 52,
-  });
+  const PickRow({super.key, required this.code, required this.name, required this.selected, required this.onTap});
 
   final String code;
   final String name;
   final bool selected;
   final VoidCallback onTap;
-  final double codeWidth;
 
   @override
   Widget build(BuildContext context) {
@@ -245,13 +246,13 @@ class PickRow extends StatelessWidget {
                 ? AppColors.accentSubtle
                 : pressed
                 ? AppColors.whiteA(0.1)
-                : const Color(0x00000000),
+                : AppColors.transparent,
             borderRadius: BorderRadius.circular(Radii.md),
           ),
           child: Row(
             children: [
               SizedBox(
-                width: codeWidth,
+                width: 52,
                 child: Text(
                   code,
                   style: TextStyle(

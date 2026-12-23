@@ -17,22 +17,7 @@ import 'dart:math' as math;
 
 import 'expression.dart';
 import 'format.dart';
-
-/// One finished calculation, for History.
-class HistoryEntry {
-  const HistoryEntry(this.expression, this.result);
-  final String expression;
-  final String result;
-
-  @override
-  bool operator ==(Object other) => other is HistoryEntry && other.expression == expression && other.result == result;
-
-  @override
-  int get hashCode => Object.hash(expression, result);
-
-  @override
-  String toString() => '$expression = $result';
-}
+import 'history_entry.dart';
 
 enum SciFunction { sin, cos, tan, log, ln, sqrt, sq, inv, sign, fact, pi, e }
 

@@ -3,8 +3,8 @@
 
 import 'package:flutter/widgets.dart';
 
-import 'logic/currency.dart' show KeyValueStore;
-import 'logic/standard_engine.dart' show HistoryEntry;
+import 'logic/history_entry.dart';
+import 'logic/key_value_store.dart';
 import 'widgets/lucide_icon.dart';
 
 enum CalcGroup { calculators, converters }

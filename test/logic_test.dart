@@ -4,6 +4,7 @@
 import 'package:calculator_mobile/logic/bmi.dart';
 import 'package:calculator_mobile/logic/expression.dart';
 import 'package:calculator_mobile/logic/format.dart';
+import 'package:calculator_mobile/logic/history_entry.dart';
 import 'package:calculator_mobile/logic/programmer_engine.dart';
 import 'package:calculator_mobile/logic/standard_engine.dart';
 import 'package:calculator_mobile/logic/temperature.dart';

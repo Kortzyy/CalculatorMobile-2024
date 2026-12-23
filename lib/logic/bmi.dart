@@ -4,7 +4,7 @@
 // Categories: WHO, for adults aged 20 and older.
 
 import 'format.dart';
-import 'standard_engine.dart' show HistoryEntry;
+import 'history_entry.dart';
 
 const kgPerLb = 0.45359237;
 const cmPerIn = 2.54;

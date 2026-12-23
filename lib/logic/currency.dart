@@ -8,17 +8,17 @@
 
 import 'dart:async';
 import 'dart:convert';
-import 'dart:io' show SocketException;
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:intl/intl.dart';
 
+import 'api.dart';
 import 'format.dart';
-import 'standard_engine.dart' show HistoryEntry;
+import 'history_entry.dart';
+import 'key_value_store.dart';
 
 const apiBase = 'https://api.frankfurter.dev/v2';
-const requestTimeout = Duration(seconds: 10);
 const listTtl = Duration(hours: 24); // currency list: re-fetch after one day
 const rateTtl = Duration(minutes: 10); // a pair's rate: reuse for 10 minutes
 const maxSaved = 30; // rates kept on the device
@@ -26,22 +26,6 @@ const maxAmount = 1e15;
 const popularCodes = ['USD', 'PHP', 'EUR', 'GBP', 'JPY', 'KRW', 'SGD', 'AUD', 'CAD', 'CNY'];
 const storeList = 'calculator.currency.list.v1';
 const storeRates = 'calculator.currency.rates.v1';
-
-/// Where the currency list and the rates are cached between launches.
-abstract class KeyValueStore {
-  String? read(String key);
-  Future<void> write(String key, String value);
-}
-
-class MemoryStore implements KeyValueStore {
-  final Map<String, String> data = {};
-
-  @override
-  String? read(String key) => data[key];
-
-  @override
-  Future<void> write(String key, String value) async => data[key] = value;
-}
 
 class Currency {
   const Currency(this.code, this.name);
@@ -70,18 +54,6 @@ class ShownRate {
   final String key;
   final SavedRate entry;
   final bool saved;
-}
-
-enum ApiErrorKind { offline, network, timeout, http, format, empty }
-
-class ApiError implements Exception {
-  const ApiError(this.kind, {this.status = 0, this.detail = ''});
-  final ApiErrorKind kind;
-  final int status;
-  final String detail;
-
-  @override
-  String toString() => 'ApiError($kind, $status, $detail)';
 }
 
 enum ListState { loading, ready, error }
@@ -311,41 +283,7 @@ class CurrencyModel extends ChangeNotifier {
 
   // ── API ──
 
-  Future<Object?> _get(String path) async {
-    final http.Response res;
-    try {
-      res = await _client
-          .get(Uri.parse('$apiBase$path'), headers: const {'Accept': 'application/json', 'Cache-Control': 'no-cache'})
-          .timeout(requestTimeout);
-    } on TimeoutException {
-      throw const ApiError(ApiErrorKind.timeout);
-    } on SocketException catch (e) {
-      throw ApiError(_looksOffline(e) ? ApiErrorKind.offline : ApiErrorKind.network);
-    } on http.ClientException {
-      throw const ApiError(ApiErrorKind.network);
-    }
-    Object? body;
-    var readable = true;
-    try {
-      body = jsonDecode(utf8.decode(res.bodyBytes));
-    } on Object {
-      readable = false;
-    }
-    if (res.statusCode < 200 || res.statusCode > 299) {
-      final message = body is Map && body['message'] is String ? body['message'] as String : '';
-      throw ApiError(ApiErrorKind.http, status: res.statusCode, detail: message);
-    }
-    if (!readable) throw const ApiError(ApiErrorKind.format);
-    return body;
-  }
-
-  /// No route to any server: the phone is offline (or DNS is down).
-  static bool _looksOffline(SocketException e) {
-    final text = '${e.message} ${e.osError?.message ?? ''}'.toLowerCase();
-    return text.contains('failed host lookup') ||
-        text.contains('network is unreachable') ||
-        text.contains('no address associated');
-  }
+  Future<Object?> _get(String path) => fetchJson(_client, Uri.parse('$apiBase$path'));
 
   // ── Currency list ──
 
