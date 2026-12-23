@@ -163,7 +163,7 @@ double keyBlockHeight({
 
 /// Hardware keyboard support for a keypad screen (tablets, Chromebooks and
 /// phones with a keyboard). Keys reach [onKey] only while this screen is the
-/// one showing and no sheet is open over it.
+/// one showing and no sheet, menu or History drawer is open over it.
 class KeyboardShortcuts extends StatefulWidget {
   const KeyboardShortcuts({super.key, required this.onKey, required this.child});
 
@@ -192,6 +192,8 @@ class _KeyboardShortcutsState extends State<KeyboardShortcuts> {
     if (event is! KeyDownEvent && event is! KeyRepeatEvent) return false;
     if (!mounted || !TickerMode.valuesOf(context).enabled) return false;
     if (!(ModalRoute.of(context)?.isCurrent ?? true)) return false;
+    final shell = Scaffold.maybeOf(context);
+    if (shell != null && (shell.isDrawerOpen || shell.isEndDrawerOpen)) return false;
     final focused = FocusManager.instance.primaryFocus?.context?.widget;
     if (focused is EditableText) return false;
     return widget.onKey(event);
