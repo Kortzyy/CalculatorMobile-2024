@@ -81,6 +81,14 @@ tool/web_parity/       makes the web parity fixture from the web app
 
 ## Credits
 
+### APIs
+
+- **Exchange rates: [Frankfurter](https://frankfurter.dev/)** by [Line of Flight](https://lineofflig.ht). The Currency converter gets its currencies and rates from this free API, which needs no key. It is [open source](https://github.com/lineofflight/frankfurter) under the [MIT License](https://frankfurter.dev/license/). The rates are reference rates published by [central banks and other official sources](https://frankfurter.dev/providers/), whose own terms apply to them
+- **App updates: [GitHub REST API](https://docs.github.com/en/rest/releases/releases#get-the-latest-release)** by GitHub. Check for updates reads this repository's newest release from it
+
+This app is not affiliated with or endorsed by Frankfurter or GitHub.
+
+### Fonts and icons
+
 - Fonts: [Inter](https://rsms.me/inter/) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/), SIL Open Font License (`assets/fonts/`)
 - Icons: [Lucide](https://lucide.dev/), ISC License (`assets/LICENSE-Lucide.txt`)
-- Exchange rates: [Frankfurter](https://frankfurter.dev/), from central bank reference rates
