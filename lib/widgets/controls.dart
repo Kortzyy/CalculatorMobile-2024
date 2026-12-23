@@ -64,7 +64,6 @@ class Pressable extends StatefulWidget {
     super.key,
     required this.builder,
     this.onTap,
-    this.onLongPress,
     this.haptic = false,
     this.scale = 0.97,
     this.lift = 1,
@@ -73,7 +72,6 @@ class Pressable extends StatefulWidget {
 
   final Widget Function(BuildContext context, bool pressed) builder;
   final VoidCallback? onTap;
-  final VoidCallback? onLongPress;
   final bool haptic;
   final double scale;
   final double lift;
@@ -105,7 +103,6 @@ class _PressableState extends State<Pressable> {
               widget.onTap!();
             }
           : null,
-      onLongPress: widget.onLongPress,
       child: AnimatedScale(
         scale: pressed ? widget.scale : 1,
         duration: widget.duration,
@@ -150,7 +147,6 @@ class NeoKey extends StatelessWidget {
     this.onTap,
     this.fontSize,
     this.enabled = true,
-    this.fontFamily,
     this.iconSize = 24,
   });
 
@@ -162,7 +158,6 @@ class NeoKey extends StatelessWidget {
   final VoidCallback? onTap;
   final double? fontSize;
   final bool enabled;
-  final String? fontFamily;
 
   double get _defaultSize => switch (kind) {
     KeyKind.digit || KeyKind.eq => 22,
@@ -231,7 +226,6 @@ class NeoKey extends StatelessWidget {
               borderRadius: BorderRadius.circular(Radii.full),
               boxShadow: shadows,
             ),
-            foregroundDecoration: const BoxDecoration(),
             child: CustomPaint(
               foregroundPainter: PillEdgePainter(
                 radius: Radii.full,
@@ -253,7 +247,6 @@ class NeoKey extends StatelessWidget {
                               color: fg,
                               fontSize: size,
                               fontWeight: kind == KeyKind.danger ? FontWeight.w600 : FontWeight.w500,
-                              fontFamily: fontFamily,
                               height: 1,
                               fontFeatures: Fonts.tabular,
                             ),
@@ -346,7 +339,7 @@ class _Segment extends StatelessWidget {
           height: height,
           alignment: Alignment.center,
           decoration: BoxDecoration(
-            color: selected ? AppColors.accent : (pressed ? AppColors.whiteA(0.08) : const Color(0x00000000)),
+            color: selected ? AppColors.accent : (pressed ? AppColors.whiteA(0.08) : AppColors.transparent),
             borderRadius: BorderRadius.circular(Radii.full),
             boxShadow: selected ? AppShadows.selected : const [],
           ),
@@ -739,10 +732,7 @@ class NeoTextField extends StatefulWidget {
     this.onChanged,
     this.onSubmitted,
     this.allowNegative = false,
-    this.height = Layout.controlHeight,
-    this.fontSize = TextSizes.lg,
     this.maxLength = 24,
-    this.autofocus = false,
     this.textInputAction = TextInputAction.done,
   });
 
@@ -755,10 +745,7 @@ class NeoTextField extends StatefulWidget {
   final ValueChanged<String>? onChanged;
   final ValueChanged<String>? onSubmitted;
   final bool allowNegative;
-  final double height;
-  final double fontSize;
   final int maxLength;
-  final bool autofocus;
   final TextInputAction textInputAction;
 
   @override
@@ -809,33 +796,35 @@ class _NeoTextFieldState extends State<NeoTextField> {
         shadowOpacity: 0.35,
       ),
       child: SizedBox(
-        height: widget.height,
+        height: Layout.controlHeight,
         child: Row(
           children: [
             const SizedBox(width: 20),
             Expanded(
-              child: TextField(
-                controller: widget.controller,
-                focusNode: _focus,
-                autofocus: widget.autofocus,
-                onChanged: widget.onChanged,
-                onSubmitted: widget.onSubmitted,
-                textInputAction: widget.textInputAction,
-                keyboardType: TextInputType.numberWithOptions(decimal: true, signed: widget.allowNegative),
-                inputFormatters: [LengthLimitingTextInputFormatter(widget.maxLength)],
-                autocorrect: false,
-                enableSuggestions: false,
-                cursorColor: AppColors.glow,
-                style: TextStyle(
-                  color: AppColors.text,
-                  fontSize: widget.fontSize,
-                  height: 1.2,
-                  fontFeatures: Fonts.tabular,
+              child: Semantics(
+                label: widget.semanticLabel,
+                child: TextField(
+                  controller: widget.controller,
+                  focusNode: _focus,
+                  onChanged: widget.onChanged,
+                  onSubmitted: widget.onSubmitted,
+                  textInputAction: widget.textInputAction,
+                  keyboardType: TextInputType.numberWithOptions(decimal: true, signed: widget.allowNegative),
+                  inputFormatters: [LengthLimitingTextInputFormatter(widget.maxLength)],
+                  autocorrect: false,
+                  enableSuggestions: false,
+                  cursorColor: AppColors.glow,
+                  style: const TextStyle(
+                    color: AppColors.text,
+                    fontSize: TextSizes.lg,
+                    height: 1.2,
+                    fontFeatures: Fonts.tabular,
+                  ),
+                  decoration: InputDecoration.collapsed(
+                    hintText: widget.placeholder,
+                    hintStyle: const TextStyle(color: AppColors.textPlaceholder, fontSize: TextSizes.lg),
+                  ),
                 ),
-                decoration: InputDecoration.collapsed(
-                  hintText: widget.placeholder,
-                  hintStyle: TextStyle(color: AppColors.textPlaceholder, fontSize: widget.fontSize),
-                ).copyWith(semanticCounterText: '', labelText: null),
               ),
             ),
             if (widget.suffix != null)
@@ -904,7 +893,7 @@ class InfoList extends StatelessWidget {
           Container(
             height: 1,
             margin: const EdgeInsets.symmetric(horizontal: Space.ms),
-            color: row.highlighted || previousHighlighted ? const Color(0x00000000) : AppColors.borderSubtle,
+            color: row.highlighted || previousHighlighted ? AppColors.transparent : AppColors.borderSubtle,
           ),
         );
       }

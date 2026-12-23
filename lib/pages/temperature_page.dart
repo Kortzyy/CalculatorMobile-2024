@@ -47,13 +47,6 @@ class _TemperaturePageState extends State<TemperaturePage> {
   void _openDetails() {
     final read = Temperature.read(_input.text, _from);
     final value = read.value;
-    String tag(TempUnit u) => u == _from && u == _to
-        ? 'From · To'
-        : u == _from
-        ? 'From'
-        : u == _to
-        ? 'To'
-        : '';
     showDetailsSheet(
       context,
       title: 'All units',
@@ -66,7 +59,7 @@ class _TemperaturePageState extends State<TemperaturePage> {
               for (final u in TempUnit.values)
                 InfoRow(
                   label: u.label,
-                  tag: tag(u),
+                  tag: pairTag(isFrom: u == _from, isTo: u == _to),
                   highlighted: u == _to,
                   value: value == null ? '—' : Temperature.withUnit(Temperature.convert(value, _from, u), u),
                 ),

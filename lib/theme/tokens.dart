@@ -11,7 +11,6 @@ abstract final class AppColors {
 
   // Glass
   static const glassPanel = Color(0xBD1A1E25); // rgba(26,30,37,.74)
-  static const glassPanelSolid = Color(0xF2161A20);
   static const glassChip = Color(0x14FFFFFF); // white .08
   static const glassEdge = Color(0x1FFFFFFF); // white .12
 
@@ -33,9 +32,8 @@ abstract final class AppColors {
   static const accentInk = Color(0xFF1E4FCC); // on light pills
   static const onAccent = Color(0xFFFFFFFF);
 
-  // Cyan: glow and focus
+  // Cyan: glows, focused fields and the loading ring
   static const glow = Color(0xFF22D3EE);
-  static const focusRing = Color(0xFF3BDDF5);
 
   // Status
   static const danger = Color(0xFFFFADA6);
@@ -53,6 +51,7 @@ abstract final class AppColors {
   static const borderControl = Color(0xFFB4BCC7);
 
   static const scrim = Color(0x9E04060A); // .62
+  static const transparent = Color(0x00000000);
 
   static Color glowA(double opacity) => glow.withValues(alpha: opacity);
   static Color accentA(double opacity) => accent.withValues(alpha: opacity);
@@ -122,7 +121,6 @@ abstract final class Space {
   static const ms = 12.0;
   static const md = 16.0;
   static const lg = 24.0;
-  static const xl = 32.0;
 }
 
 abstract final class Radii {
@@ -147,12 +145,23 @@ abstract final class Motion {
   static const key = Duration(milliseconds: 150);
   static const state = Duration(milliseconds: 180);
   static const drawerIn = Duration(milliseconds: 240);
-  static const drawerOut = Duration(milliseconds: 180);
 }
 
 abstract final class Ease {
   static const out = Cubic(0.22, 1, 0.36, 1);
   static const inCurve = Cubic(0.4, 0, 1, 1);
+}
+
+/// Screen widths where the layout changes.
+abstract final class Breakpoints {
+  /// Details open as a dialog and History as a right drawer.
+  static const tablet = 768.0;
+
+  /// The menu stays open as a sidebar.
+  static const sidebar = 1024.0;
+
+  /// History docks as a right column.
+  static const docked = 1280.0;
 }
 
 abstract final class Layout {

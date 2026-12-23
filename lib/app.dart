@@ -2,7 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app_state.dart';
-import 'logic/currency.dart' show KeyValueStore;
+import 'logic/key_value_store.dart';
 import 'shell/app_shell.dart';
 import 'theme/tokens.dart';
 
@@ -34,7 +34,7 @@ ThemeData buildTheme() {
     ),
     scaffoldBackgroundColor: AppColors.bg,
     splashFactory: NoSplash.splashFactory,
-    highlightColor: const Color(0x00000000),
+    highlightColor: AppColors.transparent,
     textSelectionTheme: TextSelectionThemeData(
       cursorColor: AppColors.glow,
       selectionColor: AppColors.accentA(0.45),

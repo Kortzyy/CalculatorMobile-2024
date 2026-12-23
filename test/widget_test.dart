@@ -6,6 +6,7 @@ import 'dart:convert';
 import 'package:calculator_mobile/app.dart';
 import 'package:calculator_mobile/app_state.dart';
 import 'package:calculator_mobile/logic/currency.dart';
+import 'package:calculator_mobile/logic/key_value_store.dart';
 import 'package:calculator_mobile/pages/currency_page.dart';
 import 'package:calculator_mobile/shell/app_shell.dart' show lastPageKey;
 import 'package:flutter/services.dart';
@@ -108,6 +109,26 @@ void main() {
     await tapKey(tester, 'F'); // disabled in DEC
     await tester.pumpAndSettle();
     expect(find.text('F'), findsOneWidget); // only the key itself
+    semantics.dispose();
+  });
+
+  testWidgets('screen readers hear what each text box is for', (tester) async {
+    usePhone(tester);
+    final semantics = tester.ensureSemantics();
+    const labels = {
+      CalcId.bmi: ['Height in centimeters', 'Weight'],
+      CalcId.temperature: ['Temperature'],
+      CalcId.speed: ['Speed'],
+      CalcId.time: ['Duration'],
+    };
+    for (final MapEntry(key: calc, value: names) in labels.entries) {
+      await tester.pumpWidget(CalculatorApp(key: ValueKey(calc), store: MemoryStore(), initial: calc));
+      await tester.pumpAndSettle();
+      final fields = find.byType(TextField);
+      for (final (i, name) in names.indexed) {
+        expect(tester.getSemantics(fields.at(i)).label, startsWith(name), reason: calc.title);
+      }
+    }
     semantics.dispose();
   });
 

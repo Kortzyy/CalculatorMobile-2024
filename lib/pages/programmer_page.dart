@@ -4,8 +4,8 @@
 //   AC ⌫ D E F ÷ / AND OR A B C × / XOR NOT 7 8 9 − / << >> 4 5 6 + / 0 1 2 3 =
 
 import 'dart:async';
+import 'dart:math' as math;
 
-import 'package:flutter/semantics.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -14,6 +14,7 @@ import '../logic/programmer_engine.dart';
 import '../theme/tokens.dart';
 import '../widgets/controls.dart';
 import '../widgets/display.dart';
+import '../widgets/feedback.dart';
 import '../widgets/lucide_icon.dart';
 import '../widgets/painters.dart';
 import 'page_frame.dart';
@@ -174,7 +175,7 @@ class _ProgrammerPageState extends State<ProgrammerPage> {
       final leftNeeded = screen(rowMin) + 6 + widthBar(rowMin);
       return FitOrScroll(
         available: m.height,
-        needed: [leftNeeded, keys(rowMin)].reduce((a, b) => a > b ? a : b),
+        needed: math.max(leftNeeded, keys(rowMin)),
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -299,19 +300,10 @@ class _ReadoutState extends State<_Readout> {
 
   Future<void> _copy() async {
     final name = widget.base.label;
-    var ok = true;
-    try {
-      await Clipboard.setData(ClipboardData(text: widget.value.replaceAll(' ', '')));
-    } on Object {
-      ok = false;
-    }
+    final ok = await copyText(widget.value.replaceAll(' ', ''));
     if (!mounted) return;
     setState(() => _copyOk = ok);
-    SemanticsService.sendAnnouncement(
-      View.of(context),
-      ok ? '$name value copied' : "Couldn't copy the $name value",
-      TextDirection.ltr,
-    );
+    announce(context, ok ? '$name value copied' : "Couldn't copy the $name value");
     _timer?.cancel();
     _timer = Timer(const Duration(milliseconds: 1200), () {
       if (mounted) setState(() => _copyOk = null);
@@ -355,9 +347,9 @@ class _ReadoutState extends State<_Readout> {
                         ? AppColors.accentSubtle
                         : pressed
                         ? AppColors.whiteA(0.14)
-                        : const Color(0x00000000),
+                        : AppColors.transparent,
                     borderRadius: BorderRadius.circular(Radii.md),
-                    border: Border.all(color: active ? const Color(0x8C508CFF) : const Color(0x00000000)),
+                    border: Border.all(color: active ? const Color(0x8C508CFF) : AppColors.transparent),
                   ),
                   child: Row(
                     children: [
@@ -427,7 +419,7 @@ class _ReadoutState extends State<_Readout> {
                 width: widget.height,
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
-                  color: pressed ? AppColors.whiteA(0.14) : const Color(0x00000000),
+                  color: pressed ? AppColors.whiteA(0.14) : AppColors.transparent,
                   borderRadius: BorderRadius.circular(Radii.full),
                 ),
                 child: LucideIcon(copyIcon, size: 16, color: copyColor),

@@ -3,14 +3,13 @@
 
 import 'dart:async';
 
-import 'package:flutter/semantics.dart';
-import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
-import '../logic/standard_engine.dart' show HistoryEntry;
+import '../logic/history_entry.dart';
 import '../theme/tokens.dart';
 import '../widgets/controls.dart';
+import '../widgets/feedback.dart';
 import '../widgets/lucide_icon.dart';
 import '../widgets/sheets.dart';
 
@@ -56,7 +55,7 @@ class HistoryPanel extends StatelessWidget {
                     ? null
                     : () {
                         store.clear(calc);
-                        SemanticsService.sendAnnouncement(View.of(context), 'History cleared', TextDirection.ltr);
+                        announce(context, 'History cleared');
                       },
               ),
             ),
@@ -132,22 +131,13 @@ class _EntryState extends State<_Entry> {
   }
 
   Future<void> _copy() async {
-    var ok = true;
-    try {
-      await Clipboard.setData(ClipboardData(text: widget.entry.result));
-    } on Object {
-      ok = false;
-    }
+    final ok = await copyText(widget.entry.result);
     if (!mounted) return;
     setState(() {
       _copied = true;
       _failed = !ok;
     });
-    SemanticsService.sendAnnouncement(
-      View.of(context),
-      ok ? 'Copied ${widget.entry.result}' : "Couldn't copy the result",
-      TextDirection.ltr,
-    );
+    announce(context, ok ? 'Copied ${widget.entry.result}' : "Couldn't copy the result");
     _timer?.cancel();
     _timer = Timer(const Duration(milliseconds: 1600), () {
       if (mounted) setState(() => _copied = false);
@@ -171,7 +161,7 @@ class _EntryState extends State<_Entry> {
           constraints: const BoxConstraints(minHeight: Layout.targetMin),
           padding: const EdgeInsets.symmetric(horizontal: Space.md, vertical: Space.ms),
           decoration: BoxDecoration(
-            color: pressed ? AppColors.whiteA(0.14) : const Color(0x00000000),
+            color: pressed ? AppColors.whiteA(0.14) : AppColors.transparent,
             borderRadius: BorderRadius.circular(Radii.md),
           ),
           child: Stack(

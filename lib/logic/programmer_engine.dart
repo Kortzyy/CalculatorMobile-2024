@@ -5,7 +5,7 @@
 // × ÷, then + −, then << >>, then AND, then XOR, then OR. Division rounds
 // toward zero. The result wraps to the bit width.
 
-import 'standard_engine.dart' show HistoryEntry;
+import 'history_entry.dart';
 
 enum NumberBase {
   hex('HEX', 16),

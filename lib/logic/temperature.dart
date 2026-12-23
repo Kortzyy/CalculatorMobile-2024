@@ -4,7 +4,8 @@
 import 'dart:math' as math;
 
 import 'format.dart';
-import 'standard_engine.dart' show HistoryEntry;
+import 'history_entry.dart';
+import 'read_result.dart';
 
 enum TempUnit {
   c('°C', 'Celsius', -273.15),
@@ -91,18 +92,4 @@ class Temperature {
     if (value == null) return null;
     return HistoryEntry(withUnit(value, from, 10), withUnit(convert(value, from, to), to));
   }
-}
-
-/// What a text box holds: a number, or a hint or an error about it.
-class ReadResult {
-  const ReadResult.value(double this.value) : hint = null, error = null;
-  const ReadResult.hint(String this.hint) : value = null, error = null;
-  const ReadResult.error(String this.error) : value = null, hint = null;
-
-  final double? value;
-  final String? hint;
-  final String? error;
-
-  String get message => error ?? hint ?? '';
-  bool get isError => error != null;
 }

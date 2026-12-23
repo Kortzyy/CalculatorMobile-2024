@@ -67,13 +67,8 @@ class _CurrencyPageState extends State<CurrencyPage> {
   void _log() => AppScope.of(context).history.addUnique(CalcId.currency, model.historyEntry(_amount.text));
 
   Future<void> _pick({required bool from}) async {
-    final picked = await showModalBottomSheet<String>(
-      context: context,
-      isScrollControlled: true,
-      useSafeArea: true,
-      backgroundColor: const Color(0x00000000),
-      barrierColor: AppColors.scrim,
-      elevation: 0,
+    final picked = await showGlassSheet<String>(
+      context,
       builder: (context) => _CurrencyList(
         model: model,
         title: from ? 'From currency' : 'To currency',

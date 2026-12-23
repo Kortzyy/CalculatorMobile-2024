@@ -56,13 +56,8 @@ class _UnitConverterPageState extends State<UnitConverterPage> {
 
   Future<void> _pick({required bool from}) async {
     final current = from ? _from : _to;
-    final picked = await showModalBottomSheet<String>(
-      context: context,
-      isScrollControlled: true,
-      useSafeArea: true,
-      backgroundColor: const Color(0x00000000),
-      barrierColor: AppColors.scrim,
-      elevation: 0,
+    final picked = await showGlassSheet<String>(
+      context,
       builder: (context) => SheetFrame(
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -94,13 +89,6 @@ class _UnitConverterPageState extends State<UnitConverterPage> {
 
   void _openDetails() {
     final value = UnitConverter.read(_input.text, _set).value;
-    String tag(String id) => id == _from && id == _to
-        ? 'From · To'
-        : id == _from
-        ? 'From'
-        : id == _to
-        ? 'To'
-        : '';
     showDetailsSheet(
       context,
       title: 'All units',
@@ -114,7 +102,7 @@ class _UnitConverterPageState extends State<UnitConverterPage> {
               for (final u in _set.units)
                 InfoRow(
                   label: u.name,
-                  tag: tag(u.id),
+                  tag: pairTag(isFrom: u.id == _from, isTo: u.id == _to),
                   highlighted: u.id == _to,
                   nowrapValue: true,
                   value: value == null ? '—' : UnitConverter.resultText(value, _fromUnit, u),

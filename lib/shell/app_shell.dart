@@ -9,13 +9,13 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
+import '../logic/unit_converter.dart' show speedUnits, timeUnits;
 import '../pages/bmi_page.dart';
 import '../pages/currency_page.dart';
 import '../pages/programmer_page.dart';
 import '../pages/standard_page.dart';
 import '../pages/temperature_page.dart';
 import '../pages/unit_converter_page.dart';
-import '../logic/unit_converter.dart' show speedUnits, timeUnits;
 import '../theme/tokens.dart';
 import '../widgets/controls.dart';
 import '../widgets/lucide_icon.dart';
@@ -58,24 +58,19 @@ class _AppShellState extends State<AppShell> {
   }
 
   Future<void> _toggleHistory(double width) async {
-    if (width >= 1280) {
+    if (width >= Breakpoints.docked) {
       setState(() => _historyDocked = !_historyDocked);
       return;
     }
-    if (width >= 768) {
+    if (width >= Breakpoints.tablet) {
       _scaffoldKey.currentState?.openEndDrawer();
       return;
     }
     setState(() => _historySheetOpen = true);
     final calc = _current;
-    await showModalBottomSheet<void>(
-      context: context,
-      isScrollControlled: true,
-      useSafeArea: true,
-      backgroundColor: const Color(0x00000000),
-      barrierColor: AppColors.scrim,
+    await showGlassSheet<void>(
+      context,
       barrierLabel: 'Close history',
-      elevation: 0,
       builder: (context) => SizedBox(
         height: MediaQuery.sizeOf(context).height * 0.72,
         child: SheetFrame(
@@ -101,13 +96,13 @@ class _AppShellState extends State<AppShell> {
   Widget build(BuildContext context) {
     final size = MediaQuery.sizeOf(context);
     final width = size.width;
-    final sidebar = width >= 1024;
-    final docked = width >= 1280 && _historyDocked;
+    final sidebar = width >= Breakpoints.sidebar;
+    final docked = width >= Breakpoints.docked && _historyDocked;
     final historyActive = _historySheetOpen || _historyDrawerOpen || docked;
     final shortBar = size.height < 640 || (size.width > size.height && size.height < 430);
 
     final pages = IndexedStack(
-      index: CalcId.values.indexOf(_current),
+      index: _current.index,
       sizing: StackFit.expand,
       children: [
         for (final id in CalcId.values)
@@ -131,13 +126,13 @@ class _AppShellState extends State<AppShell> {
 
     return Scaffold(
       key: _scaffoldKey,
-      backgroundColor: const Color(0x00000000),
+      backgroundColor: AppColors.transparent,
       drawerScrimColor: AppColors.scrim,
       onEndDrawerChanged: (open) => setState(() => _historyDrawerOpen = open),
       drawer: sidebar
           ? null
           : SideMenu(current: _current, onSelect: _select, onClose: () => Navigator.of(context).pop()),
-      endDrawer: width >= 768 && width < 1280
+      endDrawer: width >= Breakpoints.tablet && width < Breakpoints.docked
           ? Padding(
               padding: EdgeInsets.fromLTRB(0, Space.sm + MediaQuery.paddingOf(context).top, Space.sm, Space.sm),
               child: SizedBox(
