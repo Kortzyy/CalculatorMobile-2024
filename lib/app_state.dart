@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 
 import 'logic/history_entry.dart';
 import 'logic/key_value_store.dart';
+import 'logic/update_checker.dart';
 import 'widgets/lucide_icon.dart';
 
 enum CalcGroup { calculators, converters }
@@ -66,12 +67,13 @@ class HistoryStore extends ChangeNotifier {
 
 /// Shared services for every screen.
 class AppScope extends InheritedWidget {
-  const AppScope({super.key, required this.history, required this.store, required super.child});
+  const AppScope({super.key, required this.history, required this.store, required this.updates, required super.child});
 
   final HistoryStore history;
 
   /// Device storage (the currency list and rates, the last screen).
   final KeyValueStore store;
+  final UpdateChecker updates;
 
   static AppScope of(BuildContext context) {
     final scope = context.dependOnInheritedWidgetOfExactType<AppScope>();
@@ -80,5 +82,6 @@ class AppScope extends InheritedWidget {
   }
 
   @override
-  bool updateShouldNotify(AppScope oldWidget) => history != oldWidget.history || store != oldWidget.store;
+  bool updateShouldNotify(AppScope oldWidget) =>
+      history != oldWidget.history || store != oldWidget.store || updates != oldWidget.updates;
 }

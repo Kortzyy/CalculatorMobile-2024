@@ -21,6 +21,7 @@ The mobile version of [CalculatorWeb-2024](https://github.com/Kortzyy/Calculator
 - **Speed** converter between m/s, km/h, mph, ft/s, knots and Mach
 - **Time** converter from microseconds to years
 - **History** for each calculator; tap an entry to copy its result
+- **Check for updates**, in the menu: compares the installed version with the newest [release](https://github.com/Kortzyy/CalculatorMobile-2024/releases) on GitHub and opens its page. It only checks when you tap it
 - A side menu to switch calculators; the app opens on the one you used last
 - Fits one screen without scrolling, from small phones (portrait and landscape) to tablets. On short screens the keys shrink down to 34 px. Large system text sizes are followed up to 1.3×
 - The Standard, Scientific and Programmer calculators work with a hardware keyboard too: digits, operators, `Enter`, `Backspace`, and `Esc` to clear
@@ -37,6 +38,20 @@ flutter build apk --release # an installable Android APK in build/app/outputs/fl
 
 Before publishing to an app store, set your own signing key and application ID (`io.github.kortzyy.calculator_mobile`).
 
+## Publish an update
+
+**Check for updates** looks at this repository's newest GitHub release, so publishing one is what makes phones see a new version:
+
+1. Raise `version` in `pubspec.yaml`, for example from `1.0.0+1` to `1.1.0+2`.
+2. Run `flutter build apk --release`.
+3. [Create a release](https://github.com/Kortzyy/CalculatorMobile-2024/releases/new) with that version as its tag (`v1.1.0`) and attach `build/app/outputs/flutter-apk/app-release.apk`.
+
+Drafts and pre-releases are ignored.
+
+Android only installs an update signed with the same key as the installed app. Until you set up your own signing key, builds use the debug key of the computer that made them, so build every release on the same computer.
+
+Google Play doesn't allow apps to update from anywhere else, so remove Check for updates from a version you publish there.
+
 ## Tests
 
 ```sh
@@ -44,7 +59,7 @@ flutter analyze
 flutter test
 ```
 
-`test/web_parity_test.dart` checks the app against the web app itself: `test/fixtures/web_parity.json` holds what the web app's own JavaScript showed for the same key presses and inputs (made with `tool/web_parity/harness.js`). The other tests cover number formatting, the keypads, the Currency screen with a fake rate service (offline, errors, saved rates) and the screens on a phone.
+`test/web_parity_test.dart` checks the app against the web app itself: `test/fixtures/web_parity.json` holds what the web app's own JavaScript showed for the same key presses and inputs (made with `tool/web_parity/harness.js`). The other tests cover number formatting, the keypads, the Currency screen with a fake rate service (offline, errors, saved rates), Check for updates with a fake GitHub and the screens on a phone.
 
 The Standard and Scientific keypads follow the same rules as the web app's `keypad.js`: an operator after `=` continues from the result, a number next to π, e or a result multiplies it (`2π`), a negative number from `±` keeps its sign as a whole (`(−5)² = 25`), and √−1, log 0, tan 90° or 3.5! show Error at once. `test/logic_test.dart` has a test for each rule.
 
@@ -57,7 +72,7 @@ lib/
   app_state.dart       the calculators list, History
   logic/               the calculators' logic, with no Flutter code: easy to test
   pages/               one screen per calculator
-  shell/               header, side menu, History panel
+  shell/               header, side menu, History panel, Check for updates
   theme/tokens.dart    colors, type sizes, spacing, motion (from the web design system)
   widgets/             keys, buttons, display, sheets, Lucide icons
 test/                  unit, web parity and widget tests

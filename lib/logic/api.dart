@@ -24,11 +24,11 @@ class ApiError implements Exception {
 }
 
 /// GETs [url] and decodes its JSON body. Throws an [ApiError] when it can't.
-Future<Object?> fetchJson(http.Client client, Uri url) async {
+Future<Object?> fetchJson(http.Client client, Uri url, {Map<String, String> headers = const {}}) async {
   final http.Response res;
   try {
     res = await client
-        .get(url, headers: const {'Accept': 'application/json', 'Cache-Control': 'no-cache'})
+        .get(url, headers: {'Accept': 'application/json', 'Cache-Control': 'no-cache', ...headers})
         .timeout(requestTimeout);
   } on TimeoutException {
     throw const ApiError(ApiErrorKind.timeout);

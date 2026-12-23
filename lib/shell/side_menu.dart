@@ -1,6 +1,6 @@
-// The side menu: Calculators (Standard, Scientific, Programmer, BMI) and
-// Converters (Currency, Temperature, Speed, Time). The current one is the
-// blue pill.
+// The side menu: Calculators (Standard, Scientific, Programmer, BMI),
+// Converters (Currency, Temperature, Speed, Time) and Check for updates.
+// The current calculator is the blue pill.
 
 import 'package:material_ui/material_ui.dart';
 
@@ -12,10 +12,17 @@ import '../widgets/sheets.dart';
 
 /// The drawer on phones and small tablets.
 class SideMenu extends StatelessWidget {
-  const SideMenu({super.key, required this.current, required this.onSelect, required this.onClose});
+  const SideMenu({
+    super.key,
+    required this.current,
+    required this.onSelect,
+    required this.onCheckUpdates,
+    required this.onClose,
+  });
 
   final CalcId current;
   final ValueChanged<CalcId> onSelect;
+  final VoidCallback onCheckUpdates;
   final VoidCallback onClose;
 
   @override
@@ -25,17 +32,24 @@ class SideMenu extends StatelessWidget {
       padding: EdgeInsets.fromLTRB(Space.sm + padding.left, Space.sm + padding.top, 0, Space.sm + padding.bottom),
       child: SizedBox(
         width: Layout.sidebarWidth,
-        child: SideMenuPanel(current: current, onSelect: onSelect, onClose: onClose),
+        child: SideMenuPanel(current: current, onSelect: onSelect, onCheckUpdates: onCheckUpdates, onClose: onClose),
       ),
     );
   }
 }
 
 class SideMenuPanel extends StatelessWidget {
-  const SideMenuPanel({super.key, required this.current, required this.onSelect, this.onClose});
+  const SideMenuPanel({
+    super.key,
+    required this.current,
+    required this.onSelect,
+    required this.onCheckUpdates,
+    this.onClose,
+  });
 
   final CalcId current;
   final ValueChanged<CalcId> onSelect;
+  final VoidCallback onCheckUpdates;
 
   /// Shown as a close button when the menu is a drawer.
   final VoidCallback? onClose;
@@ -79,6 +93,10 @@ class SideMenuPanel extends StatelessWidget {
               _Section(label: 'Calculators', group: CalcGroup.calculators, current: current, onSelect: onSelect),
               const SizedBox(height: Space.md),
               _Section(label: 'Converters', group: CalcGroup.converters, current: current, onSelect: onSelect),
+              const SizedBox(height: Space.md),
+              const PickGroupLabel('App'),
+              const SizedBox(height: 2),
+              _MenuItem(label: 'Check for updates', icon: LucidePaths.update, onTap: onCheckUpdates),
             ],
           ),
         ),
@@ -104,7 +122,7 @@ class _Section extends StatelessWidget {
         for (final id in CalcId.values.where((c) => c.group == group))
           Padding(
             padding: const EdgeInsets.only(top: 2),
-            child: _MenuItem(id: id, current: id == current, onTap: () => onSelect(id)),
+            child: _MenuItem(label: id.title, icon: id.icon, current: id == current, onTap: () => onSelect(id)),
           ),
       ],
     );
@@ -112,9 +130,10 @@ class _Section extends StatelessWidget {
 }
 
 class _MenuItem extends StatelessWidget {
-  const _MenuItem({required this.id, required this.current, required this.onTap});
+  const _MenuItem({required this.label, required this.icon, required this.onTap, this.current = false});
 
-  final CalcId id;
+  final String label;
+  final String icon;
   final bool current;
   final VoidCallback onTap;
 
@@ -124,7 +143,7 @@ class _MenuItem extends StatelessWidget {
     return Semantics(
       button: true,
       selected: current,
-      label: id.title,
+      label: label,
       excludeSemantics: true,
       child: Pressable(
         onTap: onTap,
@@ -147,11 +166,11 @@ class _MenuItem extends StatelessWidget {
           ),
           child: Row(
             children: [
-              LucideIcon(id.icon, color: fg),
+              LucideIcon(icon, color: fg),
               const SizedBox(width: Space.ms),
               Flexible(
                 child: Text(
-                  id.title,
+                  label,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(color: fg, fontSize: TextSizes.md, fontWeight: FontWeight.w500),
