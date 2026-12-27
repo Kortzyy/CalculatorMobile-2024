@@ -176,7 +176,7 @@ class _SideMenuPanelState extends State<SideMenuPanel> {
   }
 }
 
-/// The app's icon, name and version, and the close button.
+/// The app's logo, name and version, and the close button.
 class _Header extends StatelessWidget {
   const _Header({required this.version, required this.onClose});
 
@@ -193,14 +193,18 @@ class _Header extends StatelessWidget {
             width: 40,
             height: 40,
             decoration: BoxDecoration(
-              color: AppColors.accent,
+              color: const Color(0xFF122F78), // the logo's own blue, until it has loaded
+              image: const DecorationImage(
+                image: AssetImage('assets/logo.png'),
+                fit: BoxFit.cover,
+                filterQuality: FilterQuality.medium,
+              ),
               borderRadius: BorderRadius.circular(Radii.md),
               boxShadow: [
                 BoxShadow(color: AppColors.glowA(0.55), spreadRadius: 1.5),
                 BoxShadow(color: AppColors.glowA(0.3), blurRadius: 14),
               ],
             ),
-            child: const Center(child: LucideIcon(LucidePaths.calculator, color: AppColors.onAccent)),
           ),
           const SizedBox(width: Space.ms),
           Expanded(

@@ -28,6 +28,10 @@ dev_dependencies:
 flutter:
   uses-material-design: true
 
+  # The app's logo, shown in the menu. The launcher icons are made from it.
+  assets:
+    - assets/logo.png
+
   # Inter and JetBrains Mono, the web app's fonts (SIL Open Font License,
   # see assets/fonts/). Bundled, so the app works offline.
   fonts:

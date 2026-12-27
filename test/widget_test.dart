@@ -161,6 +161,18 @@ void main() {
       semantics.dispose();
     });
 
+    testWidgets('shows the logo', (tester) async {
+      usePhone(tester);
+      await openMenu(tester);
+      final logo = find.byWidgetPredicate(
+        (w) =>
+            w is Container &&
+            w.decoration is BoxDecoration &&
+            (w.decoration! as BoxDecoration).image?.image == const AssetImage('assets/logo.png'),
+      );
+      expect(tester.getSize(logo), const Size(40, 40));
+    });
+
     testWidgets('opens from the title too', (tester) async {
       usePhone(tester);
       await tester.pumpWidget(testApp());
