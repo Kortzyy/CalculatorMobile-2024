@@ -2,7 +2,7 @@
     <!-- Currency downloads exchange rates; Check for updates asks GitHub -->
     <uses-permission android:name="android.permission.INTERNET" />
     <application
-        android:label="Calculator"
+        android:label="CalUno"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

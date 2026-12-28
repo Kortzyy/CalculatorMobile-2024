@@ -3,6 +3,7 @@
 // fake rate service.
 
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:calculator_mobile/app.dart';
 import 'package:calculator_mobile/app_state.dart';
@@ -286,6 +287,24 @@ void main() {
       expect(find.text('No releases have been published yet.'), findsOneWidget);
       semantics.dispose();
     });
+  });
+
+  testWidgets('the menu and About show the same name as the phone does under the icon', (tester) async {
+    final android = File('android/app/src/main/AndroidManifest.xml').readAsStringSync();
+    final ios = File('ios/Runner/Info.plist').readAsStringSync();
+    expect(android, contains('android:label="$appName"'));
+    expect(ios, contains(RegExp('<key>CFBundleDisplayName</key>\\s*<string>$appName</string>')));
+
+    usePhone(tester);
+    final semantics = tester.ensureSemantics();
+    await tester.pumpWidget(testApp());
+    await tester.pumpAndSettle();
+    for (final button in ['Menu', 'About']) {
+      await tapKey(tester, button);
+      await tester.pumpAndSettle();
+      expect(find.text(appName), findsOneWidget, reason: button);
+    }
+    semantics.dispose();
   });
 
   testWidgets('About shows the version, and opens the app on GitHub', (tester) async {

@@ -54,7 +54,7 @@ class _AboutDetailsState extends State<_AboutDetails> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'Calculator',
+                      appName,
                       style: TextStyle(
                         color: AppColors.text,
                         fontSize: TextSizes.xl,

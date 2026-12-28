@@ -74,7 +74,7 @@ class _CalculatorAppState extends State<CalculatorApp> {
       store: widget.store,
       updates: widget.updates,
       child: MaterialApp(
-        title: 'Calculator',
+        title: appName,
         debugShowCheckedModeBanner: false,
         theme: buildTheme(),
         color: AppColors.bg,

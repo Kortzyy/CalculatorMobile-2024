@@ -1,6 +1,6 @@
-# Calculator (Flutter)
+# CalUno (Flutter)
 
-The mobile version of [CalculatorWeb-2024](https://github.com/Kortzyy/CalculatorWeb-2024), built with Flutter and Dart for Android and iOS. It has the same eight calculators, the same "Neo-Tactile" dark glass design and the same results as the web app.
+CalUno is the mobile version of [CalculatorWeb-2024](https://github.com/Kortzyy/CalculatorWeb-2024), built with Flutter and Dart for Android and iOS. It has the same eight calculators, the same "Neo-Tactile" dark glass design and the same results as the web app.
 
 | Standard | Scientific | Programmer | Currency | Menu |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ Every patch raises both numbers of `version` in `pubspec.yaml`, for example from
 
 1. Check that `version` in `pubspec.yaml` is higher than the last release's.
 2. Run `flutter build apk --release`.
-3. [Create a release](https://github.com/Kortzyy/CalculatorMobile-2024/releases/new) with that version as its tag (`v1.1.0`) and attach `build/app/outputs/flutter-apk/app-release.apk`. Attach only one APK: it is the file **Download version** downloads. With none, or with more than one, the button opens the release's page instead.
+3. [Create a release](https://github.com/Kortzyy/CalculatorMobile-2024/releases/new) with that version as its tag, such as `v1.2.0`, and attach `build/app/outputs/flutter-apk/app-release.apk`. Attach only one APK: it is the file **Download version** downloads. With none, or with more than one, the button opens the release's page instead.
 
 Drafts and pre-releases are ignored.
 
@@ -72,7 +72,7 @@ The Standard and Scientific keypads follow the same rules as the web app's `keyp
 lib/
   main.dart            start-up: storage, last calculator, system bars
   app.dart             theme and app root
-  app_state.dart       the calculators list, History
+  app_state.dart       the app's name, the calculators list, History
   logic/               the calculators' logic, with no Flutter code: easy to test
   pages/               one screen per calculator
   shell/               header, side menu, History panel, Check for updates, About

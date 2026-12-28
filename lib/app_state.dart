@@ -1,5 +1,5 @@
-// The calculators the app offers, their History, and what is shared
-// between screens.
+// The app's name, the calculators it offers, their History, and what is
+// shared between screens.
 
 import 'package:flutter/widgets.dart';
 
@@ -7,6 +7,10 @@ import 'logic/history_entry.dart';
 import 'logic/key_value_store.dart';
 import 'logic/update_checker.dart';
 import 'widgets/lucide_icon.dart';
+
+/// The app's name, as the app itself shows it. The name under its icon is in
+/// AndroidManifest.xml (android:label) and Info.plist (CFBundleDisplayName).
+const appName = 'CalUno';
 
 enum CalcGroup { calculators, converters }
 
