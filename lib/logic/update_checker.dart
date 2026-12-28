@@ -9,6 +9,7 @@ import 'api.dart';
 
 const _repository = 'Kortzyy/CalculatorMobile-2024';
 final latestReleaseApi = Uri.parse('https://api.github.com/repos/$_repository/releases/latest');
+final repositoryPage = Uri.parse('https://github.com/$_repository');
 final releasesPage = Uri.parse('https://github.com/$_repository/releases');
 
 /// The numbers in a version: `v1.2.0`, `1.2` and `1.2.0+5` all work. A build
@@ -28,9 +29,15 @@ bool isNewer(List<int> a, List<int> b) {
   return false;
 }
 
+/// [url], if it is on GitHub: nothing GitHub answers may send the user anywhere else.
+Uri? _onGitHub(Object? url) {
+  final uri = Uri.tryParse('$url');
+  return uri != null && uri.isScheme('https') && uri.host == 'github.com' ? uri : null;
+}
+
 /// A release on GitHub.
 class Release {
-  const Release({required this.version, required this.numbers, required this.page, this.published});
+  const Release({required this.version, required this.numbers, required this.page, this.apk, this.published});
 
   /// Reads GitHub's answer. Throws an [ApiError] when it isn't a release with a version.
   factory Release.fromJson(Object? body) {
@@ -38,12 +45,17 @@ class Release {
     final tag = map['tag_name'];
     final numbers = tag is String ? parseVersion(tag) : null;
     if (tag is! String || numbers == null) throw const ApiError(ApiErrorKind.format);
-    final page = Uri.tryParse('${map['html_url']}');
+    final assets = map['assets'];
+    final apks = [
+      if (assets is List)
+        for (final asset in assets)
+          if (asset is Map) ?_onGitHub(asset['browser_download_url']),
+    ].where((url) => url.path.toLowerCase().endsWith('.apk'));
     return Release(
       version: tag.trim().replaceFirst(RegExp('^v', caseSensitive: false), ''),
       numbers: numbers,
-      // Only ever send the user to GitHub
-      page: page != null && page.isScheme('https') && page.host == 'github.com' ? page : releasesPage,
+      page: _onGitHub(map['html_url']) ?? releasesPage,
+      apk: apks.singleOrNull,
       published: DateTime.tryParse('${map['published_at']}'),
     );
   }
@@ -52,16 +64,24 @@ class Release {
   final String version;
   final List<int> numbers;
   final Uri page;
+
+  /// The Android app attached to the release. Null when there is none, or more
+  /// than one: only the user can tell which of them fits their phone.
+  final Uri? apk;
   final DateTime? published;
 }
 
 enum UpdateStatus { idle, checking, upToDate, available, noReleases, failed }
 
 class UpdateChecker extends ChangeNotifier {
-  UpdateChecker({required this.installedVersion, http.Client? client}) : _client = client ?? http.Client();
+  UpdateChecker({required this.installedVersion, required this.installedBuild, http.Client? client})
+    : _client = client ?? http.Client();
 
   /// The version in pubspec.yaml that this app was built with: "1.0.0".
   final String installedVersion;
+
+  /// The build number after that version's "+": "1".
+  final String installedBuild;
   final http.Client _client;
 
   UpdateStatus _status = UpdateStatus.idle;

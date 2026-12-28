@@ -1,6 +1,6 @@
 // The app on a phone-sized screen: key presses, History, the side menu,
-// Check for updates with a fake GitHub, and the Currency screen with a fake
-// rate service.
+// Check for updates with a fake GitHub, About, and the Currency screen with a
+// fake rate service.
 
 import 'dart:convert';
 
@@ -26,15 +26,38 @@ void usePhone(WidgetTester tester, {Size size = const Size(390, 844)}) {
   addTearDown(tester.view.reset);
 }
 
-/// "Check for updates" with a fake GitHub, which has no release when [tag] is null.
-UpdateChecker fakeUpdates([String? tag]) => UpdateChecker(
+/// "Check for updates" with a fake GitHub, which has no release when [tag] is
+/// null. The release has these [files].
+UpdateChecker fakeUpdates([String? tag, List<String> files = const []]) => UpdateChecker(
   installedVersion: '1.0.0',
+  installedBuild: '7',
   client: MockClient(
     (_) async => tag == null
         ? http.Response('{"message":"Not Found"}', 404)
-        : http.Response(jsonEncode({'tag_name': tag, 'html_url': '$releasesPage/tag/$tag'}), 200),
+        : http.Response(
+            jsonEncode({
+              'tag_name': tag,
+              'html_url': '$releasesPage/tag/$tag',
+              'assets': [
+                for (final file in files) {'browser_download_url': '$releasesPage/download/$tag/$file'},
+              ],
+            }),
+            200,
+          ),
   ),
 );
+
+/// Catches the links the app opens. [browser] says whether the phone has an app for them.
+List<String> catchLinks(WidgetTester tester, {bool Function()? browser}) {
+  const launcher = MethodChannel('plugins.flutter.io/url_launcher');
+  final opened = <String>[];
+  tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(launcher, (call) async {
+    opened.add((call.arguments as Map)['url'] as String);
+    return browser?.call() ?? true;
+  });
+  addTearDown(() => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(launcher, null));
+  return opened;
+}
 
 Widget testApp({Key? key, KeyValueStore? store, UpdateChecker? updates, CalcId initial = CalcId.standard}) =>
     CalculatorApp(key: key, store: store ?? MemoryStore(), updates: updates ?? fakeUpdates(), initial: initial);
@@ -134,7 +157,7 @@ void main() {
       usePhone(tester, size: const Size(740, 360));
       final semantics = tester.ensureSemantics();
       await openMenu(tester, initial: CalcId.time);
-      for (final label in ['Close menu', 'Time', 'Check for updates']) {
+      for (final label in ['Close menu', 'Time', 'Check for updates', 'About']) {
         expect(find.bySemanticsLabel(label).hitTestable(), findsOneWidget, reason: label);
       }
       expect(tester.takeException(), isNull);
@@ -207,47 +230,90 @@ void main() {
       expect(find.bySemanticsLabel('Close menu'), findsNothing, reason: 'the menu closes behind the sheet');
     }
 
-    testWidgets('offers a newer release and opens its page', (tester) async {
+    testWidgets("downloads a newer release's APK", (tester) async {
       final semantics = tester.ensureSemantics();
-      const launcher = MethodChannel('plugins.flutter.io/url_launcher');
-      final opened = <String>[];
       var browser = false;
-      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(launcher, (call) async {
-        opened.add((call.arguments as Map)['url'] as String);
-        return browser;
-      });
-      addTearDown(() => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(launcher, null));
+      final opened = catchLinks(tester, browser: () => browser);
 
-      await openSheet(tester, fakeUpdates('v1.1.0'));
+      await openSheet(tester, fakeUpdates('v1.1.0', ['app-release.apk']));
       expect(find.text('A new version is available.'), findsOneWidget);
       expect(find.text('1.0.0'), findsOneWidget);
       expect(find.text('1.1.0'), findsOneWidget);
 
       // Without a browser, the address is shown instead
-      await tapKey(tester, 'Get version 1.1.0');
+      await tapKey(tester, 'Download version 1.1.0');
       await tester.pumpAndSettle();
-      expect(opened, ['$releasesPage/tag/v1.1.0']);
-      expect(find.textContaining('Go to $releasesPage/tag/v1.1.0'), findsOneWidget);
+      expect(opened, ['$releasesPage/download/v1.1.0/app-release.apk']);
+      expect(find.textContaining('Go to ${opened.single}'), findsOneWidget);
 
       browser = true;
-      await tapKey(tester, 'Get version 1.1.0');
+      await tapKey(tester, 'Download version 1.1.0');
       await tester.pumpAndSettle();
       expect(opened, hasLength(2));
       expect(find.textContaining("Couldn't open your browser"), findsNothing);
+      expect(find.textContaining('Open the downloaded file to install'), findsOneWidget);
       semantics.dispose();
     });
 
+    testWidgets("opens the release's page when there is no APK to download", (tester) async {
+      final semantics = tester.ensureSemantics();
+      final opened = catchLinks(tester);
+      await openSheet(tester, fakeUpdates('v1.1.0'));
+      expect(find.textContaining('Opens the release page on GitHub'), findsOneWidget);
+      await tapKey(tester, 'Download version 1.1.0');
+      expect(opened, ['$releasesPage/tag/v1.1.0']);
+      semantics.dispose();
+    });
+
+    testWidgets("opens the release's page on an iPhone, which can't install an APK", (tester) async {
+      final semantics = tester.ensureSemantics();
+      final opened = catchLinks(tester);
+      await openSheet(tester, fakeUpdates('v1.1.0', ['app-release.apk']));
+      await tapKey(tester, 'Download version 1.1.0');
+      expect(opened, ['$releasesPage/tag/v1.1.0']);
+      semantics.dispose();
+    }, variant: TargetPlatformVariant.only(TargetPlatform.iOS));
+
     testWidgets('says when the app is up to date, or nothing is released yet', (tester) async {
       final semantics = tester.ensureSemantics();
-      await openSheet(tester, fakeUpdates('v1.0.0'));
+      await openSheet(tester, fakeUpdates('v1.0.0', ['app-release.apk']));
       expect(find.text('You have the latest version.'), findsOneWidget);
       expect(find.bySemanticsLabel('Check again'), findsOneWidget);
+      expect(find.bySemanticsLabel(RegExp('Download')), findsNothing);
       await tester.pumpWidget(const SizedBox());
 
       await openSheet(tester, fakeUpdates());
       expect(find.text('No releases have been published yet.'), findsOneWidget);
       semantics.dispose();
     });
+  });
+
+  testWidgets('About shows the version, and opens the app on GitHub', (tester) async {
+    usePhone(tester);
+    final semantics = tester.ensureSemantics();
+    var browser = false;
+    final opened = catchLinks(tester, browser: () => browser);
+    await tester.pumpWidget(testApp());
+    await tester.pumpAndSettle();
+    await tapKey(tester, 'Menu');
+    await tester.pumpAndSettle();
+    await tapKey(tester, 'About');
+    await tester.pumpAndSettle();
+    expect(find.bySemanticsLabel('Close menu'), findsNothing, reason: 'the menu closes behind the sheet');
+    expect(find.text('1.0.0'), findsOneWidget);
+    expect(find.text('7'), findsWidgets); // the build, and the keypad's 7 behind the sheet
+
+    // Without a browser, the address is shown instead
+    await tapKey(tester, 'View on GitHub');
+    await tester.pumpAndSettle();
+    expect(opened, ['$repositoryPage']);
+    expect(find.textContaining('Go to $repositoryPage'), findsOneWidget);
+
+    browser = true;
+    await tapKey(tester, 'View on GitHub');
+    await tester.pumpAndSettle();
+    expect(find.textContaining("Couldn't open your browser"), findsNothing);
+    semantics.dispose();
   });
 
   testWidgets('Scientific: 2 + π x² = keeps the 2', (tester) async {

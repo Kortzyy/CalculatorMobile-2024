@@ -1,16 +1,17 @@
 // "Check for updates" in the menu: the installed and the newest version, and
-// a button to the newest release's page on GitHub.
+// a button to download the newest one when the installed one is behind.
 
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../app_state.dart';
 import '../logic/update_checker.dart';
 import '../theme/tokens.dart';
 import '../widgets/controls.dart';
+import '../widgets/feedback.dart';
 import '../widgets/lucide_icon.dart';
 import '../widgets/sheets.dart';
 
@@ -34,17 +35,12 @@ class _UpdateDetails extends StatefulWidget {
 }
 
 class _UpdateDetailsState extends State<_UpdateDetails> {
-  /// Set when no browser could open the release's page.
+  /// The download, when no browser could open it: its address is shown instead.
   Uri? _unopened;
 
-  Future<void> _open(Uri page) async {
-    var opened = false;
-    try {
-      opened = await launchUrl(page, mode: LaunchMode.externalApplication);
-    } on Object {
-      // No app can open it: the address is shown instead
-    }
-    if (mounted) setState(() => _unopened = opened ? null : page);
+  Future<void> _open(Uri link) async {
+    final opened = await openLink(link);
+    if (mounted) setState(() => _unopened = opened ? null : link);
   }
 
   @override
@@ -57,6 +53,8 @@ class _UpdateDetailsState extends State<_UpdateDetails> {
         final published = latest?.published;
         final checking = updates.status == UpdateStatus.checking;
         final update = updates.status == UpdateStatus.available ? latest : null;
+        // Only Android can install an APK. Without one, the release's page has the download
+        final apk = defaultTargetPlatform == TargetPlatform.android ? update?.apk : null;
         return DetailsBody(
           children: [
             _StatusLine(updates: updates),
@@ -70,17 +68,19 @@ class _UpdateDetailsState extends State<_UpdateDetails> {
             ),
             if (update != null) ...[
               SheetNote(
-                _unopened == null
-                    ? 'Opens the release page on GitHub, where you can download it.'
-                    : "Couldn't open your browser. Go to $_unopened to download it.",
+                _unopened != null
+                    ? "Couldn't open your browser. Go to $_unopened to download it."
+                    : apk != null
+                    ? 'Your browser downloads it from GitHub. Open the downloaded file to install the update.'
+                    : 'Opens the release page on GitHub, where you can download it.',
               ),
               NeoButton(
                 style: ButtonStyleKind.accent,
                 expand: true,
                 height: Layout.controlHeight,
-                label: 'Get version ${update.version}',
+                label: 'Download version ${update.version}',
                 icon: LucidePaths.download,
-                onTap: () => _open(update.page),
+                onTap: () => _open(apk ?? update.page),
               ),
             ] else
               NeoButton(

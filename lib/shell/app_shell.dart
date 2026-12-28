@@ -21,6 +21,7 @@ import '../widgets/controls.dart';
 import '../widgets/lucide_icon.dart';
 import '../widgets/painters.dart';
 import '../widgets/sheets.dart';
+import 'about_sheet.dart';
 import 'history_panel.dart';
 import 'side_menu.dart';
 import 'update_sheet.dart';
@@ -65,6 +66,11 @@ class _AppShellState extends State<AppShell> {
   void _checkForUpdates() {
     _closeMenu();
     showUpdateSheet(context);
+  }
+
+  void _showAbout() {
+    _closeMenu();
+    showAboutSheet(context);
   }
 
   Future<void> _toggleHistory(double width) async {
@@ -141,7 +147,13 @@ class _AppShellState extends State<AppShell> {
       onEndDrawerChanged: (open) => setState(() => _historyDrawerOpen = open),
       drawer: sidebar
           ? null
-          : SideMenu(current: _current, onSelect: _select, onCheckUpdates: _checkForUpdates, onClose: _closeMenu),
+          : SideMenu(
+              current: _current,
+              onSelect: _select,
+              onCheckUpdates: _checkForUpdates,
+              onAbout: _showAbout,
+              onClose: _closeMenu,
+            ),
       endDrawer: width >= Breakpoints.tablet && width < Breakpoints.docked
           ? Padding(
               padding: EdgeInsets.fromLTRB(0, Space.sm + MediaQuery.paddingOf(context).top, Space.sm, Space.sm),
@@ -165,7 +177,12 @@ class _AppShellState extends State<AppShell> {
                   padding: const EdgeInsets.all(Space.sm),
                   child: SizedBox(
                     width: Layout.sidebarWidth,
-                    child: SideMenuPanel(current: _current, onSelect: _select, onCheckUpdates: _checkForUpdates),
+                    child: SideMenuPanel(
+                      current: _current,
+                      onSelect: _select,
+                      onCheckUpdates: _checkForUpdates,
+                      onAbout: _showAbout,
+                    ),
                   ),
                 ),
               Expanded(child: main),

@@ -37,7 +37,7 @@ Future<void> main() async {
   runApp(
     CalculatorApp(
       store: PrefsStore(prefs),
-      updates: UpdateChecker(installedVersion: info.version),
+      updates: UpdateChecker(installedVersion: info.version, installedBuild: info.buildNumber),
       initial: initial,
     ),
   );

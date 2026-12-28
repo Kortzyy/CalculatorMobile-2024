@@ -1,9 +1,9 @@
 // The side menu: Calculators (Standard, Scientific, Programmer, BMI) and
 // Converters (Currency, Temperature, Speed, Time), with Check for updates
-// below them. The current calculator is the blue pill.
+// and About below them. The current calculator is the blue pill.
 //
-// It fills the screen's height. The title and Check for updates stay in
-// place; on a short screen the list between them scrolls.
+// It fills the screen's height. The title, Check for updates and About stay
+// in place; on a short screen the list between them scrolls.
 
 import 'dart:math' as math;
 
@@ -23,12 +23,14 @@ class SideMenu extends StatelessWidget {
     required this.current,
     required this.onSelect,
     required this.onCheckUpdates,
+    required this.onAbout,
     required this.onClose,
   });
 
   final CalcId current;
   final ValueChanged<CalcId> onSelect;
   final VoidCallback onCheckUpdates;
+  final VoidCallback onAbout;
   final VoidCallback onClose;
 
   @override
@@ -54,6 +56,7 @@ class SideMenu extends StatelessWidget {
                 current: current,
                 onSelect: onSelect,
                 onCheckUpdates: onCheckUpdates,
+                onAbout: onAbout,
                 onClose: onClose,
               ),
             ),
@@ -70,12 +73,14 @@ class SideMenuPanel extends StatefulWidget {
     required this.current,
     required this.onSelect,
     required this.onCheckUpdates,
+    required this.onAbout,
     this.onClose,
   });
 
   final CalcId current;
   final ValueChanged<CalcId> onSelect;
   final VoidCallback onCheckUpdates;
+  final VoidCallback onAbout;
 
   /// Shown as a close button when the menu is a drawer.
   final VoidCallback? onClose;
@@ -155,18 +160,24 @@ class _SideMenuPanelState extends State<SideMenuPanel> {
             const _Divider(),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: Space.ms, vertical: Space.sm),
-              child: ListenableBuilder(
-                listenable: updates,
-                builder: (context, _) {
-                  final found = updates.status == UpdateStatus.available ? updates.latest!.version : null;
-                  return _MenuItem(
-                    label: 'Check for updates',
-                    icon: LucidePaths.update,
-                    tag: found,
-                    semanticLabel: found == null ? null : 'Check for updates, version $found is available',
-                    onTap: widget.onCheckUpdates,
-                  );
-                },
+              child: Column(
+                children: [
+                  ListenableBuilder(
+                    listenable: updates,
+                    builder: (context, _) {
+                      final found = updates.status == UpdateStatus.available ? updates.latest!.version : null;
+                      return _MenuItem(
+                        label: 'Check for updates',
+                        icon: LucidePaths.update,
+                        tag: found,
+                        semanticLabel: found == null ? null : 'Check for updates, version $found is available',
+                        onTap: widget.onCheckUpdates,
+                      );
+                    },
+                  ),
+                  const SizedBox(height: 2),
+                  _MenuItem(label: 'About', icon: LucidePaths.info, onTap: widget.onAbout),
+                ],
               ),
             ),
           ],
@@ -189,23 +200,7 @@ class _Header extends StatelessWidget {
       padding: const EdgeInsets.all(Space.ms),
       child: Row(
         children: [
-          Container(
-            width: 40,
-            height: 40,
-            decoration: BoxDecoration(
-              color: const Color(0xFF122F78), // the logo's own blue, until it has loaded
-              image: const DecorationImage(
-                image: AssetImage('assets/logo.png'),
-                fit: BoxFit.cover,
-                filterQuality: FilterQuality.medium,
-              ),
-              borderRadius: BorderRadius.circular(Radii.md),
-              boxShadow: [
-                BoxShadow(color: AppColors.glowA(0.55), spreadRadius: 1.5),
-                BoxShadow(color: AppColors.glowA(0.3), blurRadius: 14),
-              ],
-            ),
-          ),
+          const AppLogo(size: 40, radius: Radii.md),
           const SizedBox(width: Space.ms),
           Expanded(
             child: Column(

@@ -11,12 +11,27 @@ import 'package:http/testing.dart';
 
 const page = 'https://github.com/Kortzyy/CalculatorMobile-2024/releases/tag/v1.1.0';
 
-/// GitHub's answer for its newest release.
-http.Response release(Object? tag, {String url = page}) =>
-    http.Response(jsonEncode({'tag_name': tag, 'html_url': url, 'published_at': '2026-12-20T08:00:00Z'}), 200);
+const downloads = 'https://github.com/Kortzyy/CalculatorMobile-2024/releases/download/v1.1.0';
+
+/// GitHub's answer for its newest release, with [files] attached to it.
+http.Response release(Object? tag, {String url = page, List<String> files = const []}) => http.Response(
+  jsonEncode({
+    'tag_name': tag,
+    'html_url': url,
+    'published_at': '2026-12-20T08:00:00Z',
+    'assets': [
+      for (final file in files) {'name': file.split('/').last, 'state': 'uploaded', 'browser_download_url': file},
+    ],
+  }),
+  200,
+);
 
 UpdateChecker checker(FutureOr<http.Response> Function(http.Request) answer, {String installed = '1.0.0'}) =>
-    UpdateChecker(installedVersion: installed, client: MockClient((request) async => answer(request)));
+    UpdateChecker(
+      installedVersion: installed,
+      installedBuild: '1',
+      client: MockClient((request) async => answer(request)),
+    );
 
 void main() {
   test('reads versions with or without a v, a build number or a suffix', () {
@@ -55,6 +70,21 @@ void main() {
     expect(sent.headers['Accept'], 'application/vnd.github+json');
   });
 
+  test("finds the release's APK, when it is clear which one", () async {
+    Future<Uri?> apkIn(List<String> files) async {
+      final updates = checker((_) => release('v1.1.0', files: files));
+      await updates.check();
+      return updates.latest!.apk;
+    }
+
+    expect(await apkIn(['$downloads/app-release.apk']), Uri.parse('$downloads/app-release.apk'));
+    expect(await apkIn(['$downloads/notes.txt', '$downloads/Calculator-1.1.0.APK']), isNotNull);
+    expect(await apkIn([]), isNull);
+    expect(await apkIn(['$downloads/app-release.aab', '$downloads/app-release.apk.sha1']), isNull);
+    // One for each kind of processor: the user picks one on the release's page
+    expect(await apkIn(['$downloads/app-arm64-v8a-release.apk', '$downloads/app-x86_64-release.apk']), isNull);
+  });
+
   test('is up to date on the same version, or on a newer one than the release', () async {
     for (final installed in ['1.1.0', '1.1.0+7', '1.2.0']) {
       final updates = checker((_) => release('v1.1.0'), installed: installed);
@@ -90,10 +120,30 @@ void main() {
   });
 
   test('never links outside GitHub', () async {
-    for (final url in ['https://example.com/app.apk', 'http://github.com/x', 'https://github.com.evil.test/', '']) {
-      final updates = checker((_) => release('v1.1.0', url: url));
+    for (final url in [
+      'https://example.com/a.apk',
+      'http://github.com/a.apk',
+      'https://github.com.evil.test/a.apk',
+      '',
+    ]) {
+      final updates = checker((_) => release('v1.1.0', url: url, files: [url]));
       await updates.check();
       expect(updates.latest!.page, releasesPage, reason: url);
+      expect(updates.latest!.apk, isNull, reason: url);
+    }
+  });
+
+  test('reads a release whose files are missing or unreadable', () async {
+    for (final assets in [
+      null,
+      'none',
+      <Object?>[],
+      [null, 'app-release.apk', <String, Object?>{}],
+    ]) {
+      final updates = checker((_) => http.Response(jsonEncode({'tag_name': 'v1.1.0', 'assets': assets}), 200));
+      await updates.check();
+      expect(updates.status, UpdateStatus.available, reason: '$assets');
+      expect(updates.latest!.apk, isNull, reason: '$assets');
     }
   });
 

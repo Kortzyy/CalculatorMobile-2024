@@ -55,6 +55,35 @@ class InsetBox extends StatelessWidget {
   }
 }
 
+/// The app's logo, with the cyan ring and glow.
+class AppLogo extends StatelessWidget {
+  const AppLogo({super.key, required this.size, required this.radius});
+
+  final double size;
+  final double radius;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: size,
+      height: size,
+      decoration: BoxDecoration(
+        color: const Color(0xFF122F78), // the logo's own blue, until it has loaded
+        image: const DecorationImage(
+          image: AssetImage('assets/logo.png'),
+          fit: BoxFit.cover,
+          filterQuality: FilterQuality.medium,
+        ),
+        borderRadius: BorderRadius.circular(radius),
+        boxShadow: [
+          BoxShadow(color: AppColors.glowA(0.55), spreadRadius: 1.5),
+          BoxShadow(color: AppColors.glowA(0.3), blurRadius: 14),
+        ],
+      ),
+    );
+  }
+}
+
 // ── Press feedback ──
 
 /// Tracks the pressed state of a control and calls [builder] with it.
@@ -625,11 +654,14 @@ class NeoButton extends StatelessWidget {
                   if (iconChild != null && hasLabel) const SizedBox(width: Space.sm),
                   if (hasLabel)
                     Flexible(
-                      child: Text(
-                        label!,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: TextStyle(color: fg, fontSize: TextSizes.md, fontWeight: FontWeight.w500, height: 1),
+                      // A label too long for the button shrinks: "Download version 1.10.0" must not lose its number
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          label!,
+                          maxLines: 1,
+                          style: TextStyle(color: fg, fontSize: TextSizes.md, fontWeight: FontWeight.w500, height: 1),
+                        ),
                       ),
                     ),
                 ],
