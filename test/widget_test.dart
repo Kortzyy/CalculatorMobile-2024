@@ -1,6 +1,6 @@
 // The app on a phone-sized screen: key presses, History, the side menu,
-// Check for updates with a fake GitHub, About, and the Currency screen with a
-// fake rate service.
+// Check for updates and About with a fake GitHub, and the Currency screen with
+// a fake rate service.
 
 import 'dart:convert';
 import 'dart:io';
@@ -72,6 +72,18 @@ Future<void> tapKeys(WidgetTester tester, List<String> labels) async {
   for (final l in labels) {
     await tapKey(tester, l);
   }
+}
+
+/// Opens [item], "Check for updates" or "About", from the side menu.
+Future<void> openFromMenu(WidgetTester tester, String item, UpdateChecker updates) async {
+  usePhone(tester);
+  await tester.pumpWidget(testApp(updates: updates));
+  await tester.pumpAndSettle();
+  await tapKey(tester, 'Menu');
+  await tester.pumpAndSettle();
+  await tapKey(tester, item);
+  await tester.pumpAndSettle();
+  expect(find.bySemanticsLabel('Close menu'), findsNothing, reason: 'the menu closes behind the sheet');
 }
 
 void main() {
@@ -220,16 +232,8 @@ void main() {
   });
 
   group('Check for updates', () {
-    Future<void> openSheet(WidgetTester tester, UpdateChecker updates) async {
-      usePhone(tester);
-      await tester.pumpWidget(testApp(updates: updates));
-      await tester.pumpAndSettle();
-      await tapKey(tester, 'Menu');
-      await tester.pumpAndSettle();
-      await tester.tap(find.bySemanticsLabel('Check for updates'));
-      await tester.pumpAndSettle();
-      expect(find.bySemanticsLabel('Close menu'), findsNothing, reason: 'the menu closes behind the sheet');
-    }
+    Future<void> openSheet(WidgetTester tester, UpdateChecker updates) =>
+        openFromMenu(tester, 'Check for updates', updates);
 
     testWidgets("downloads a newer release's APK", (tester) async {
       final semantics = tester.ensureSemantics();
@@ -307,32 +311,57 @@ void main() {
     semantics.dispose();
   });
 
-  testWidgets('About shows the version, and opens the app on GitHub', (tester) async {
-    usePhone(tester);
-    final semantics = tester.ensureSemantics();
-    var browser = false;
-    final opened = catchLinks(tester, browser: () => browser);
-    await tester.pumpWidget(testApp());
-    await tester.pumpAndSettle();
-    await tapKey(tester, 'Menu');
-    await tester.pumpAndSettle();
-    await tapKey(tester, 'About');
-    await tester.pumpAndSettle();
-    expect(find.bySemanticsLabel('Close menu'), findsNothing, reason: 'the menu closes behind the sheet');
-    expect(find.text('1.0.0'), findsOneWidget);
-    expect(find.text('7'), findsWidgets); // the build, and the keypad's 7 behind the sheet
+  group('About', () {
+    const upToDate = "You're in latest Version";
 
-    // Without a browser, the address is shown instead
-    await tapKey(tester, 'View on GitHub');
-    await tester.pumpAndSettle();
-    expect(opened, ['$repositoryPage']);
-    expect(find.textContaining('Go to $repositoryPage'), findsOneWidget);
+    testWidgets('shows the version, and says when it is the latest', (tester) async {
+      final semantics = tester.ensureSemantics();
+      await openFromMenu(tester, 'About', fakeUpdates('v1.0.0', ['app-release.apk']));
+      expect(find.text('1.0.0'), findsOneWidget);
+      expect(find.text('7'), findsWidgets); // the build, and the keypad's 7 behind the sheet
+      expect(find.text(upToDate), findsOneWidget);
+      await tester.pumpWidget(const SizedBox());
 
-    browser = true;
-    await tapKey(tester, 'View on GitHub');
-    await tester.pumpAndSettle();
-    expect(find.textContaining("Couldn't open your browser"), findsNothing);
-    semantics.dispose();
+      // While nothing is released, nothing is newer
+      await openFromMenu(tester, 'About', fakeUpdates());
+      expect(find.text(upToDate), findsOneWidget);
+      semantics.dispose();
+    });
+
+    testWidgets('downloads a newer version', (tester) async {
+      final semantics = tester.ensureSemantics();
+      final opened = catchLinks(tester);
+      await openFromMenu(tester, 'About', fakeUpdates('v1.1.0', ['app-release.apk']));
+      expect(find.text(upToDate), findsNothing);
+      await tapKey(tester, 'Download version 1.1.0');
+      expect(opened, ['$releasesPage/download/v1.1.0/app-release.apk']);
+      semantics.dispose();
+    });
+
+    testWidgets("says why it couldn't check, and checks again", (tester) async {
+      final semantics = tester.ensureSemantics();
+      http.Response Function() github = () => throw const SocketException('Failed host lookup');
+      final client = MockClient((_) async => github());
+      await openFromMenu(
+        tester,
+        'About',
+        UpdateChecker(installedVersion: '1.0.0', installedBuild: '7', client: client),
+      );
+      expect(find.textContaining('No internet connection'), findsOneWidget);
+      expect(find.text(upToDate), findsNothing);
+
+      github = () => http.Response('{"tag_name":"v1.0.0"}', 200);
+      await tapKey(tester, 'Check again');
+      await tester.pumpAndSettle();
+      expect(find.textContaining('No internet connection'), findsNothing);
+      expect(find.text(upToDate), findsOneWidget);
+
+      github = () => http.Response('{"tag_name":"v1.1.0"}', 200);
+      await tapKey(tester, '$upToDate. Check again');
+      await tester.pumpAndSettle();
+      expect(find.text('Download version 1.1.0'), findsOneWidget);
+      semantics.dispose();
+    });
   });
 
   testWidgets('Scientific: 2 + π x² = keeps the 2', (tester) async {

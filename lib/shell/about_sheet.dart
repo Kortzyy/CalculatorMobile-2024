@@ -1,5 +1,7 @@
-// "About" in the menu: the logo, the installed version, who made the app and
-// where its exchange rates come from.
+// "About" in the menu: the logo, the installed version and whether it is the
+// latest one, who made the app and where its exchange rates come from.
+
+import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
@@ -7,37 +9,26 @@ import '../app_state.dart';
 import '../logic/update_checker.dart';
 import '../theme/tokens.dart';
 import '../widgets/controls.dart';
-import '../widgets/feedback.dart';
-import '../widgets/lucide_icon.dart';
 import '../widgets/sheets.dart';
+import 'update_sheet.dart' show UpdateButton;
 
+/// Starts a check, so About can say whether this is the latest version.
 Future<void> showAboutSheet(BuildContext context) {
   final updates = AppScope.of(context).updates;
+  unawaited(updates.check());
   return showDetailsSheet(
     context,
     title: 'About',
-    builder: (context) => _AboutDetails(version: updates.installedVersion, build: updates.installedBuild),
+    builder: (context) => ListenableBuilder(
+      listenable: updates,
+      builder: (context, _) => _AboutDetails(updates: updates),
+    ),
   );
 }
 
-class _AboutDetails extends StatefulWidget {
-  const _AboutDetails({required this.version, required this.build});
-
-  final String version;
-  final String build;
-
-  @override
-  State<_AboutDetails> createState() => _AboutDetailsState();
-}
-
-class _AboutDetailsState extends State<_AboutDetails> {
-  /// No browser could open the app's page: its address is shown instead.
-  bool _unopened = false;
-
-  Future<void> _openRepository() async {
-    final opened = await openLink(repositoryPage);
-    if (mounted) setState(() => _unopened = !opened);
-  }
+class _AboutDetails extends StatelessWidget {
+  const _AboutDetails({required this.updates});
+  final UpdateChecker updates;
 
   @override
   Widget build(BuildContext context) {
@@ -72,21 +63,14 @@ class _AboutDetailsState extends State<_AboutDetails> {
         ),
         InfoList(
           rows: [
-            InfoRow(label: 'Version', value: widget.version, highlighted: true),
-            InfoRow(label: 'Build', value: widget.build),
+            InfoRow(label: 'Version', value: updates.installedVersion, highlighted: true),
+            InfoRow(label: 'Build', value: updates.installedBuild),
             const InfoRow(label: 'Made by', value: 'Kortzyy'),
             const InfoRow(label: 'Exchange rates', value: 'Frankfurter', nowrapValue: true),
           ],
         ),
-        if (_unopened) SheetNote("Couldn't open your browser. Go to $repositoryPage."),
-        NeoButton(
-          style: ButtonStyleKind.light,
-          expand: true,
-          height: Layout.controlHeight,
-          label: 'View on GitHub',
-          icon: LucidePaths.externalLink,
-          onTap: _openRepository,
-        ),
+        if (updates.status == UpdateStatus.failed) SheetNote("Couldn't check for updates. ${updates.error}"),
+        UpdateButton(updates: updates, upToDateLabel: "You're in latest Version"),
       ],
     );
   }

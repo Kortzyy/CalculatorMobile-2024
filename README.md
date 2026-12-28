@@ -21,8 +21,8 @@ CalUno is the mobile version of [CalculatorWeb-2024](https://github.com/Kortzyy/
 - **Speed** converter between m/s, km/h, mph, ft/s, knots and Mach
 - **Time** converter from microseconds to years
 - **History** for each calculator; tap an entry to copy its result
-- **Check for updates**, in the menu: compares the installed version with the newest [release](https://github.com/Kortzyy/CalculatorMobile-2024/releases) on GitHub. When the phone is behind, a **Download version** button downloads the new APK (on an iPhone, it opens the release's page). It only checks when you tap it
-- **About**, in the menu: the app's version and build number, who made it and where its exchange rates come from
+- **Check for updates**, in the menu: compares the installed version with the newest [release](https://github.com/Kortzyy/CalculatorMobile-2024/releases) on GitHub. When the phone is behind, a **Download version** button downloads the new APK (on an iPhone, it opens the release's page)
+- **About**, in the menu: the app's version and build number, who made it and where its exchange rates come from. Its button says whether you have the latest version, and downloads the new one when the phone is behind. The app only asks GitHub when you open About or Check for updates
 - A side menu to switch calculators: tap the Menu button or the title, or swipe in from the left edge. The app opens on the one you used last
 - Fits one screen without scrolling, from small phones (portrait and landscape) to tablets. On short screens the keys shrink down to 34 px. Large system text sizes are followed up to 1.3×
 - The Standard, Scientific and Programmer calculators work with a hardware keyboard too: digits, operators, `Enter`, `Backspace`, and `Esc` to clear
@@ -43,7 +43,7 @@ Before publishing to an app store, set your own signing key and application ID (
 
 Every patch raises both numbers of `version` in `pubspec.yaml`, for example from `1.1.0+2` to `1.2.0+3`. The app shows them under **About**: the version, and after the `+` the build number, which is the same as the patch's number (patch v2 is build 2).
 
-**Check for updates** looks at this repository's newest GitHub release, so publishing one is what makes phones see a new version:
+**Check for updates** and **About** look at this repository's newest GitHub release, so publishing one is what makes phones see a new version:
 
 1. Check that `version` in `pubspec.yaml` is higher than the last release's.
 2. Run `flutter build apk --release`.
@@ -53,7 +53,7 @@ Drafts and pre-releases are ignored.
 
 Android only installs an update signed with the same key as the installed app. Until you set up your own signing key, builds use the debug key of the computer that made them, so build every release on the same computer.
 
-Google Play doesn't allow apps to update from anywhere else, so remove Check for updates from a version you publish there.
+Google Play doesn't allow apps to update from anywhere else, so remove Check for updates, and the button in About, from a version you publish there.
 
 ## Tests
 
@@ -62,7 +62,7 @@ flutter analyze
 flutter test
 ```
 
-`test/web_parity_test.dart` checks the app against the web app itself: `test/fixtures/web_parity.json` holds what the web app's own JavaScript showed for the same key presses and inputs (made with `tool/web_parity/harness.js`). The other tests cover number formatting, the keypads, the Currency screen with a fake rate service (offline, errors, saved rates), Check for updates with a fake GitHub, About and the screens on a phone.
+`test/web_parity_test.dart` checks the app against the web app itself: `test/fixtures/web_parity.json` holds what the web app's own JavaScript showed for the same key presses and inputs (made with `tool/web_parity/harness.js`). The other tests cover number formatting, the keypads, the Currency screen with a fake rate service (offline, errors, saved rates), Check for updates and About with a fake GitHub, and the screens on a phone.
 
 The Standard and Scientific keypads follow the same rules as the web app's `keypad.js`: an operator after `=` continues from the result, a number next to π, e or a result multiplies it (`2π`), a negative number from `±` keeps its sign as a whole (`(−5)² = 25`), and √−1, log 0, tan 90° or 3.5! show Error at once. `test/logic_test.dart` has a test for each rule.
 
@@ -87,7 +87,7 @@ tool/web_parity/       makes the web parity fixture from the web app
 ### APIs
 
 - **Exchange rates: [Frankfurter](https://frankfurter.dev/)** by [Line of Flight](https://lineofflig.ht). The Currency converter gets its currencies and rates from this free API, which needs no key. It is [open source](https://github.com/lineofflight/frankfurter) under the [MIT License](https://frankfurter.dev/license/). The rates are reference rates published by [central banks and other official sources](https://frankfurter.dev/providers/), whose own terms apply to them
-- **App updates: [GitHub REST API](https://docs.github.com/en/rest/releases/releases#get-the-latest-release)** by GitHub. Check for updates reads this repository's newest release from it
+- **App updates: [GitHub REST API](https://docs.github.com/en/rest/releases/releases#get-the-latest-release)** by GitHub. Check for updates and About read this repository's newest release from it
 
 This app is not affiliated with or endorsed by Frankfurter or GitHub.
 

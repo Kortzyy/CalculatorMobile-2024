@@ -1,5 +1,6 @@
 // "Check for updates" in the menu: the installed and the newest version, and
-// a button to download the newest one when the installed one is behind.
+// a button to download the newest one when the installed one is behind. About
+// has the same button.
 
 import 'dart:async';
 
@@ -26,15 +27,55 @@ Future<void> showUpdateSheet(BuildContext context) {
   );
 }
 
-class _UpdateDetails extends StatefulWidget {
+class _UpdateDetails extends StatelessWidget {
   const _UpdateDetails({required this.updates});
   final UpdateChecker updates;
 
   @override
-  State<_UpdateDetails> createState() => _UpdateDetailsState();
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: updates,
+      builder: (context, _) {
+        final latest = updates.latest;
+        final published = latest?.published;
+        return DetailsBody(
+          children: [
+            _StatusLine(updates: updates),
+            InfoList(
+              rows: [
+                InfoRow(label: 'Installed version', value: updates.installedVersion),
+                InfoRow(
+                  label: 'Latest version',
+                  value: latest?.version ?? '—',
+                  highlighted: updates.status == UpdateStatus.available,
+                ),
+                if (published != null)
+                  InfoRow(label: 'Released', value: DateFormat('MMM d, y', 'en_US').format(published.toLocal())),
+              ],
+            ),
+            UpdateButton(updates: updates),
+          ],
+        );
+      },
+    );
+  }
 }
 
-class _UpdateDetailsState extends State<_UpdateDetails> {
+/// Downloads the newest version when the installed one is behind, and checks
+/// again when it isn't. Its parent listens to [updates].
+class UpdateButton extends StatefulWidget {
+  const UpdateButton({super.key, required this.updates, this.upToDateLabel});
+
+  final UpdateChecker updates;
+
+  /// What it says when nothing newer is out, in place of "Check again".
+  final String? upToDateLabel;
+
+  @override
+  State<UpdateButton> createState() => _UpdateButtonState();
+}
+
+class _UpdateButtonState extends State<UpdateButton> {
   /// The download, when no browser could open it: its address is shown instead.
   Uri? _unopened;
 
@@ -46,54 +87,44 @@ class _UpdateDetailsState extends State<_UpdateDetails> {
   @override
   Widget build(BuildContext context) {
     final updates = widget.updates;
-    return ListenableBuilder(
-      listenable: updates,
-      builder: (context, _) {
-        final latest = updates.latest;
-        final published = latest?.published;
-        final checking = updates.status == UpdateStatus.checking;
-        final update = updates.status == UpdateStatus.available ? latest : null;
-        // Only Android can install an APK. Without one, the release's page has the download
-        final apk = defaultTargetPlatform == TargetPlatform.android ? update?.apk : null;
-        return DetailsBody(
-          children: [
-            _StatusLine(updates: updates),
-            InfoList(
-              rows: [
-                InfoRow(label: 'Installed version', value: updates.installedVersion),
-                InfoRow(label: 'Latest version', value: latest?.version ?? '—', highlighted: update != null),
-                if (published != null)
-                  InfoRow(label: 'Released', value: DateFormat('MMM d, y', 'en_US').format(published.toLocal())),
-              ],
-            ),
-            if (update != null) ...[
-              SheetNote(
-                _unopened != null
-                    ? "Couldn't open your browser. Go to $_unopened to download it."
-                    : apk != null
-                    ? 'Your browser downloads it from GitHub. Open the downloaded file to install the update.'
-                    : 'Opens the release page on GitHub, where you can download it.',
-              ),
-              NeoButton(
-                style: ButtonStyleKind.accent,
-                expand: true,
-                height: Layout.controlHeight,
-                label: 'Download version ${update.version}',
-                icon: LucidePaths.download,
-                onTap: () => _open(apk ?? update.page),
-              ),
-            ] else
-              NeoButton(
-                style: ButtonStyleKind.light,
-                expand: true,
-                height: Layout.controlHeight,
-                label: checking ? 'Checking…' : 'Check again',
-                icon: LucidePaths.refresh,
-                onTap: checking ? null : updates.check,
-              ),
-          ],
-        );
-      },
+    final update = updates.status == UpdateStatus.available ? updates.latest : null;
+    if (update != null) {
+      // Only Android can install an APK. Without one, the release's page has the download
+      final apk = defaultTargetPlatform == TargetPlatform.android ? update.apk : null;
+      return DetailsBody(
+        children: [
+          SheetNote(
+            _unopened != null
+                ? "Couldn't open your browser. Go to $_unopened to download it."
+                : apk != null
+                ? 'Your browser downloads it from GitHub. Open the downloaded file to install the update.'
+                : 'Opens the release page on GitHub, where you can download it.',
+          ),
+          NeoButton(
+            style: ButtonStyleKind.accent,
+            expand: true,
+            height: Layout.controlHeight,
+            label: 'Download version ${update.version}',
+            icon: LucidePaths.download,
+            onTap: () => _open(apk ?? update.page),
+          ),
+        ],
+      );
+    }
+    final checking = updates.status == UpdateStatus.checking;
+    final upToDate = switch (updates.status) {
+      // While nothing is released, nothing is newer
+      UpdateStatus.upToDate || UpdateStatus.noReleases => widget.upToDateLabel,
+      _ => null,
+    };
+    return NeoButton(
+      style: ButtonStyleKind.light,
+      expand: true,
+      height: Layout.controlHeight,
+      label: checking ? 'Checking…' : upToDate ?? 'Check again',
+      semanticLabel: upToDate == null ? null : '$upToDate. Check again',
+      icon: upToDate == null ? LucidePaths.refresh : LucidePaths.check,
+      onTap: checking ? null : updates.check,
     );
   }
 }

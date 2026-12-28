@@ -1,5 +1,6 @@
 // "Check for updates": asks GitHub for this app's newest release and
-// compares it with the installed version. It runs only when the user asks.
+// compares it with the installed version. It runs only when the user opens
+// Check for updates or About.
 // https://docs.github.com/en/rest/releases/releases#get-the-latest-release
 
 import 'package:flutter/foundation.dart';
@@ -9,7 +10,6 @@ import 'api.dart';
 
 const _repository = 'Kortzyy/CalculatorMobile-2024';
 final latestReleaseApi = Uri.parse('https://api.github.com/repos/$_repository/releases/latest');
-final repositoryPage = Uri.parse('https://github.com/$_repository');
 final releasesPage = Uri.parse('https://github.com/$_repository/releases');
 
 /// The numbers in a version: `v1.2.0`, `1.2` and `1.2.0+5` all work. A build

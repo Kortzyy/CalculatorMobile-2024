@@ -4,7 +4,7 @@ publish_to: 'none' # an app, not a package for pub.dev
 
 # <version>+<build number>, shown under About in the app. Raise both in every
 # patch: Android won't install a lower build number over a higher one.
-version: 1.2.0+3
+version: 1.3.0+4
 
 environment:
   sdk: ^3.14.0
